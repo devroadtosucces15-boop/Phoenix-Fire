@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-11-28T13:40:16.036Z",
+ "fetchedAt": "2026-11-28T21:24:15.511Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1596,14 +1596,14 @@
   },
   {
    "name": "MV33xChris",
-   "proPos": "5",
-   "gamesPlayed": "241",
-   "goals": "165",
-   "assists": "118",
-   "manOfTheMatch": "39",
-   "ratingAve": "7.6",
-   "prevGoals": "0",
-   "favoritePosition": "defender"
+   "proPos": "25",
+   "gamesPlayed": "242",
+   "goals": "167",
+   "assists": "121",
+   "manOfTheMatch": "40",
+   "ratingAve": "7.7",
+   "prevGoals": "2",
+   "favoritePosition": "forward"
   },
   {
    "name": "Ibekayne",
@@ -1674,7 +1674,7 @@
   {
    "name": "Hargravee123",
    "proPos": "5",
-   "gamesPlayed": "47",
+   "gamesPlayed": "48",
    "goals": "1",
    "assists": "3",
    "manOfTheMatch": "3",
@@ -1718,12 +1718,12 @@
   {
    "name": "itsjay030",
    "proPos": "25",
-   "gamesPlayed": "38",
-   "goals": "11",
+   "gamesPlayed": "39",
+   "goals": "12",
    "assists": "5",
    "manOfTheMatch": "1",
    "ratingAve": "7.4",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -1762,7 +1762,7 @@
   {
    "name": "Peru-Chocolate",
    "proPos": "5",
-   "gamesPlayed": "269",
+   "gamesPlayed": "270",
    "goals": "36",
    "assists": "31",
    "manOfTheMatch": "45",
@@ -1773,24 +1773,24 @@
   {
    "name": "leo77romano",
    "proPos": "25",
-   "gamesPlayed": "171",
-   "goals": "35",
-   "assists": "25",
+   "gamesPlayed": "172",
+   "goals": "38",
+   "assists": "26",
    "manOfTheMatch": "8",
    "ratingAve": "7.2",
-   "prevGoals": "0",
+   "prevGoals": "3",
    "favoritePosition": "forward"
   },
   {
    "name": "Voro2rt",
-   "proPos": "14",
-   "gamesPlayed": "340",
-   "goals": "462",
-   "assists": "154",
+   "proPos": "25",
+   "gamesPlayed": "343",
+   "goals": "470",
+   "assists": "155",
    "manOfTheMatch": "96",
    "ratingAve": "8.0",
    "prevGoals": "2",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "forward"
   },
   {
    "name": "khytEN_Prodige",
@@ -1817,24 +1817,24 @@
   {
    "name": "HristoNL",
    "proPos": "14",
-   "gamesPlayed": "304",
-   "goals": "186",
-   "assists": "252",
+   "gamesPlayed": "305",
+   "goals": "187",
+   "assists": "254",
    "manOfTheMatch": "12",
-   "ratingAve": "7.1",
-   "prevGoals": "0",
+   "ratingAve": "7.2",
+   "prevGoals": "1",
    "favoritePosition": "midfielder"
   },
   {
    "name": "schivera",
-   "proPos": "5",
-   "gamesPlayed": "241",
+   "proPos": "14",
+   "gamesPlayed": "242",
    "goals": "61",
    "assists": "55",
    "manOfTheMatch": "22",
    "ratingAve": "7.2",
    "prevGoals": "0",
-   "favoritePosition": "defender"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "SamESKO4",
@@ -1894,7 +1894,7 @@
   {
    "name": "ManiManolo88",
    "proPos": "14",
-   "gamesPlayed": "37",
+   "gamesPlayed": "38",
    "goals": "6",
    "assists": "4",
    "manOfTheMatch": "4",
@@ -1987,6 +1987,6 @@
   "promotions": 5,
   "relegations": 0,
   "rep": 4,
-  "fetchedAt": "2026-11-28T13:40:16.036Z"
+  "fetchedAt": "2026-11-28T21:24:15.511Z"
  }
 }

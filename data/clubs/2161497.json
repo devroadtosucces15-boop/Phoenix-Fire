@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-11-28T13:40:16.036Z",
+ "fetchedAt": "2026-11-28T21:24:15.511Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -297,42 +297,6 @@
    "favoritePosition": "midfielder"
   },
   {
-   "name": "leo77romano",
-   "gamesPlayed": "25",
-   "winRate": "56",
-   "goals": "12",
-   "assists": "12",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "26",
-   "passesMade": "264",
-   "passSuccessRate": "73",
-   "ratingAve": "7.2",
-   "tacklesMade": "28",
-   "tackleSuccessRate": "44",
-   "proName": "Leo",
-   "proPos": "25",
-   "proStyle": "0",
-   "proHeight": "164",
-   "proNationality": "27",
-   "proOverall": "85",
-   "proOverallStr": "85",
-   "manOfTheMatch": "3",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "1",
-   "prevGoals7": "0",
-   "prevGoals8": "1",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "forward"
-  },
-  {
    "name": "junior-Ng69",
    "gamesPlayed": "3",
    "winRate": "33",
@@ -475,48 +439,12 @@
    "prevGoals9": "0",
    "prevGoals10": "0",
    "favoritePosition": "forward"
-  },
-  {
-   "name": "JBaIIard",
-   "gamesPlayed": "0",
-   "favoritePosition": "",
-   "winRate": "0",
-   "goals": "0",
-   "assists": "0",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "0",
-   "passesMade": "0",
-   "passSuccessRate": "0",
-   "ratingAve": "0.0",
-   "tacklesMade": "0",
-   "tackleSuccessRate": "0",
-   "proName": "",
-   "proPos": "",
-   "proStyle": "",
-   "proHeight": "",
-   "proNationality": "",
-   "proOverall": "0",
-   "proOverallStr": "",
-   "manOfTheMatch": "0",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0"
   }
  ],
  "positionCount": {
   "midfielder": 3,
   "goalkeeper": 0,
-  "forward": 7,
+  "forward": 6,
   "defender": 1
  },
  "career": [
@@ -587,28 +515,6 @@
    "favoritePosition": "midfielder"
   },
   {
-   "name": "JBaIIard",
-   "proPos": "",
-   "gamesPlayed": "0",
-   "goals": "0",
-   "assists": "0",
-   "manOfTheMatch": "0",
-   "ratingAve": "0.0",
-   "prevGoals": "0",
-   "favoritePosition": ""
-  },
-  {
-   "name": "leo77romano",
-   "proPos": "25",
-   "gamesPlayed": "171",
-   "goals": "35",
-   "assists": "25",
-   "manOfTheMatch": "8",
-   "ratingAve": "7.2",
-   "prevGoals": "0",
-   "favoritePosition": "forward"
-  },
-  {
    "name": "junior-Ng69",
    "proPos": "25",
    "gamesPlayed": "440",
@@ -644,7 +550,7 @@
   {
    "name": "ManiManolo88",
    "proPos": "14",
-   "gamesPlayed": "37",
+   "gamesPlayed": "38",
    "goals": "6",
    "assists": "4",
    "manOfTheMatch": "4",
@@ -671,6 +577,6 @@
   "promotions": 3,
   "relegations": 1,
   "rep": 0,
-  "fetchedAt": "2026-11-28T13:40:16.036Z"
+  "fetchedAt": "2026-11-28T21:24:15.511Z"
  }
 }
