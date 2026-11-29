@@ -26,7 +26,7 @@ import { notify, notifyMembers, notifyManagers, safely } from './notify.js';
 import { broadcastRoom } from './clubroom.js';
 import { POSITIONS } from './profiles.js';
 import { discordTargets, postEmbed } from './docs.js';
-import { message, header, text, sep, facts, footer, buttons, side, thumb, toLegacy, cards, RESULT_ICON, bannerUrl, lineupUrl, autoBanner } from './ui.js';
+import { message, header, text, sep, facts, footer, buttons, gridRows, side, thumb, toLegacy, cards, RESULT_ICON, bannerUrl, lineupUrl, autoBanner } from './ui.js';
 import { orgName, channelFor, pingRoleFor } from './orgconfig.js';
 import { facesOf } from './faces.js';
 import { awardRule } from './points.js';
@@ -38,9 +38,10 @@ import { once } from './once.js';
 import { phaseOf, checkinOpen, inLineup, canPostLineup, hasLineupPosted, lineupOf, unconfirmed, nudgeDue, timelineLine, whyNotOpen, checkinClosesAt, CHECKIN_CLOSE_MIN, CHECKIN_NUDGE_MIN } from './matchflow.js';
 
 import { cleanPref, parsePref, savePref, prefTags } from './prefpos.js';
-import { ic } from './icons.js';
+import { ic, it } from './icons.js';
+import { stripUrl, headerStrip, sectionStrip, footerStrip, mdMessage, framed, fitStrips, countComponents } from './mdkit.js';
 import { rosterBlock, rosterOn, rosterModel, drawRoster } from './rosterpic.js';
-import { normalizeFormationSlots, solveSuggestedXI, drawHostGraphic } from './hostgraphic.js';
+import { normalizeFormationSlots, solveSuggestedXI, drawHostGraphic, mapSlotToFormation, slotCategory } from './hostgraphic.js';
 const REMIND = ['dm', 'mention', 'off'];
 
 const MIN = 60e3, HOUR = 3600e3, DAY = 86400e3;
@@ -217,47 +218,90 @@ function readEvent(body, existing) {
 const rsvpButtons = (env) => (flags(env).discordRsvp ?? 'off') !== 'off';
 // 4-Stage Pro Telemetry Roll Call post (/host & live refreshes) – timezone-neutral branding, external header + Squad Hub
 // accessory, Pro Telemetry vertical-pitch + roster PNG, 5-button Member Row + hairline divider + Manager Controls row.
-export function eventMessage(env, e, rsvps = [], heading = '', { ping = null, mentions, who = false, faces = null, roster = null, crestUrl = null } = {}) {
+// Face rows (used only when the roster picture can't be drawn) are cut to what fits Discord's 40-component limit.
+export function eventMessage(env, e, rsvps = [], heading = '', opts = {}) {
+  for (let n = FACE_ROWS; ; n--) {
+    const m = eventMessageAt(env, e, rsvps, heading, { ...opts, faceRows: n });
+    if (n <= 0 || countComponents(m.components) <= 40) return m;
+  }
+}
+function eventMessageAt(env, e, rsvps = [], heading = '', { ping = null, mentions, who = false, faces = null, roster = null, crestUrl = null, faceRows = FACE_ROWS } = {}) {
   const site = String(env.SITE_URL || '').replace(/\/?$/, '/'), unix = Math.floor(e.start / 1000);
   const formation = FORMATIONS[e.formation] ? e.formation : '3-5-2';
   const yes = rsvps.filter((r) => r.status === 'yes'), names = (st) => rsvps.filter((r) => r.status === st).map((r) => r.name);
   const posOf = (r) => parsePref(r.pref_pos)[0] ?? parse(e.type === 'rush' ? r.rush_positions : r.positions, [])[0] ?? '';
   const cancelled = e.status === 'cancelled', locked = !!e.signup_closed_at, done = cancelled || locked;
   const list = (arr) => (arr.length ? `${arr.slice(0, 25).join(', ')}${arr.length > 25 ? ' …' : ''}` : '–');
-  const titleLine = `${EVENT_TYPES[e.type][0]} ${cancelled ? '🚫 Cancelled · ' : locked ? '🔒 SIGN-UPS CLOSED · ' : ''}${heading}${label(e)} · ${formation}`.slice(0, 200);
-  const hubBtn = { type: 2, style: 5, label: 'Squad Hub', url: `${site}members.html#schedule-${e.id ?? ''}` };
-  const noteLine = e.notes ? `\n📝 ${String(e.notes).slice(0, 300)}` : '';
-  const headText = `-# ${orgName(env).toUpperCase()} · MATCHDAY\n## ${titleLine}\n-# 🕒 <t:${unix}:F> · <t:${unix}:R> · Unlimited${noteLine}`;
+  const hubUrl = `${site}members.html#schedule-${e.id ?? ''}`;
+  const hubBtn = { type: 2, style: 5, label: 'Squad Hub', url: hubUrl };
   const hasButtons = rsvpButtons(env) && e.id != null;
   const icApp = env?.BOT_APP || (env?.DISCORD_BOT_TOKEN_MATCHDAY ? 'matchday' : 'core');
-  const memberRow = hasButtons ? buttons([
-    { label: 'In', style: 'ok', id: `pf:h:${e.id}:in`, emoji: ic('btn_in', icApp), disabled: done },
-    { label: '', style: 'grey', id: `pf:h:${e.id}:maybe`, emoji: ic('btn_maybe', icApp), disabled: done },
-    { label: '', style: 'no', id: `pf:h:${e.id}:no`, emoji: ic('btn_out', icApp), disabled: done },
-    { label: 'XI', style: 'brand', id: `pf:h:${e.id}:xi`, emoji: ic('btn_xi', icApp) },
-    { label: '', style: 'grey', id: `pf:h:${e.id}:roster`, emoji: ic('btn_roster', icApp) },
-  ]) : buttons([{ label: 'Squad Hub', url: `${site}members.html#schedule-${e.id ?? ''}` }]);
-  const managerRow = hasButtons ? buttons([
-    { label: locked ? 'Hub' : 'Lock', style: 'grey', id: `pf:h:${e.id}:close`, emoji: ic('btn_lineup', icApp), disabled: cancelled },
-    { label: 'Edit', style: 'grey', id: `pf:h:${e.id}:override`, emoji: ic('btn_override', icApp), disabled: cancelled },
-    { label: 'Time', style: 'grey', id: `pf:h:${e.id}:resched`, emoji: ic('btn_resched', icApp), disabled: cancelled },
-    { label: 'End', style: 'no', id: `pf:h:${e.id}:cancel`, emoji: ic('btn_cancel', icApp), disabled: cancelled },
+  const em = (n) => it(n, icApp);
+  // Header in three tiers beside the crest: who/what (eyebrow + title), when (date, kick-off countdown, shape, stage),
+  // then the notes as a callout. Bold carries the facts people act on; grey subtext carries labels.
+  const stage = cancelled ? '🚫 **CANCELLED**' : locked ? '🔒 **SIGN-UPS CLOSED**' : '🟢 **ROLL CALL OPEN**';
+  const kind = EVENT_TYPES[e.type][1].replace(/ session$/i, '').toUpperCase();
+  const strips = !!stripUrl(env, { style: 'rule' }); // header / separator / footer pictures available (PUBLIC_URL set)
+  const headTop = `${strips ? '' : `-# ${orgName(env).toUpperCase()} · MATCHDAY · ${kind}\n`}## ${EVENT_TYPES[e.type][0]} ${heading}${label(e)}`.slice(0, 300);
+  // One icon per line, each line short enough to sit beside the crest on a phone without wrapping, so no icon ends up
+  // alone on a line with its text below it: date, kick-off time + countdown, formation, then the stage.
+  const headWhen = [
+    `${em('md_cal')} **<t:${unix}:D>**`,
+    `${em('md_kick')} **<t:${unix}:t>**  ·  <t:${unix}:R>`,
+    `${em('md_pitch')} **\`${formation}\`**`,
+    strips ? null : `-# ${stage}`,
+  ].filter(Boolean).join('\n');
+  // Notes are the host's own words: an italic quote with their name, so they never read as part of the template.
+  const host = String(e.by_name ?? '').trim().slice(0, 40);
+  const headNote = e.notes ? `> ${em('md_note')} *“${String(e.notes).replace(/\s+/g, ' ').replace(/[*_`~|>]/g, '').slice(0, 200)}”*\n> -# — ${host ? `**${host}**, host` : 'host note'}` : null;
+  const count = (st) => rsvps.filter((r) => r.status === st).length;
+  // Buttons in fixed grids (gridRows pads labels so each row spans the panel the same way on every phone):
+  //   squad    In · Maybe · Out  /  Best XI · Squad Timeline  /  Club Hub (full width)
+  //   manager  Close Sign-ups · Override Player  /  Edit Event · Reschedule  /  Cancel Event (full width)
+  // Colours as before: green In, red Out and Cancel, blurple Best XI, the rest grey.
+  const squadRows = gridRows([
+    hasButtons ? [
+      { label: `In · ${yes.length}`, style: 'ok', id: `pf:h:${e.id}:in`, emoji: ic('md_in', icApp), disabled: done },
+      { label: `Maybe · ${count('maybe')}`, style: 'grey', id: `pf:h:${e.id}:maybe`, emoji: ic('md_maybe', icApp), disabled: done },
+      { label: `Out · ${count('no')}`, style: 'no', id: `pf:h:${e.id}:no`, emoji: ic('md_out', icApp), disabled: done },
+    ] : null,
+    hasButtons ? [
+      { label: 'Best XI', style: 'brand', id: `pf:h:${e.id}:xi`, emoji: ic('md_xi', icApp) },
+      { label: 'Squad Timeline', style: 'grey', id: `pf:h:${e.id}:roster`, emoji: ic('md_timeline', icApp) },
+    ] : null,
+    [{ type: 2, style: 5, label: hasButtons ? 'Club Hub' : 'Squad Hub', url: hubUrl, emoji: ic('md_hub', icApp) }],
+  ]);
+  const managerRows = hasButtons ? gridRows([
+    [
+      { label: locked ? 'Lineup Call' : 'Close Sign-ups', style: 'grey', id: `pf:h:${e.id}:close`, emoji: ic(locked ? 'md_xi' : 'md_close', icApp), disabled: cancelled },
+      { label: 'Override Player', style: 'grey', id: `pf:h:${e.id}:override`, emoji: ic('md_override', icApp), disabled: cancelled },
+    ],
+    [
+      { label: 'Edit Event', style: 'grey', id: `pf:h:${e.id}:edit`, emoji: ic('md_edit', icApp), disabled: cancelled },
+      { label: 'Reschedule', style: 'grey', id: `pf:h:${e.id}:resched`, emoji: ic('md_time', icApp), disabled: cancelled },
+    ],
+    [{ label: 'Cancel Event', style: 'no', id: `pf:h:${e.id}:cancel`, emoji: ic('md_cancel', icApp), disabled: cancelled }],
   ]) : null;
-  return message({ ping, mentions, accent: cancelled ? 'steel' : locked ? 'loss' : 0xf59e0b, blocks: [
-    side(headText, crestUrl ? thumb(crestUrl) : hubBtn),
+  const headBlock = crestUrl
+    ? { type: 9, components: [text(headTop), text(headWhen), headNote ? text(headNote) : null].filter(Boolean), accessory: thumb(crestUrl) }
+    : side([headTop, headWhen, headNote].filter(Boolean).join('\n'), hubBtn);
+  const stageWord = cancelled ? 'Cancelled' : locked ? 'Sign-ups closed' : 'Roll call';
+  return fitStrips(message({ ping, mentions, accent: cancelled ? 'steel' : locked ? 'loss' : 0xf59e0b, blocks: [
+    headerStrip(env, { kind: kind.charAt(0) + kind.slice(1).toLowerCase(), stage: stageWord, tone: cancelled ? 'grey' : locked ? 'coral' : 'green' }),
+    headBlock,
     cancelled && (e.cancelReason ?? e.cancel_reason) ? text(`**Why** ${String(e.cancelReason ?? e.cancel_reason).slice(0, 300)}`) : null,
-    sep({ big: false, line: false }),
+    sectionStrip(env, ''),
     roster ?? cards(bannerUrl(env, cancelled ? 'eventcancelled' : 'matchnight')),
     !roster ? facts([['Answers', `✅ ${yes.length} · ❔ ${names('maybe').length} · ❌ ${names('no').length}`]]) : null,
-    !roster && faces ? yes.slice(0, FACE_ROWS).map((r) => side(`\`${String(rsvps.indexOf(r) + 1).padStart(2)}\` ✅ **${r.name}**${posOf(r) ? ` · ${posOf(r)}` : ''}`, thumb(faces.get(String(r.user_id))))) : null,
-    roster ? null : faces && yes.length > FACE_ROWS ? text(`+ ${list(names('yes').slice(FACE_ROWS))}`) : !faces && yes.length ? facts([['In', list(names('yes'))]]) : null,
+    !roster && faces ? yes.slice(0, faceRows).map((r) => side(`\`${String(rsvps.indexOf(r) + 1).padStart(2)}\` ✅ **${r.name}**${posOf(r) ? ` · ${posOf(r)}` : ''}`, thumb(faces.get(String(r.user_id))))) : null,
+    roster ? null : faces && yes.length > faceRows ? text(`+ ${list(names('yes').slice(faceRows))}`) : !faces && yes.length ? facts([['In', list(names('yes'))]]) : null,
     who && !roster ? facts([[`❔ Maybe (${names('maybe').length})`, list(names('maybe'))], [`❌ Out (${names('no').length})`, list(names('no'))]]) : null,
-    sep({ big: true, line: false }),
-    memberRow,
-    managerRow ? sep({ big: true, line: true }) : null,
-    managerRow ? text('-# **MANAGER CONTROLS**') : null,
-    managerRow,
-  ] });
+    sectionStrip(env, 'Squad controls'),
+    squadRows,
+    managerRows ? sectionStrip(env, 'Manager controls') : null,
+    managerRows,
+    footerStrip(env, host ? `Hosted by ${host}` : ''),
+  ] }));
 }
 // Six rows of faces keeps the post under Discord's 40-component limit with room for the buttons and /schedule's 2nd panel.
 const FACE_ROWS = 6;
@@ -275,8 +319,9 @@ export async function eventPost(env, e, rsvps = [], heading = '', opts = {}) {
     }, yesIds),
   ]);
   const crestUrl = drawnCrest.url || null;
+  // No alt text: Discord overlays an "ALT" badge on the picture's corner; the header and button labels carry the same facts.
   const roster = drawn.url
-    ? cards({ url: drawn.url, alt: `${label(e)} · ${formation} Roll Call (${yesIds.length} in)` })
+    ? cards(drawn.url)
     : await rosterBlock(env, e.id, rsvps, () => checkinsOf(env, e.id), { posOf: (r) => parsePref(r.pref_pos)[0] ?? '', title: 'Squad Roll Call', sub: label(e) });
   return eventMessage(env, e, rsvps, heading, { ...opts, crestUrl, roster, faces: roster ? null : await facesOf(env, yesIds.slice(0, FACE_ROWS)) });
 }
@@ -537,45 +582,65 @@ export async function setCheckin(env, me, row, on, trial = null, state = 'ready'
 }
 
 // Stage 2: Publishes the Provisional Lineup Call card (with real Pro Telemetry PNG) directly to Discord.
-export async function publishLineupCall(env, eventId, me = null, loadSite = null) {
-  const e = await one(env, 'SELECT * FROM events WHERE id = ?', Number(eventId) || 0);
-  if (!e || e.status !== 'scheduled') return null;
+// The lineup call message from the event's stored line-up (or a fresh suggestion when none is stored yet).
+export async function lineupCallMessage(env, e, answers, lineupMap = null) {
   const formation = FORMATIONS[e.formation] ? e.formation : '3-5-2';
   const slots = normalizeFormationSlots(FORMATIONS[formation]);
-  const answers = await rsvpRows(env, e.id);
   const enriched = answers.map((r) => ({ ...r, prefs: parsePref(r.pref_pos) }));
   const yesIds = answers.filter((r) => r.status === 'yes').map((r) => r.user_id);
   const solved = solveSuggestedXI(slots, enriched);
-  const lineupMap = {};
-  for (const [slotId, pick] of Object.entries(solved.assigned)) {
-    if (pick?.p?.id) lineupMap[String(pick.p.id)] = slotId;
+  let assigned = solved.assigned, bench = solved.bench;
+  if (lineupMap && Object.keys(lineupMap).length) { // keep the line-up that was called (a manager may have changed it)
+    const byId = new Map(answers.map((r) => [String(r.user_id), r]));
+    assigned = {};
+    for (const [uid, slot] of Object.entries(lineupMap)) {
+      // a line-up saved on an older shape (e.g. LWB / CDM before 3-5-2 became the CAM shape) lands on the nearest free slot
+      let at = slots.some((x) => x.id === slot) ? slot : mapSlotToFormation(slot, slots);
+      if (assigned[at]) at = slots.find((x) => !assigned[x.id] && slotCategory(x.id) === slotCategory(at))?.id ?? slots.find((x) => !assigned[x.id])?.id;
+      if (at) assigned[at] = { p: { id: uid, name: byId.get(uid)?.name ?? 'Player', ovr: 7.5 }, mode: 'primary' };
+    }
+    bench = solved.bench.filter((b) => !lineupMap[String(b.id)]);
+  } else {
+    lineupMap = {};
+    for (const [slotId, pick] of Object.entries(assigned)) if (pick?.p?.id) lineupMap[String(pick.p.id)] = slotId;
   }
-  await run(env, "UPDATE events SET signup_closed_at = COALESCE(signup_closed_at, ?), lineup_phase = 'call', lineup = ?, lineup_at = ?, manager_id = COALESCE(manager_id, ?) WHERE id = ?",
-    Date.now(), JSON.stringify(lineupMap), Date.now(), me?.u ?? null, e.id);
-  const captainId = Object.values(solved.assigned).sort((a, b) => b.p.ovr - a.p.ovr)[0]?.p?.id ?? null;
+  const captainId = Object.values(assigned).sort((x, y) => (y.p.ovr ?? 0) - (x.p.ovr ?? 0))[0]?.p?.id ?? null;
   const drawn = await drawHostGraphic(env, 'call', e.id, {
-    mode: 'call', org: orgName(env), title: label(e), formation, slots, assigned: solved.assigned, bench: solved.bench,
+    mode: 'call', org: orgName(env), title: label(e), formation, slots, assigned, bench,
     avgOvr: solved.avgOvr, chemScore: 92, captainId,
   }, yesIds);
   const site = String(env.SITE_URL || '').replace(/\/?$/, '/');
   const unix = Math.floor(e.start / 1000);
   const icApp = env?.BOT_APP || (env?.DISCORD_BOT_TOKEN_MATCHDAY ? 'matchday' : 'core');
   const starterTags = Object.keys(lineupMap).map((id) => `<@${id}>`);
-  const msg = message({
-    accent: 0xf59e0b,
-    ping: starterTags.length ? `**📣 Provisional Lineup Call · ${label(e)} (${formation})**\n${starterTags.join(' ')}` : undefined,
+  const dugout = `${site}staff-dugout.html?event=${e.id}&formation=${encodeURIComponent(formation)}`;
+  const msg = mdMessage(env, {
+    ephemeral: false, kind: 'Lineup Call', stage: 'Provisional', tone: 'gold',
+    ping: starterTags.length ? `**📣 Lineup call · ${label(e)}**\n${starterTags.join(' ')}` : null,
     mentions: { users: Object.keys(lineupMap) },
-    blocks: [
-      side(`-# ${orgName(env).toUpperCase()} · PROVISIONAL LINEUP CALL\n## 🏆 ${label(e)} · ${formation}\n-# Kickoff <t:${unix}:F> · <t:${unix}:R>`, { type: 2, style: 5, label: 'Match Dugout', url: `${site}staff-dugout.html?event=${e.id}&formation=${encodeURIComponent(formation)}` }),
-      drawn.url ? cards({ url: drawn.url, alt: `${label(e)} · ${formation} Provisional Lineup Call` }) : null,
-      solved.bench.length ? text(`**Standby Bench (${solved.bench.length}):** ${solved.bench.slice(0, 12).map((b) => b.name).join(', ')}`) : null,
-      buttons([
-        { label: 'Open Check-In Now', style: 'ok', id: `pf:h:${e.id}:ci:open`, emoji: ic('btn_in', icApp) },
-        { label: 'Lock Final XI', style: 'brand', id: `pf:h:${e.id}:ci:final`, emoji: ic('btn_lineup', icApp) },
-      ]),
-      footer('Called-up starters & standby bench: Check-In opens manually or automatically 15m before kickoff.'),
+    body: [
+      text(`## 📣 ${label(e)}\n${it('md_cal', icApp)} **<t:${unix}:D>**\n${it('md_kick', icApp)} **<t:${unix}:t>**  ·  <t:${unix}:R>\n${it('md_pitch', icApp)} **\`${formation}\`**`),
+      sectionStrip(env, ''),
+      drawn.url ? cards(drawn.url) : null,
+      bench.length ? text(`**Standby · ${bench.length}**\n${bench.slice(0, 12).map((x) => x.name).join(' · ')}`) : null,
+      text('-# Check-in opens 15 minutes before kick-off, or now from the button below.'),
     ],
+    sections: [{ label: 'Manager controls', rows: [
+      [{ label: 'Open Check-in Now', style: 'ok', id: `pf:h:${e.id}:ci:open`, emoji: ic('md_in', icApp) }, { label: 'Lock Final XI', style: 'brand', id: `pf:h:${e.id}:ci:final`, emoji: ic('md_close', icApp) }],
+      [{ type: 2, style: 5, label: 'Open Match Dugout', url: dugout, emoji: ic('md_pitch', icApp) }],
+    ] }],
+    foot: e.by_name ? `Hosted by ${String(e.by_name).slice(0, 30)}` : '',
   });
+  return { msg, lineupMap };
+}
+
+export async function publishLineupCall(env, eventId, me = null, loadSite = null) {
+  const e = await one(env, 'SELECT * FROM events WHERE id = ?', Number(eventId) || 0);
+  if (!e || e.status !== 'scheduled') return null;
+  const answers = await rsvpRows(env, e.id);
+  const { msg, lineupMap } = await lineupCallMessage(env, e, answers);
+  await run(env, "UPDATE events SET signup_closed_at = COALESCE(signup_closed_at, ?), lineup_phase = 'call', lineup = ?, lineup_at = ?, manager_id = COALESCE(manager_id, ?) WHERE id = ?",
+    Date.now(), JSON.stringify(lineupMap), Date.now(), me?.u ?? null, e.id);
   const channel = await channelFor(env, 'lineup') || e.discord_channel;
   const tokens = [...new Set([env.DISCORD_BOT_TOKEN_MATCHDAY, env.DISCORD_BOT_TOKEN].filter(Boolean))];
   if (!channel || !tokens.length) return null;
@@ -605,7 +670,7 @@ export async function openCheckinNow(env, eventId, me = null) {
   const tags = answers.filter((x) => x.status !== 'no').map((x) => x.user_id).slice(0, 50);
   const msg = await checkinPost(env, e, answers, checkins, { soon: true, ping: `**⏰ Lobby Check-In is Open · ${label(e)}**\n${tags.map((id) => `<@${id}>`).join(' ')}`, mentions: { users: tags } });
   const res = await safely(fetch(`https://discord.com/api/v10/channels/${channel}/messages`, {
-    method: 'POST', headers: { Authorization: `Bot ${env.DISCORD_BOT_TOKEN}`, 'Content-Type': 'application/json' }, body: JSON.stringify(autoBanner(env, msg, 'event')),
+    method: 'POST', headers: { Authorization: `Bot ${env.DISCORD_BOT_TOKEN}`, 'Content-Type': 'application/json' }, body: JSON.stringify(msg), // framed by checkinPost (header strip replaces the banner)
   }));
   const posted = res?.ok ? await res.json().catch(() => null) : null;
   if (posted?.id) await run(env, 'UPDATE events SET checkin_msg = ? WHERE id = ?', posted.id, e.id);
@@ -623,11 +688,11 @@ export async function lockFinalLineup(env, eventId, me = null, loadSite = null, 
   const ids = Object.keys(lineup);
   const names = new Map(answers.map((r) => [r.user_id, r.name]));
   const bench = answers.map((r, i) => ({ rank: i + 1, name: r.name, status: r.status, id: r.user_id })).filter((b) => b.status !== 'no' && !lineup[b.id]);
-  const msg = lineupEmbed(env, { ...e, formation, lineup_phase: 'final' }, lineup, names, { suggested: false, bench });
+  const msg = framed(env, lineupEmbed(env, { ...e, formation, lineup_phase: 'final' }, lineup, names, { suggested: false, bench }), { kind: 'Final XI', stage: 'Locked', tone: 'green', foot: e.by_name ? `Hosted by ${String(e.by_name).slice(0, 30)}` : '' });
   const channel = e.final_lineup_channel || await channelFor(env, 'lineup') || e.discord_channel;
   if (channel && env.DISCORD_BOT_TOKEN) {
     const res = await safely(fetch(`https://discord.com/api/v10/channels/${channel}/messages`, {
-      method: 'POST', headers: { Authorization: `Bot ${env.DISCORD_BOT_TOKEN}`, 'Content-Type': 'application/json' }, body: JSON.stringify(autoBanner(env, msg, 'lineup')),
+      method: 'POST', headers: { Authorization: `Bot ${env.DISCORD_BOT_TOKEN}`, 'Content-Type': 'application/json' }, body: JSON.stringify(msg), // framed: header strip replaces the banner
     }));
     const posted = res?.ok ? await res.json().catch(() => null) : null;
     if (posted?.id) await run(env, 'UPDATE events SET final_lineup_msg = ?, final_lineup_channel = ? WHERE id = ?', posted.id, String(channel), e.id);
@@ -679,11 +744,45 @@ export async function autoFinalLineupFallback(env, loadSite) {
 }
 
 // Refreshes all currently active scheduled Discord posts in place (e.g. your 3 already-scheduled games) without losing RSVPs.
+// Run once after a design change (worker.js hostTelemetrySync): redraws every live matchday post in place with its own
+// answers, line-up and current formation: the Roll Call, the lineup call, the check-in post and the Final XI post.
+// Edits never re-ping anyone. Never throws.
 export async function refreshActiveEventPosts(env) {
-  const rows = await all(env, "SELECT id FROM events WHERE status = 'scheduled' AND discord_msg IS NOT NULL AND discord_channel IS NOT NULL AND start + duration * 60000 > ? ORDER BY start LIMIT 20", Date.now());
-  let refreshed = 0;
-  for (const r of rows) { await refreshEventPost(env, r.id); refreshed++; }
-  return { refreshed, ids: rows.map((r) => r.id) };
+  const rows = await all(env, "SELECT * FROM events WHERE status = 'scheduled' AND start + duration * 60000 > ? ORDER BY start LIMIT 20", Date.now());
+  const done = { roll: 0, call: 0, checkin: 0, final: 0 };
+  const tok = env.DISCORD_BOT_TOKEN_MATCHDAY || env.DISCORD_BOT_TOKEN;
+  const patch = async (channel, msgId, msg) => {
+    const tokens = [...new Set([env.DISCORD_BOT_TOKEN_MATCHDAY, env.DISCORD_BOT_TOKEN].filter(Boolean))];
+    for (const t of tokens) {
+      const res = await safely(fetch(`https://discord.com/api/v10/channels/${channel}/messages/${msgId}`, {
+        method: 'PATCH', headers: { Authorization: `Bot ${t}`, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ components: msg.components, flags: msg.flags, allowed_mentions: { parse: [] } }),
+      }));
+      if (res?.ok) return true;
+    }
+    return false;
+  };
+  for (const e of rows) {
+    try {
+      if (e.discord_msg && e.discord_channel) { await refreshEventPost(env, e.id); done.roll++; }
+      if (!tok) continue;
+      const answers = await rsvpRows(env, e.id);
+      if (e.lineup_msg && (e.lineup_channel || e.discord_channel)) {
+        const { msg } = await lineupCallMessage(env, e, answers, parse(e.lineup, {}));
+        if (await patch(e.lineup_channel || e.discord_channel, e.lineup_msg, msg)) done.call++;
+      }
+      if (e.checkin_msg && e.discord_channel) { await refreshCheckinPost(env, e.id); done.checkin++; }
+      if (e.final_lineup_msg && (e.final_lineup_channel || e.discord_channel)) {
+        const formation = FORMATIONS[e.formation] ? e.formation : '3-5-2', lineup = parse(e.lineup, {});
+        const names = new Map(answers.map((r) => [r.user_id, r.name]));
+        const bench = answers.map((r, i) => ({ rank: i + 1, name: r.name, status: r.status, id: r.user_id })).filter((b) => b.status !== 'no' && !lineup[b.id]);
+        const msg = framed(env, lineupEmbed(env, { ...e, formation, lineup_phase: 'final' }, lineup, names, { suggested: false, bench }), { kind: 'Final XI', stage: 'Locked', tone: 'green', foot: e.by_name ? `Hosted by ${String(e.by_name).slice(0, 30)}` : '' });
+        if (await patch(e.final_lineup_channel || e.discord_channel, e.final_lineup_msg, msg)) done.final++;
+      }
+    } catch (err) { console.log('matchday refresh failed for', e.id, err.message); }
+  }
+  console.log('matchday posts refreshed', JSON.stringify(done));
+  return { ...done, ids: rows.map((r) => r.id) };
 }
 
 async function nightRoute(p, method, body, me, env, log, loadSite, url) {
@@ -773,7 +872,9 @@ const HAND = {
   '4-4-2': [['GK', 50, 90], ['LB', 14, 70], ['LCB', 37, 75], ['RCB', 63, 75], ['RB', 86, 70], ['LM', 14, 44], ['LCM', 38, 50], ['RCM', 62, 50], ['RM', 86, 44], ['LS', 38, 18], ['RS', 62, 18]],
   '4-2-3-1': [['GK', 50, 90], ['LB', 14, 70], ['LCB', 37, 75], ['RCB', 63, 75], ['RB', 86, 70], ['LDM', 38, 57], ['RDM', 62, 57], ['LAM', 20, 34], ['CAM', 50, 37], ['RAM', 80, 34], ['ST', 50, 14]],
   '4-1-2-1-2': [['GK', 50, 90], ['LB', 14, 70], ['LCB', 37, 75], ['RCB', 63, 75], ['RB', 86, 70], ['CDM', 50, 60], ['LCM', 30, 47], ['RCM', 70, 47], ['CAM', 50, 34], ['LS', 38, 16], ['RS', 62, 16]],
-  '3-5-2': [['GK', 50, 90], ['LCB', 27, 74], ['CB', 50, 77], ['RCB', 73, 74], ['LWB', 11, 50], ['LCM', 34, 50], ['CDM', 50, 58], ['RCM', 66, 50], ['RWB', 89, 50], ['LS', 38, 17], ['RS', 62, 17]],
+  // The club plays 3-5-2 with a CAM (LM LDM RDM RM / CAM, same as the site and the club tactics plan): '3-5-2' comes from SHAPES.
+  // The old hand-placed wing-back + CDM version stays available under its own name.
+  '3-5-2 (CDM)': [['GK', 50, 90], ['LCB', 27, 74], ['CB', 50, 77], ['RCB', 73, 74], ['LWB', 11, 50], ['LCM', 34, 50], ['CDM', 50, 58], ['RCM', 66, 50], ['RWB', 89, 50], ['LS', 38, 17], ['RS', 62, 17]],
   '5-3-2': [['GK', 50, 90], ['LWB', 10, 64], ['LCB', 30, 74], ['CB', 50, 77], ['RCB', 70, 74], ['RWB', 90, 64], ['LCM', 30, 48], ['CM', 50, 52], ['RCM', 70, 48], ['LS', 38, 18], ['RS', 62, 18]],
 };
 // zn10: every FC 27 tactic-builder shape (29, same list as next/data/formations.json), back line first, rows split by ' / '.
@@ -868,7 +969,7 @@ export function checkinMessage(env, e, rsvps = [], checkins = [], { ping = null,
 export async function checkinPost(env, e, rsvps, checkins, opts = {}) {
   const posOf = (r) => parse(e.type === 'rush' ? r.rush_positions : r.positions, [])[0] ?? '';
   const roster = await rosterBlock(env, e.id, rsvps, checkins, { mode: 'checkin', posOf, title: 'Check-in', sub: label(e) });
-  return checkinMessage(env, e, rsvps, checkins, { ...opts, roster });
+  return framed(env, checkinMessage(env, e, rsvps, checkins, { ...opts, roster }), { kind: 'Check-in', stage: 'Open', tone: 'green', foot: e.by_name ? `Hosted by ${String(e.by_name).slice(0, 30)}` : '' });
 }
 // Keeps that post live as people check in or out. Never throws.
 export async function refreshCheckinPost(env, id) {

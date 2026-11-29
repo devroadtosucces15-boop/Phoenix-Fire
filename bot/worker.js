@@ -43,6 +43,7 @@ import { ROLE_HELP, syncAll } from './discordroles.js';
 import { can, discordRole, flagOn, loadFlagOverrides, withFlagOverrides } from './roles.js';
 import { withOrgEnv } from './orgconfig.js';
 import { mediaCron, serveMedia } from './media.js';
+import { serveStrip } from './mdkit.js';
 import { exportContent } from './exportcontent.js';
 import { checkUptime } from './monitor.js';
 import { runSpike, spikeReport } from './aispike.js';
@@ -116,7 +117,7 @@ export default {
     job('updateLive', () => updateLive(env).catch((e) => console.log('live check failed', e.message))); // P1.3 live banner
     job('checkUptime', () => checkUptime(env).catch((e) => console.log('uptime monitor failed', e.message))); // P11.2 24/7 monitor
     job('checkProfanity', () => checkProfanity(env).then(() => cleanBonus(env)).catch((e) => console.log('profanity check failed', e.message))); // P11.4
-    job('hostTelemetrySync', () => once(env, 'host-pro-telemetry-v9').then((go) => go ? refreshActiveEventPosts(env) : null).catch((e) => console.log('host sync failed', e.message)));
+    job('hostTelemetrySync', () => once(env, 'host-pro-telemetry-v11-matchday-look').then((go) => go ? refreshActiveEventPosts(env) : null).catch((e) => console.log('host sync failed', e.message)));
     job('eventReminders', () => eventReminders(env).then(() => closeDue(env)).then(() => hotwDue(env)).then(() => scoreDue(env)).then(() => notifyCron(env)).catch((e) => console.log('notify cron failed', e.message))); // P3.3 event reminders, P4.1 awards, P6.2 highlight of the week, P3.8 predictions, then P7.1 DMs + reminders
     job('mediaCron', () => mediaCron(env).catch((e) => console.log('media guard failed', e.message))); // P6.1b R2 storage guard (hourly)
     const site = (env.SITE_URL || '').replace(/\/?$/, '/');
@@ -151,6 +152,7 @@ export default {
     const path = new URL(request.url).pathname;
     if (path.startsWith('/crest/')) return crestProxy(path, ctx);
     if (path.startsWith('/media/')) return serveMedia(request, env, path.slice(7)); // P6.1b feed photos/clips (R2)
+    if (path === '/strip.png') return serveStrip(request, ctx); // matchday header / separator / footer strips (bot/mdkit.js)
     env = appEnv(await withOrgEnv(env), 'core'); // Discord server + role IDs from the Organization config; login + API use core
     if (path.startsWith('/auth/') || path.startsWith('/api/')) {
       const site = (env.SITE_URL || '').replace(/\/?$/, '/');
@@ -315,7 +317,7 @@ export default {
     if (i.type === 3 && LFG_ID.test(i.data?.custom_id ?? '')) {
       try { return json(await lfgButton(i, env, await memberOf(i, who, env), who, Date.now(), ctx)); } catch (e) { return json(privateNote(`⚠️ ${e.message}`)); }
     }
-    if (i.type === 3 && HOST_FLOW_RE.test(i.data?.custom_id ?? '')) { // 4-Stage Pro Telemetry Matchday buttons & selects
+    if ((i.type === 3 || i.type === 5) && HOST_FLOW_RE.test(i.data?.custom_id ?? '')) { // type 5 = the Edit Event form // 4-Stage Pro Telemetry Matchday buttons & selects
       try {
         const loadSite = (f) => load(site, f, ctx);
         return json(await hostFlowInteraction(i, env, await memberOf(i, who, env), who, loadSite));

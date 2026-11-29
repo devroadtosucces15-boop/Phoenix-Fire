@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { GLYPHS } from '../bot/iconset.mjs';
 import { FORMATIONS, eventMessage } from '../bot/events.js';
 import { hostBody, formationChoices } from '../bot/host.js';
 import { normalizeFormationSlots, solveSuggestedXI, rollCallSvg, lineupStageSvg } from '../bot/hostgraphic.js';
@@ -14,7 +15,8 @@ test('FORMATIONS includes all 30 shapes including both 3-5-2 (CDM) and 3-5-2 (CA
   assert.ok(FORMATIONS['3-5-2'], '3-5-2 exists');
   assert.ok(FORMATIONS['3-5-2 (CAM)'], '3-5-2 (CAM) exists');
   assert.ok(Object.keys(FORMATIONS).length >= 30, `expected >= 30 formations, got ${Object.keys(FORMATIONS).length}`);
-  assert.ok(FORMATIONS['3-5-2'].some(([s]) => s === 'CDM'), '3-5-2 has CDM');
+  assert.deepEqual(FORMATIONS['3-5-2'].map(([s]) => s).sort(), ['CAM', 'CB', 'GK', 'LCB', 'LDM', 'LM', 'LS', 'RCB', 'RDM', 'RM', 'RS'], 'club 3-5-2 is LM LDM RDM RM / CAM');
+assert.ok(FORMATIONS['3-5-2 (CDM)'].some(([s]) => s === 'CDM'), 'old wing-back 3-5-2 (CDM) still exists');
   assert.ok(FORMATIONS['3-5-2 (CAM)'].some(([s]) => s === 'CAM'), '3-5-2 (CAM) has CAM');
   assert.ok(formationChoices('3-5-2').length >= 2, 'formationChoices returns both 3-5-2 variants');
 });
@@ -32,7 +34,7 @@ test('cleanPref supports up to 3 formation-exact positions (1 Primary + 2 Flex)'
 });
 
 test('3-pass Suggested XI solver performs 1-step flex shift to fill uncovered slot', () => {
-  const slots = normalizeFormationSlots(FORMATIONS['3-5-2']);
+  const slots = normalizeFormationSlots(FORMATIONS['3-5-2 (CDM)']);
   const rsvps = [
     { user_id: '1', name: 'Mateo', status: 'yes', prefs: ['LS', 'RS'] },
     { user_id: '2', name: 'Diego', status: 'yes', prefs: ['LS', 'RS'] },
@@ -43,6 +45,9 @@ test('3-pass Suggested XI solver performs 1-step flex shift to fill uncovered sl
   assert.equal(res.assigned.LS.p.name, 'Mateo');
   assert.equal(res.assigned.RS.p.name, 'Diego');
   assert.equal(res.assigned.RWB.p.name, 'Eli');
+  // club 3-5-2 (CAM): a wing-back pick lands on the matching wide midfield slot
+  const cam = solveSuggestedXI(normalizeFormationSlots(FORMATIONS['3-5-2']), rsvps, stats);
+  assert.equal(cam.assigned.RM.p.name, 'Eli');
 });
 
 test('rollCallSvg renders matte-black + glowing gold + max-3 avatar overflow + >12 roster overflow', () => {
@@ -57,6 +62,11 @@ test('rollCallSvg renders matte-black + glowing gold + max-3 avatar overflow + >
   assert.ok(svg.includes('opacity="0.34"'), 'dimmed icon watermark inside circle');
   assert.ok(svg.includes('+2'), 'max-3 avatar overflow +2 circle for 5 LS players');
   assert.ok(svg.includes('+3 MORE SIGNED UP'), 'roster overflow bar for 15 players');
+  assert.equal((svg.match(/y="49" width="[\d.]+" height="6" rx="3"/g) ?? []).length, slots.length, 'slot meter: one segment per formation slot');
+  const f1 = rollCallSvg({ formation: '3-5-2', slots, rsvps, avgOvr: 8.34 }, new Map(), { t: 0.1 });
+  const f2 = rollCallSvg({ formation: '3-5-2', slots, rsvps, avgOvr: 8.34 }, new Map(), { t: 0.6 });
+  assert.ok(f1 !== f2 && f1.includes('rcGlow') && !svg.includes('rcGlow'), 'GIF frames differ and glow only in animated frames');
+  assert.ok(f2.includes('REPLIED') && f2.includes('rcBar'), 'second half of the loop shows the replies bar');
   assert.ok(!/norex/i.test(svg), 'zero NOREX branding');
 });
 
@@ -90,6 +100,15 @@ test('eventMessage builds Pro Telemetry Roll Call with Squad Hub accessory and M
   assert.ok(s.includes('pf:h:9:override'), 'override button present');
   assert.ok(s.includes('pf:h:9:xi'), 'Suggested XI button present');
   assert.ok(s.includes('pf:h:9:roster'), 'Roster button present');
+  const rows = msg.components.at(-1).components.filter((c) => c.type === 1).map((r) => r.components.length);
+  assert.deepEqual(rows, [3, 2, 1, 2, 2, 1], 'squad grid 3/2/1 and manager grid 2/2/1');
+  for (const l of ['Best XI', 'Squad Timeline', 'Club Hub', 'Close Sign-ups', 'Override Player', 'Edit Event', 'Reschedule', 'Cancel Event']) assert.ok(s.includes(l), `${l} button`);
+  assert.ok(s.includes('SQUAD CONTROLS') && s.includes('pf:h:9:edit'), 'squad controls label and Edit Event button');
+  const btn = (id) => msg.components.at(-1).components.filter((c) => c.type === 1).flatMap((r) => r.components).find((b) => b.custom_id === id);
+  assert.equal(btn('pf:h:9:no').style, 4, 'Out stays red'); assert.equal(btn('pf:h:9:cancel').style, 4, 'Cancel Event stays red'); assert.equal(btn('pf:h:9:xi').style, 1, 'Best XI stays blurple');
+  assert.ok(s.includes('In · 0') && s.includes('Maybe · 0') && s.includes('Out · 0'), 'live counts in the answer labels');
+  assert.ok(!/"description"/.test(s), 'no alt text, so Discord draws no ALT badge on the picture');
+  for (const n of ['md_in', 'md_maybe', 'md_out', 'md_xi', 'md_timeline', 'md_hub', 'md_close', 'md_override', 'md_edit', 'md_time', 'md_cancel', 'md_cal', 'md_kick', 'md_pitch', 'md_trophy']) assert.ok(GLYPHS[n], `${n} icon exists`);
 });
 
 console.log(`All ${passed} tests passed.`);
