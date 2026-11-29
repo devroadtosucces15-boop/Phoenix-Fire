@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-11-29T11:01:59.949Z",
+ "fetchedAt": "2026-11-29T19:17:28.903Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -37,7 +37,7 @@
  "overall": {
   "clubId": "2484",
   "bestDivision": "1",
-  "bestFinishGroup": "3",
+  "bestFinishGroup": "4",
   "finishesInDivision1Group1": "0",
   "finishesInDivision2Group1": "0",
   "finishesInDivision3Group1": "0",
@@ -219,42 +219,6 @@
    "prevGoals5": "0",
    "prevGoals6": "1",
    "prevGoals7": "1",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "defender"
-  },
-  {
-   "name": "Bantu Vikng",
-   "gamesPlayed": "17",
-   "winRate": "76",
-   "goals": "0",
-   "assists": "0",
-   "cleanSheetsDef": "6",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "0",
-   "passesMade": "154",
-   "passSuccessRate": "92",
-   "ratingAve": "6.8",
-   "tacklesMade": "8",
-   "tackleSuccessRate": "57",
-   "proName": "Vikng",
-   "proPos": "5",
-   "proStyle": "0",
-   "proHeight": "193",
-   "proNationality": "14",
-   "proOverall": "86",
-   "proOverallStr": "86",
-   "manOfTheMatch": "0",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
    "prevGoals8": "0",
    "prevGoals9": "0",
    "prevGoals10": "0",
@@ -1453,7 +1417,7 @@
   "midfielder": 5,
   "goalkeeper": 5,
   "forward": 15,
-  "defender": 11
+  "defender": 10
  },
  "career": [
   {
@@ -1507,17 +1471,6 @@
    "goals": "153",
    "assists": "164",
    "manOfTheMatch": "29",
-   "ratingAve": "7.0",
-   "prevGoals": "0",
-   "favoritePosition": "defender"
-  },
-  {
-   "name": "Bantu Vikng",
-   "proPos": "5",
-   "gamesPlayed": "51",
-   "goals": "2",
-   "assists": "2",
-   "manOfTheMatch": "0",
    "ratingAve": "7.0",
    "prevGoals": "0",
    "favoritePosition": "defender"
@@ -1893,6 +1846,6 @@
   "promotions": 5,
   "relegations": 0,
   "rep": 4,
-  "fetchedAt": "2026-11-29T11:01:59.949Z"
+  "fetchedAt": "2026-11-29T19:17:28.903Z"
  }
 }

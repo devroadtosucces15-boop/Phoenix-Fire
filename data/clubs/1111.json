@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-11-29T11:01:59.949Z",
+ "fetchedAt": "2026-11-29T19:17:28.903Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -151,42 +151,6 @@
    "prevGoals9": "0",
    "prevGoals10": "1",
    "favoritePosition": "forward"
-  },
-  {
-   "name": "Bantu Vikng",
-   "gamesPlayed": "10",
-   "winRate": "70",
-   "goals": "0",
-   "assists": "2",
-   "cleanSheetsDef": "1",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "0",
-   "passesMade": "162",
-   "passSuccessRate": "88",
-   "ratingAve": "7.7",
-   "tacklesMade": "12",
-   "tackleSuccessRate": "52",
-   "proName": "Vikng",
-   "proPos": "5",
-   "proStyle": "0",
-   "proHeight": "193",
-   "proNationality": "14",
-   "proOverall": "84",
-   "proOverallStr": "84",
-   "manOfTheMatch": "0",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "defender"
   },
   {
    "name": "zouz94230",
@@ -1813,7 +1777,7 @@
   "midfielder": 6,
   "goalkeeper": 3,
   "forward": 14,
-  "defender": 7
+  "defender": 6
  },
  "career": [
   {
@@ -1894,26 +1858,15 @@
    "favoritePosition": "defender"
   },
   {
-   "name": "Bantu Vikng",
-   "proPos": "5",
-   "gamesPlayed": "51",
-   "goals": "2",
-   "assists": "2",
-   "manOfTheMatch": "0",
-   "ratingAve": "7.0",
-   "prevGoals": "0",
-   "favoritePosition": "defender"
-  },
-  {
    "name": "zouz94230",
-   "proPos": "14",
-   "gamesPlayed": "226",
-   "goals": "123",
-   "assists": "94",
-   "manOfTheMatch": "38",
+   "proPos": "25",
+   "gamesPlayed": "233",
+   "goals": "151",
+   "assists": "99",
+   "manOfTheMatch": "41",
    "ratingAve": "7.6",
-   "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "prevGoals": "5",
+   "favoritePosition": "forward"
   },
   {
    "name": "MV33xChris",
@@ -2072,12 +2025,12 @@
   {
    "name": "Ana Montana8022",
    "proPos": "25",
-   "gamesPlayed": "66",
-   "goals": "24",
-   "assists": "41",
-   "manOfTheMatch": "3",
-   "ratingAve": "7.2",
-   "prevGoals": "0",
+   "gamesPlayed": "71",
+   "goals": "31",
+   "assists": "44",
+   "manOfTheMatch": "4",
+   "ratingAve": "7.3",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2104,14 +2057,14 @@
   },
   {
    "name": "MejMech",
-   "proPos": "25",
-   "gamesPlayed": "724",
-   "goals": "553",
-   "assists": "560",
+   "proPos": "0",
+   "gamesPlayed": "735",
+   "goals": "559",
+   "assists": "583",
    "manOfTheMatch": "159",
-   "ratingAve": "7.6",
+   "ratingAve": "7.5",
    "prevGoals": "1",
-   "favoritePosition": "forward"
+   "favoritePosition": "goalkeeper"
   },
   {
    "name": "Lucus1997",
@@ -2269,14 +2222,14 @@
   },
   {
    "name": "Jaliens45",
-   "proPos": "25",
-   "gamesPlayed": "93",
+   "proPos": "5",
+   "gamesPlayed": "94",
    "goals": "18",
    "assists": "28",
    "manOfTheMatch": "6",
    "ratingAve": "7.1",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "defender"
   },
   {
    "name": "x_MrMike_x",
@@ -2336,8 +2289,8 @@
   {
    "name": "Morpho Vs All",
    "proPos": "14",
-   "gamesPlayed": "427",
-   "goals": "216",
+   "gamesPlayed": "428",
+   "goals": "217",
    "assists": "175",
    "manOfTheMatch": "55",
    "ratingAve": "7.4",
@@ -2363,6 +2316,6 @@
   "promotions": 5,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-11-29T11:01:59.949Z"
+  "fetchedAt": "2026-11-29T19:17:28.903Z"
  }
 }

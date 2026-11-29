@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-11-29T11:01:59.949Z",
+ "fetchedAt": "2026-11-29T19:17:28.903Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -187,78 +187,6 @@
    "prevGoals9": "0",
    "prevGoals10": "0",
    "favoritePosition": "goalkeeper"
-  },
-  {
-   "name": "Bantu Vikng",
-   "gamesPlayed": "21",
-   "winRate": "90",
-   "goals": "2",
-   "assists": "0",
-   "cleanSheetsDef": "14",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "33",
-   "passesMade": "176",
-   "passSuccessRate": "93",
-   "ratingAve": "6.8",
-   "tacklesMade": "8",
-   "tackleSuccessRate": "44",
-   "proName": "Vikng",
-   "proPos": "5",
-   "proStyle": "0",
-   "proHeight": "183",
-   "proNationality": "14",
-   "proOverall": "81",
-   "proOverallStr": "81",
-   "manOfTheMatch": "0",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "1",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "1",
-   "prevGoals10": "0",
-   "favoritePosition": "defender"
-  },
-  {
-   "name": "zouz94230",
-   "gamesPlayed": "3",
-   "winRate": "33",
-   "goals": "1",
-   "assists": "0",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "20",
-   "passesMade": "44",
-   "passSuccessRate": "78",
-   "ratingAve": "6.6",
-   "tacklesMade": "1",
-   "tackleSuccessRate": "4",
-   "proName": "J. Zouzinho",
-   "proPos": "14",
-   "proStyle": "0",
-   "proHeight": "175",
-   "proNationality": "108",
-   "proOverall": "82",
-   "proOverallStr": "82",
-   "manOfTheMatch": "0",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "2",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "midfielder"
   },
   {
    "name": "MV33xChris",
@@ -1774,10 +1702,10 @@
   }
  ],
  "positionCount": {
-  "midfielder": 7,
+  "midfielder": 6,
   "goalkeeper": 5,
   "forward": 8,
-  "defender": 2
+  "defender": 1
  },
  "career": [
   {
@@ -1858,28 +1786,6 @@
    "favoritePosition": "forward"
   },
   {
-   "name": "Bantu Vikng",
-   "proPos": "5",
-   "gamesPlayed": "51",
-   "goals": "2",
-   "assists": "2",
-   "manOfTheMatch": "0",
-   "ratingAve": "7.0",
-   "prevGoals": "0",
-   "favoritePosition": "defender"
-  },
-  {
-   "name": "zouz94230",
-   "proPos": "14",
-   "gamesPlayed": "226",
-   "goals": "123",
-   "assists": "94",
-   "manOfTheMatch": "38",
-   "ratingAve": "7.6",
-   "prevGoals": "0",
-   "favoritePosition": "midfielder"
-  },
-  {
    "name": "MV33xChris",
    "proPos": "25",
    "gamesPlayed": "249",
@@ -1948,12 +1854,12 @@
   {
    "name": "Ana Montana8022",
    "proPos": "25",
-   "gamesPlayed": "66",
-   "goals": "24",
-   "assists": "41",
-   "manOfTheMatch": "3",
-   "ratingAve": "7.2",
-   "prevGoals": "0",
+   "gamesPlayed": "71",
+   "goals": "31",
+   "assists": "44",
+   "manOfTheMatch": "4",
+   "ratingAve": "7.3",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2145,14 +2051,14 @@
   },
   {
    "name": "Jaliens45",
-   "proPos": "25",
-   "gamesPlayed": "93",
+   "proPos": "5",
+   "gamesPlayed": "94",
    "goals": "18",
    "assists": "28",
    "manOfTheMatch": "6",
    "ratingAve": "7.1",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "defender"
   },
   {
    "name": "Ghostz_x12",
@@ -2316,6 +2222,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-11-29T11:01:59.949Z"
+  "fetchedAt": "2026-11-29T19:17:28.903Z"
  }
 }
