@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-11-28T21:24:15.511Z",
+ "fetchedAt": "2026-11-29T02:08:59.254Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -550,11 +550,11 @@
   {
    "name": "ManiManolo88",
    "proPos": "14",
-   "gamesPlayed": "38",
+   "gamesPlayed": "45",
    "goals": "6",
    "assists": "4",
-   "manOfTheMatch": "4",
-   "ratingAve": "7.4",
+   "manOfTheMatch": "5",
+   "ratingAve": "7.5",
    "prevGoals": "0",
    "favoritePosition": "midfielder"
   }
@@ -577,6 +577,6 @@
   "promotions": 3,
   "relegations": 1,
   "rep": 0,
-  "fetchedAt": "2026-11-28T21:24:15.511Z"
+  "fetchedAt": "2026-11-29T02:08:59.254Z"
  }
 }
