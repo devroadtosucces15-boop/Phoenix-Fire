@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-11-29T02:31:37.613Z",
+ "fetchedAt": "2026-11-29T11:01:59.949Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -2047,12 +2047,12 @@
   {
    "name": "iTry_Clutxh",
    "proPos": "25",
-   "gamesPlayed": "73",
-   "goals": "28",
-   "assists": "20",
-   "manOfTheMatch": "5",
-   "ratingAve": "7.3",
-   "prevGoals": "0",
+   "gamesPlayed": "84",
+   "goals": "46",
+   "assists": "28",
+   "manOfTheMatch": "9",
+   "ratingAve": "7.4",
+   "prevGoals": "2",
    "favoritePosition": "forward"
   },
   {
@@ -2255,14 +2255,14 @@
   },
   {
    "name": "Slug17-_-",
-   "proPos": "25",
-   "gamesPlayed": "396",
+   "proPos": "14",
+   "gamesPlayed": "398",
    "goals": "432",
    "assists": "441",
-   "manOfTheMatch": "95",
+   "manOfTheMatch": "96",
    "ratingAve": "8.4",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "alicerce-sulista",
@@ -2316,6 +2316,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-11-29T02:31:37.613Z"
+  "fetchedAt": "2026-11-29T11:01:59.949Z"
  }
 }
