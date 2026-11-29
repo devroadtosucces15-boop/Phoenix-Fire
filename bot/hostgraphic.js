@@ -263,8 +263,10 @@ function pitchBaseSvg(px, py, pw, ph) {
 //   style 'label'    hairline · LABEL · hairline (section titles like SQUAD CONTROLS)
 //   style 'ornament' hairline with three stepped diamonds
 //   style 'footer'   club line on the left, a short detail on the right, hairline above
-export function dividerSvg({ style = 'rule', label = '', right = '', org = 'PHOENIX FIRE', motto = 'RISE. BURN. REPEAT.' } = {}) {
-  const W = 600, H = style === 'footer' ? 34 : style === 'label' ? 30 : 22, cy = style === 'footer' ? 6 : H / 2, S = 2;
+//   style 'header'   the footer's mirror for the top of the panel: club · MATCHDAY on the left, event kind and a
+//                    stage pill on the right (stageColor), hairline below
+export function dividerSvg({ style = 'rule', label = '', right = '', org = 'PHOENIX FIRE', motto = 'RISE. BURN. REPEAT.', stage = '', stageColor = '#e3a21a' } = {}) {
+  const W = 600, H = style === 'footer' || style === 'header' ? 34 : style === 'label' ? 30 : 22, cy = style === 'footer' ? 6 : style === 'header' ? 28 : H / 2, S = 2;
   const amber = '#e3a21a', soft = '#f5c451';
   let defs = `<linearGradient id="dvL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="${amber}" stop-opacity="0"/><stop offset=".55" stop-color="${amber}" stop-opacity=".55"/><stop offset="1" stop-color="${soft}"/></linearGradient>`;
   defs += `<linearGradient id="dvR" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="${amber}" stop-opacity="0"/><stop offset=".55" stop-color="${amber}" stop-opacity=".55"/><stop offset="1" stop-color="${soft}"/></linearGradient>`;
@@ -279,6 +281,19 @@ export function dividerSvg({ style = 'rule', label = '', right = '', org = 'PHOE
   } else if (style === 'ornament') {
     b += `<rect x="0" y="${cy - 0.75}" width="${W / 2 - 34}" height="1.5" fill="url(#dvL)"/><rect x="${W / 2 + 34}" y="${cy - 0.75}" width="${W / 2 - 34}" height="1.5" fill="url(#dvR)"/>`;
     b += dia(W / 2 - 20, cy, 3, amber) + dia(W / 2, cy, 5.5, soft) + dia(W / 2 + 20, cy, 3, amber);
+  } else if (style === 'header') {
+    b += `<rect x="0" y="${cy - 0.6}" width="${W}" height="1.2" fill="url(#dvF)"/>`;
+    b += dia(8, 12, 3, soft) + `<text x="18" y="16.5" font-size="12" font-weight="700" letter-spacing="1.6" fill="${amber}" font-family="${FONT}">${esc(org)}<tspan fill="#9aa1ab" font-weight="500" letter-spacing="1.2">\u00a0\u00a0·\u00a0\u00a0MATCHDAY</tspan></text>`;
+    let x = W - 2;
+    if (stage) {
+      const st = esc(String(stage).toUpperCase().slice(0, 18)), w = st.length * 6.6 + 22;
+      x -= w;
+      b += `<rect x="${x}" y="3" width="${w}" height="18" rx="9" fill="${stageColor}" fill-opacity="0.14" stroke="${stageColor}" stroke-opacity="0.8" stroke-width="1"/>`;
+      b += `<circle cx="${x + 10}" cy="12" r="2.6" fill="${stageColor}"/>`;
+      b += `<text x="${x + 17}" y="16" font-size="11" font-weight="700" letter-spacing="1.2" fill="${stageColor}" font-family="${FONT}">${st}</text>`;
+      x -= 10;
+    }
+    if (right) b += `<text x="${x}" y="16.5" font-size="12" font-weight="600" letter-spacing="1.2" text-anchor="end" fill="#9aa1ab" font-family="${FONT}">${esc(String(right).toUpperCase().slice(0, 24))}</text>`;
   } else if (style === 'footer') {
     b += `<rect x="0" y="${cy - 0.6}" width="${W}" height="1.2" fill="url(#dvF)"/>`;
     b += dia(8, 23, 3, soft) + `<text x="18" y="27.5" font-size="12" font-weight="700" letter-spacing="1.6" fill="${amber}" font-family="${FONT}">${esc(org)}<tspan fill="#9aa1ab" font-weight="500" letter-spacing="1.2">\u00a0\u00a0·\u00a0\u00a0${esc(motto)}</tspan></text>`;
