@@ -234,8 +234,17 @@ export function eventMessage(env, e, rsvps = [], heading = '', { ping = null, me
   const stage = cancelled ? '🚫 **CANCELLED**' : locked ? '🔒 **SIGN-UPS CLOSED**' : '🟢 **ROLL CALL OPEN**';
   const kind = EVENT_TYPES[e.type][1].replace(/ session$/i, '').toUpperCase();
   const headTop = `-# ${orgName(env).toUpperCase()} · MATCHDAY · ${kind}\n## ${EVENT_TYPES[e.type][0]} ${heading}${label(e)}`.slice(0, 300);
-  const headWhen = `${em('md_cal')} **<t:${unix}:F>**\n${em('md_kick')} Kick-off **<t:${unix}:R>**  ·  ${em('md_pitch')} **\`${formation}\`**\n-# ${stage}`;
-  const headNote = e.notes ? `> ${em('md_trophy')} **${String(e.notes).replace(/\s+/g, ' ').slice(0, 200)}**` : null;
+  // One icon per line, each line short enough to sit beside the crest on a phone without wrapping, so no icon ends up
+  // alone on a line with its text below it: date, kick-off time + countdown, formation, then the stage.
+  const headWhen = [
+    `${em('md_cal')} **<t:${unix}:D>**`,
+    `${em('md_kick')} **<t:${unix}:t>**  ·  <t:${unix}:R>`,
+    `${em('md_pitch')} **\`${formation}\`**`,
+    `-# ${stage}`,
+  ].join('\n');
+  // Notes are the host's own words: an italic quote with their name, so they never read as part of the template.
+  const host = String(e.by_name ?? '').trim().slice(0, 40);
+  const headNote = e.notes ? `> ${em('md_note')} *“${String(e.notes).replace(/\s+/g, ' ').replace(/[*_`~|>]/g, '').slice(0, 200)}”*\n> -# — ${host ? `**${host}**, host` : 'host note'}` : null;
   const count = (st) => rsvps.filter((r) => r.status === st).length;
   // Buttons in fixed grids (gridRows pads labels so each row spans the panel the same way on every phone):
   //   squad    In · Maybe · Out  /  Best XI · Squad Timeline  /  Club Hub (full width)

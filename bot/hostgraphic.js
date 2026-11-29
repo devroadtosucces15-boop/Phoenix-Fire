@@ -255,6 +255,41 @@ function pitchBaseSvg(px, py, pw, ph) {
     <rect x="${cx - 95}" y="${iy + ih - 68}" width="190" height="68" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2"/>`;
 }
 
+// ---------- Custom separators and footer strips (proposal) ----------
+// Thin transparent PNGs meant for a one-item media gallery: Discord stretches a gallery picture to the full panel width
+// on every screen, so unlike text rules these always span edge to edge. Transparent, with amber that reads on both the
+// dark and the light panel. 600 units wide, drawn at 2x.
+//   style 'rule'     gold hairline that fades at both ends, small diamond in the middle
+//   style 'label'    hairline · LABEL · hairline (section titles like SQUAD CONTROLS)
+//   style 'ornament' hairline with three stepped diamonds
+//   style 'footer'   club line on the left, a short detail on the right, hairline above
+export function dividerSvg({ style = 'rule', label = '', right = '', org = 'PHOENIX FIRE', motto = 'RISE. BURN. REPEAT.' } = {}) {
+  const W = 600, H = style === 'footer' ? 34 : style === 'label' ? 30 : 22, cy = style === 'footer' ? 6 : H / 2, S = 2;
+  const amber = '#e3a21a', soft = '#f5c451';
+  let defs = `<linearGradient id="dvL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="${amber}" stop-opacity="0"/><stop offset=".55" stop-color="${amber}" stop-opacity=".55"/><stop offset="1" stop-color="${soft}"/></linearGradient>`;
+  defs += `<linearGradient id="dvR" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="${amber}" stop-opacity="0"/><stop offset=".55" stop-color="${amber}" stop-opacity=".55"/><stop offset="1" stop-color="${soft}"/></linearGradient>`;
+  defs += `<linearGradient id="dvF" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="${amber}" stop-opacity="0"/><stop offset=".2" stop-color="${amber}" stop-opacity=".6"/><stop offset=".8" stop-color="${amber}" stop-opacity=".6"/><stop offset="1" stop-color="${amber}" stop-opacity="0"/></linearGradient>`;
+  const dia = (x, y, r, fill) => `<path d="M${x} ${y - r}L${x + r} ${y}L${x} ${y + r}L${x - r} ${y}Z" fill="${fill}"/>`;
+  let b = '';
+  if (style === 'label') {
+    const txt = esc(String(label).toUpperCase().slice(0, 28)), half = Math.min(250, txt.length * 5.6 + 22);
+    b += `<rect x="0" y="${cy - 0.75}" width="${W / 2 - half}" height="1.5" fill="url(#dvL)"/><rect x="${W / 2 + half}" y="${cy - 0.75}" width="${W / 2 - half}" height="1.5" fill="url(#dvR)"/>`;
+    b += dia(W / 2 - half + 7, cy, 3.2, soft) + dia(W / 2 + half - 7, cy, 3.2, soft);
+    b += `<text x="${W / 2}" y="${cy + 5}" font-size="14" font-weight="700" letter-spacing="2.4" text-anchor="middle" fill="${amber}" font-family="${FONT}">${txt}</text>`;
+  } else if (style === 'ornament') {
+    b += `<rect x="0" y="${cy - 0.75}" width="${W / 2 - 34}" height="1.5" fill="url(#dvL)"/><rect x="${W / 2 + 34}" y="${cy - 0.75}" width="${W / 2 - 34}" height="1.5" fill="url(#dvR)"/>`;
+    b += dia(W / 2 - 20, cy, 3, amber) + dia(W / 2, cy, 5.5, soft) + dia(W / 2 + 20, cy, 3, amber);
+  } else if (style === 'footer') {
+    b += `<rect x="0" y="${cy - 0.6}" width="${W}" height="1.2" fill="url(#dvF)"/>`;
+    b += dia(8, 23, 3, soft) + `<text x="18" y="27.5" font-size="12" font-weight="700" letter-spacing="1.6" fill="${amber}" font-family="${FONT}">${esc(org)}<tspan fill="#9aa1ab" font-weight="500" letter-spacing="1.2">\u00a0\u00a0·\u00a0\u00a0${esc(motto)}</tspan></text>`;
+    if (right) b += `<text x="${W - 4}" y="27.5" font-size="12" font-weight="600" letter-spacing="1.2" text-anchor="end" fill="#9aa1ab" font-family="${FONT}">${esc(String(right).toUpperCase().slice(0, 34))}</text>`;
+  } else {
+    b += `<rect x="0" y="${cy - 0.75}" width="${W / 2 - 12}" height="1.5" fill="url(#dvL)"/><rect x="${W / 2 + 12}" y="${cy - 0.75}" width="${W / 2 - 12}" height="1.5" fill="url(#dvR)"/>`;
+    b += dia(W / 2, cy, 4.5, soft);
+  }
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W * S}" height="${H * S}" viewBox="0 0 ${W} ${H}"><defs>${defs}</defs>${b}</svg>`;
+}
+
 // ---------- Stage 1: Roll Call (/host) Pro Telemetry SVG ----------
 // anim: { t } in [0, 1) draws one frame of the 4-second looping GIF; null (default) = the still PNG, unchanged.
 // Motion, all tied to what the card says: a steady gold glow round the frame that breathes, open positions that fade
@@ -365,7 +400,7 @@ export function rollCallSvg(model, faces = new Map(), anim = null) {
     const cy = Math.round(py + (s.y / 100) * ph);
     const st = CAT_STYLE[s.cat] ?? CAT_STYLE.def;
     const d = bySlot[s.id] ?? { primary: [], flex: [] };
-    const r = 26;
+    const r = 32; // bigger nodes (was 26) so positions read easily on a phone
     const cid = `nc${clipN++}`;
     defs += `<clipPath id="${cid}"><circle cx="${cx}" cy="${cy}" r="${r - 1}"/></clipPath>`;
     // Circle + faded custom watermark icon (clip-path on outer <g> so transform doesn't shift clip coords)
@@ -374,51 +409,51 @@ export function rollCallSvg(model, faces = new Map(), anim = null) {
     if (!open && on) body += `<circle cx="${cx}" cy="${cy}" r="${(r + 4 + 3 * breathe).toFixed(2)}" fill="${st.ring}" fill-opacity="${f3(0.12 + 0.14 * breathe)}"/>`;
     if (open && on) {
       const rp = (t * 2) % 1; // a ripple leaves the open slot twice per loop
-      body += `<circle cx="${cx}" cy="${cy}" r="${(r + 2 + 16 * rp).toFixed(2)}" fill="none" stroke="${ring}" stroke-width="2" stroke-opacity="${f3(0.7 * (1 - rp))}"/>`;
+      body += `<circle cx="${cx}" cy="${cy}" r="${(r + 2 + 18 * rp).toFixed(2)}" fill="none" stroke="${ring}" stroke-width="2" stroke-opacity="${f3(0.7 * (1 - rp))}"/>`;
     }
     body += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${open && on ? mix(st.bg, '#1f2125', blink) : st.bg}" stroke="${ring}" stroke-width="2.8"${open && on ? ' stroke-dasharray="6 4"' : ''}/>`;
-    body += `<g clip-path="url(#${cid})"><g opacity="${open && on ? f3(0.34 * (1 - 0.6 * blink)) : '0.34'}" transform="translate(${cx - 23},${cy - 23}) scale(1.92)">${emblemPath(s.id, s.cat, st.fill)}</g></g>`;
-    body += `<text x="${cx}" y="${cy + 5.5}" font-size="${s.id.length > 3 ? 12.5 : 14.5}" font-weight="800" text-anchor="middle" fill="#ffffff" font-family="${FONT}">${esc(s.id)}</text>`;
+    body += `<g clip-path="url(#${cid})"><g opacity="${open && on ? f3(0.34 * (1 - 0.6 * blink)) : '0.34'}" transform="translate(${cx - 28},${cy - 28}) scale(2.33)">${emblemPath(s.id, s.cat, st.fill)}</g></g>`;
+    body += `<text x="${cx}" y="${cy + 6.5}" font-size="${s.id.length > 3 ? 15 : 17.5}" font-weight="800" text-anchor="middle" fill="#ffffff" font-family="${FONT}">${esc(s.id)}</text>`;
 
     // Side-by-side avatar pill (max 3 + +N 4th circle)
-    let belowY = cy + r + 10;
+    let belowY = cy + r + 12;
     if (d.primary.length > 0) {
       const shown = d.primary.slice(0, 3);
       const extra = d.primary.length - shown.length;
       const totalDots = shown.length + (extra > 0 ? 1 : 0);
-      const pillW = totalDots * 22 + 16;
+      const pillW = totalDots * 27 + 19;
       const pillX = cx - pillW / 2;
-      body += `<rect x="${pillX}" y="${cy + r - 6}" width="${pillW}" height="28" rx="14" fill="#0a0705" fill-opacity="0.9" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.2"/>`;
+      body += `<rect x="${pillX}" y="${cy + r - 7}" width="${pillW}" height="34" rx="17" fill="#0a0705" fill-opacity="0.9" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.2"/>`;
       shown.forEach((p, idx) => {
-        const ax = pillX + 19 + idx * 22;
-        const ay = cy + r + 8;
+        const ax = pillX + 23 + idx * 27;
+        const ay = cy + r + 10;
         const uri = faces.get(String(p.user_id ?? p.id));
         if (uri) {
           const aid = `av${clipN++}`;
-          defs += `<clipPath id="${aid}"><circle cx="${ax}" cy="${ay}" r="11"/></clipPath>`;
-          body += `<image href="${uri}" x="${ax - 11}" y="${ay - 11}" width="22" height="22" preserveAspectRatio="xMidYMid slice" clip-path="url(#${aid})"/>`;
-          body += `<circle cx="${ax}" cy="${ay}" r="11" fill="none" stroke="#0a0705" stroke-width="1.8"/>`;
+          defs += `<clipPath id="${aid}"><circle cx="${ax}" cy="${ay}" r="13.5"/></clipPath>`;
+          body += `<image href="${uri}" x="${ax - 13.5}" y="${ay - 13.5}" width="27" height="27" preserveAspectRatio="xMidYMid slice" clip-path="url(#${aid})"/>`;
+          body += `<circle cx="${ax}" cy="${ay}" r="13.5" fill="none" stroke="#0a0705" stroke-width="2"/>`;
         } else {
-          body += `<circle cx="${ax}" cy="${ay}" r="11" fill="${avColor(p.user_id ?? p.id)}" stroke="#0a0705" stroke-width="1.8"/>`;
-          body += `<text x="${ax}" y="${ay + 4}" font-size="11" font-weight="800" text-anchor="middle" fill="#ffffff" font-family="${FONT}">${esc(initialOf(p.name))}</text>`;
+          body += `<circle cx="${ax}" cy="${ay}" r="13.5" fill="${avColor(p.user_id ?? p.id)}" stroke="#0a0705" stroke-width="2"/>`;
+          body += `<text x="${ax}" y="${ay + 5}" font-size="13.5" font-weight="800" text-anchor="middle" fill="#ffffff" font-family="${FONT}">${esc(initialOf(p.name))}</text>`;
         }
       });
       if (extra > 0) {
-        const ax = pillX + 19 + shown.length * 22;
-        const ay = cy + r + 8;
-        body += `<circle cx="${ax}" cy="${ay}" r="11.5" fill="#1f2937" stroke="#f59e0b" stroke-width="1.5"/>`;
-        body += `<text x="${ax}" y="${ay + 4}" font-size="10" font-weight="800" text-anchor="middle" fill="#fcd34d" font-family="${FONT}">+${extra}</text>`;
+        const ax = pillX + 23 + shown.length * 27;
+        const ay = cy + r + 10;
+        body += `<circle cx="${ax}" cy="${ay}" r="14" fill="#1f2937" stroke="#f59e0b" stroke-width="1.5"/>`;
+        body += `<text x="${ax}" y="${ay + 4.5}" font-size="12" font-weight="800" text-anchor="middle" fill="#fcd34d" font-family="${FONT}">+${extra}</text>`;
       }
-      belowY = cy + r + 28;
+      belowY = cy + r + 34;
     }
 
     if (d.flex.length > 0) {
-      body += `<rect x="${cx - 28}" y="${belowY - 2}" width="56" height="17" rx="5" fill="#140e06" fill-opacity="0.88" stroke="#f59e0b" stroke-opacity="0.5" stroke-width="1"/>`;
-      body += `<text x="${cx}" y="${belowY + 10}" font-size="10.5" font-weight="700" text-anchor="middle" fill="#fcd34d" font-family="${FONT}">+${d.flex.length} flex</text>`;
+      body += `<rect x="${cx - 34}" y="${belowY - 2}" width="68" height="21" rx="5" fill="#140e06" fill-opacity="0.88" stroke="#f59e0b" stroke-opacity="0.5" stroke-width="1"/>`;
+      body += `<text x="${cx}" y="${belowY + 13}" font-size="13" font-weight="700" text-anchor="middle" fill="#fcd34d" font-family="${FONT}">+${d.flex.length} flex</text>`;
     } else if (d.primary.length === 0) {
       const ob = on ? mix('#ef4444', '#6b7280', blink) : '#ef4444', ot = on ? mix('#fca5a5', '#9ca3af', blink) : '#fca5a5';
-      body += `<rect x="${cx - 24}" y="${belowY - 8}" width="48" height="17" rx="5" fill="${on ? mix('#300a0a', '#1f2125', blink) : '#300a0a'}" fill-opacity="0.9" stroke="${ob}" stroke-opacity="0.55" stroke-width="1"/>`;
-      body += `<text x="${cx}" y="${belowY + 4}" font-size="10" font-weight="800" text-anchor="middle" fill="${ot}" font-family="${FONT}"${on ? ` opacity="${f3(0.55 + 0.45 * (1 - blink))}"` : ''}>OPEN</text>`;
+      body += `<rect x="${cx - 30}" y="${belowY - 9}" width="60" height="21" rx="5" fill="${on ? mix('#300a0a', '#1f2125', blink) : '#300a0a'}" fill-opacity="0.9" stroke="${ob}" stroke-opacity="0.55" stroke-width="1"/>`;
+      body += `<text x="${cx}" y="${belowY + 6}" font-size="12.5" font-weight="800" text-anchor="middle" fill="${ot}" font-family="${FONT}"${on ? ` opacity="${f3(0.55 + 0.45 * (1 - blink))}"` : ''}>OPEN</text>`;
     }
   }
 

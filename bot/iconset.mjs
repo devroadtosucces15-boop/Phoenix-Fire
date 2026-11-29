@@ -52,6 +52,8 @@ export const GLYPHS = {
   md_kick: [`<circle cx="12" cy="12" r="7.8" ${st('#e2e8f0', 1.9)}/><path d="M12 8.3l3 2.2-1.1 3.5h-3.8l-1.1-3.5z" fill="#fbbf24"/><path d="M12 4.2v4.1M19.4 9.6l-4.4.9M16.8 18.4l-2.9-4.4M7.2 18.4l2.9-4.4M4.6 9.6l4.4.9" ${st('#e2e8f0', 1.4)}/>`, '⚽'],
   md_pitch: [`<rect x="4" y="3.6" width="16" height="16.8" rx="2" ${st('#4ade80', 1.9)}/><path d="M4 12h16" ${st('#4ade80', 1.6)}/><circle cx="12" cy="12" r="2.8" ${st('#4ade80', 1.6)}/><path d="M9 3.6v2.8h6V3.6M9 20.4v-2.8h6v2.8" ${st('#4ade80', 1.6)}/>`, '🟩'],
   md_trophy: [`<path d="M7.4 4.4h9.2v4.4a4.6 4.6 0 0 1-9.2 0z" fill="#fbbf24"/><path d="M7.4 6H4.6a2.4 2.4 0 0 0 2.8 3.4M16.6 6h2.8a2.4 2.4 0 0 1-2.8 3.4" ${st('#f59e0b', 1.7)}/><path d="M12 13.4v3.4M8.4 19.6h7.2" ${st('#fbbf24', 2.2)}/>`, '🏆'],
+  md_note: [`<path d="M5 5.6h14a1.6 1.6 0 0 1 1.6 1.6v8.2a1.6 1.6 0 0 1-1.6 1.6h-7.4L7.4 20.4v-3.4H5a1.6 1.6 0 0 1-1.6-1.6V7.2A1.6 1.6 0 0 1 5 5.6z" ${st('#e2e8f0', 1.9)}/><path d="M8.6 10h6.8M8.6 13h4.4" ${st('#fbbf24', 1.9)}/>`, '💬'],
+  md_diamond: [`<path d="M12 4.5L19.5 12 12 19.5 4.5 12z" fill="#f5c451"/><path d="M12 8.2L15.8 12 12 15.8 8.2 12z" fill="#e3a21a"/>`, '🔶'],
   btn_cancel: [`${tile('#3a1613', '#ef4444')}<circle cx="12" cy="12" r="6.5" ${st('#f87171', 2)}/><path d="M8.5 8.5l7 7" ${st('#f87171', 2)}/>`, '🚫'],
 };
 export const NAMES = Object.keys(GLYPHS);
