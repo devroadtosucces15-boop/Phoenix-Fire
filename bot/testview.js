@@ -80,7 +80,13 @@ export function sampleBlocks(variant) {
 /** keeps the whole reply inside Discord's limits (40 components, 4000 characters of text): drops sample blocks from the end and says so. → { blocks, trimmed } */
 export function fit(blocks, reserved) {
   const out = [...blocks]; let trimmed = false;
-  while (out.length > 1 && (count(out) + reserved.count > MAX_COMPONENTS || charsOf(out) + reserved.chars > MAX_CHARS)) { out.pop(); trimmed = true; }
+  const over = () => count(out) + reserved.count > MAX_COMPONENTS || charsOf(out) + reserved.chars > MAX_CHARS;
+  while (out.length > 1 && over()) { out.pop(); trimmed = true; }
+  // one big panel left (e.g. the matchday Roll Call): drop its last inner blocks instead
+  if (over() && out[0]?.type === 17) {
+    out[0] = { ...out[0], components: [...out[0].components] };
+    while (out[0].components.length > 1 && over()) { out[0].components.pop(); trimmed = true; }
+  }
   return { blocks: out, trimmed };
 }
 

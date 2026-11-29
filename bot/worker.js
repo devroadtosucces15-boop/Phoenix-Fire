@@ -43,6 +43,7 @@ import { ROLE_HELP, syncAll } from './discordroles.js';
 import { can, discordRole, flagOn, loadFlagOverrides, withFlagOverrides } from './roles.js';
 import { withOrgEnv } from './orgconfig.js';
 import { mediaCron, serveMedia } from './media.js';
+import { serveStrip } from './mdkit.js';
 import { exportContent } from './exportcontent.js';
 import { checkUptime } from './monitor.js';
 import { runSpike, spikeReport } from './aispike.js';
@@ -151,6 +152,7 @@ export default {
     const path = new URL(request.url).pathname;
     if (path.startsWith('/crest/')) return crestProxy(path, ctx);
     if (path.startsWith('/media/')) return serveMedia(request, env, path.slice(7)); // P6.1b feed photos/clips (R2)
+    if (path === '/strip.png') return serveStrip(request, ctx); // matchday header / separator / footer strips (bot/mdkit.js)
     env = appEnv(await withOrgEnv(env), 'core'); // Discord server + role IDs from the Organization config; login + API use core
     if (path.startsWith('/auth/') || path.startsWith('/api/')) {
       const site = (env.SITE_URL || '').replace(/\/?$/, '/');

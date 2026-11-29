@@ -59,6 +59,37 @@ decisions and where they are enforced. Design talk always starts from a screensh
 Layout kit `bot/ui.js`; card templates `scripts/cards.mjs`; banner families `bot/banners.js` (one family per command, button, DM type and post);
 rules in `LIBRARY/BOT.md`. Redesign with the `bot-output-studio` skill; the gallery is `tools/bot-studio/gallery.html`.
 
+### Matchday look (owner-approved 2026-11-29: the standard for every bot design from now on)
+
+Every matchday output (the Roll Call post, every reply its buttons open, the lineup call, check-in and Final XI posts) is
+built with `bot/mdkit.js` and looks the same. New bot outputs follow this look unless the owner says otherwise.
+
+- **One gold panel** (`MD_ACCENT` 0xf59e0b; coral when sign-ups close, steel when cancelled). No extra boxes, no classic embeds.
+- **Header strip** (picture, full panel width): `◆ CLUB · MATCHDAY` left, the event kind and a stage pill right
+  (green open, coral closed, grey cancelled, gold or blurple for private replies). It replaces the grey eyebrow line.
+- **Intro text** beside the crest thumbnail: `##` title, then **one icon per line** (date, kick-off time + countdown,
+  formation), each line short enough not to wrap beside the crest. Bold carries the facts people act on.
+- **Host notes** are an italic quote with "— Name, host" so they never read as template text.
+- **Section strips** (picture): hairline · LABEL · hairline over every group of buttons (SQUAD CONTROLS, MANAGER CONTROLS,
+  Next step, Confirm…); an ornament strip (three diamonds) between the intro and the card.
+- **Button grids** (`gridRows` in `bot/ui.js`): labels padded with U+2800 so buttons in a row share its width and a single
+  button spans the row; rows sized for a 375pt phone so every phone shows the same grid (3/2/1 squad, 2/2/1 manager).
+  Clear verb labels (Close Sign-ups, Override Player, Edit Event, Reschedule, Cancel Event, Squad Timeline, Club Hub).
+  Colours: green = the main yes, red = Out / cancel, blurple = Best XI / publish, everything else grey.
+- **Footer strip** (picture): `◆ CLUB · MOTTO` left, a short detail right (host, "Only you can see this").
+- **Icons**: the `md_*` line glyphs in `bot/iconset.mjs` (bare strokes, no tile), uploaded by `ensure-emojis` on deploy.
+- **Cards**: the Pro Telemetry roll call card (form dots, rating pills, 2nd/3rd positions, slot-fill meter, larger pitch
+  nodes). Optional GIF loop (`rollCallSvg(..., { t })`): breathing gold frame glow, open slots fade colour↔grey, a highlight
+  walks the squad list, the footer alternates Maybe/Out names with a replies bar.
+- **Limits**: strips are served by the Worker (`GET /strip.png`, cached) and fall back to text without `PUBLIC_URL`;
+  `fitStrips` / the face-row budget keep every message within 40 components. Guarded by `tests/mdkit.test.mjs`.
+- Demo of the whole look: the "Animated Roll Call Demo" artifact (owner's claude.ai gallery).
+
 ## Open design questions
 
-None recorded. Add a row here with the date when the owner makes a design choice, so it is not asked twice.
+| Date | Question | Owner's answer |
+| --- | --- | --- |
+| 2026-11-29 | Separators, header, footer for matchday posts | Labelled image strips, header strip and footer strip (see Matchday look) |
+| 2026-11-29 | Roll call card style | Original Pro Telemetry card + slot meter, bigger pitch nodes, optional GIF loop |
+
+Add a row here with the date when the owner makes a design choice, so it is not asked twice.
