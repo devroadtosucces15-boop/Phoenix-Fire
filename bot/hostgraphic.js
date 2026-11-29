@@ -15,16 +15,45 @@ const W = 940, H = 820, BANNER_H = 128, FACE_BYTES = 200e3;
 const FONT = "Oswald, 'Segoe UI', Arial, Helvetica, sans-serif";
 
 // Standalone Circular Gold-Ringed Crest Thumbnail (256×256 transparent PNG for Discord Section accessory).
-export function crestThumbSvg(crest = null) {
+// anim: { t } in [0, 1) = one frame of the looping crest GIF: the ring breathes and glows, a light sweep crosses the
+// crest and three sparkles twinkle in turn. null = the still PNG.
+export function crestThumbSvg(crest = null, anim = null) {
   const S = 256, c = 128;
-  const defs = `<clipPath id="pfCt"><circle cx="${c}" cy="${c}" r="106"/></clipPath>`;
-  let body = `<circle cx="${c}" cy="${c}" r="120" fill="#120d06" stroke="#fbbf24" stroke-width="10"/>`;
-  body += `<circle cx="${c}" cy="${c}" r="108" fill="#1e1609" stroke="#fde68a" stroke-opacity="0.6" stroke-width="3"/>`;
+  const t = anim && Number.isFinite(anim.t) ? ((anim.t % 1) + 1) % 1 : null;
+  const wave = t == null ? 0 : (1 - Math.cos(2 * Math.PI * t)) / 2;
+  let defs = `<clipPath id="pfCt"><circle cx="${c}" cy="${c}" r="106"/></clipPath>`;
+  defs += `<linearGradient id="pfRing" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fde68a"/><stop offset=".5" stop-color="#f59e0b"/><stop offset="1" stop-color="#fbbf24"/></linearGradient>`;
+  let body = '';
+  if (t != null) {
+    defs += `<filter id="pfGlow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="${(5 + 5 * wave).toFixed(2)}"/></filter>`;
+    body += `<circle cx="${c}" cy="${c}" r="118" fill="none" stroke="#fbbf24" stroke-width="${(8 + 8 * wave).toFixed(2)}" stroke-opacity="${(0.35 + 0.45 * wave).toFixed(3)}" filter="url(#pfGlow)"/>`;
+  }
+  const rr = t == null ? 120 : 116;
+  body += `<circle cx="${c}" cy="${c}" r="${rr}" fill="#120d06" stroke="url(#pfRing)" stroke-width="${t == null ? 10 : 8}"/>`;
+  body += `<circle cx="${c}" cy="${c}" r="108" fill="#1e1609" stroke="#fde68a" stroke-opacity="${t == null ? 0.6 : (0.45 + 0.4 * wave).toFixed(3)}" stroke-width="3"/>`;
   if (crest) {
     body += `<image href="${crest}" x="22" y="22" width="212" height="212" preserveAspectRatio="xMidYMid meet" clip-path="url(#pfCt)"/>`;
   } else {
     body += `<text x="${c}" y="152" font-size="82" font-weight="800" text-anchor="middle" fill="#fbbf24" font-family="${FONT}">PF</text>`;
   }
+  if (t != null) {
+    // light sweep: a soft diagonal band crosses the crest in the first 45% of the loop, then rests
+    const k = Math.min(1, t / 0.45), x = -140 + k * 420;
+    defs += `<linearGradient id="pfSweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff8dc" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>`;
+    if (t < 0.45) body += `<g clip-path="url(#pfCt)"><rect x="${x.toFixed(1)}" y="-40" width="70" height="340" fill="url(#pfSweep)" transform="rotate(24 ${c} ${c})"/></g>`;
+    // ring highlight running round the rim
+    const per = 2 * Math.PI * rr;
+    body += `<circle cx="${c}" cy="${c}" r="${rr}" fill="none" stroke="#fffbe6" stroke-width="4" stroke-linecap="round" stroke-dasharray="${(per * 0.12).toFixed(1)} ${(per * 0.88).toFixed(1)}" stroke-dashoffset="${(-t * per).toFixed(1)}" transform="rotate(-90 ${c} ${c})"/>`;
+    // three sparkles, each flashing in its own third of the loop
+    [[204, 52, 0.15], [58, 74, 0.48], [196, 196, 0.8]].forEach(([sx, sy, at]) => {
+      const d = Math.abs(((t - at + 1.5) % 1) - 0.5), a = Math.max(0, 1 - d / 0.12);
+      if (a <= 0) return;
+      const r = 4 + 10 * a;
+      body += `<path d="M${sx} ${sy - r}L${sx + r * 0.22} ${sy - r * 0.22}L${sx + r} ${sy}L${sx + r * 0.22} ${sy + r * 0.22}L${sx} ${sy + r}L${sx - r * 0.22} ${sy + r * 0.22}L${sx - r} ${sy}L${sx - r * 0.22} ${sy - r * 0.22}Z" fill="#fffbe6" opacity="${a.toFixed(3)}"/>`;
+    });
+  }
+  // animated: shrink the crest a little so the glow has room inside the square instead of being cut by its edge
+  if (t != null) body = `<g transform="translate(${c} ${c}) scale(0.84) translate(${-c} ${-c})">${body}</g>`;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${S}" height="${S}" viewBox="0 0 ${S} ${S}"><defs>${defs}</defs>${body}</svg>`;
 }
 
@@ -232,7 +261,10 @@ function pitchBaseSvg(px, py, pw, ph) {
 // Layout: stage header + 11-segment slot meter · pitch (left) and squad list (right) · Maybe / Out footer.
 // One border weight (1.5), one corner radius family (14 outer / 10 panels / 6 chips), 12-unit gutters throughout.
 export const RC_W = 480, RC_H = 560, RC_SCALE = 2.25;
-export function rollCallSvg(model, faces = new Map()) {
+// anim: { t } in [0, 1) draws one frame of the looping GIF version (pulse, shimmer, border shine); null = the still PNG.
+export function rollCallSvg(model, faces = new Map(), anim = null) {
+  const t = anim && Number.isFinite(anim.t) ? ((anim.t % 1) + 1) % 1 : null;
+  const wave = t == null ? 0 : (1 - Math.cos(2 * Math.PI * t)) / 2; // 0 → 1 → 0 over one loop
   const { formation = '3-5-2', slots = [], rsvps = [], closed = false, avgOvr = null, winForm = null } = model;
   const yes = rsvps.filter((r) => r.status === 'yes');
   const maybe = rsvps.filter((r) => r.status === 'maybe');
@@ -269,7 +301,7 @@ export function rollCallSvg(model, faces = new Map()) {
   const stageCol = closed ? '#f87171' : '#fbbf24';
   const stageW = stageTxt.length * 6.6 + 30;
   body += `<rect x="${G}" y="14" width="${stageW}" height="24" rx="12" fill="${stageCol}" fill-opacity="0.12" stroke="${stageCol}" stroke-opacity="0.7" stroke-width="1.5"/>`;
-  body += `<circle cx="${G + 13}" cy="26" r="3.6" fill="${stageCol}"/><circle cx="${G + 13}" cy="26" r="6.5" fill="none" stroke="${stageCol}" stroke-opacity="0.35" stroke-width="1.5"/>`;
+  body += `<circle cx="${G + 13}" cy="26" r="3.6" fill="${stageCol}"/><circle cx="${G + 13}" cy="26" r="${t == null ? 6.5 : (4.5 + 7 * t).toFixed(2)}" fill="none" stroke="${stageCol}" stroke-opacity="${t == null ? 0.35 : (0.75 * (1 - t)).toFixed(3)}" stroke-width="1.5"/>`;
   body += T(G + 23, 30.5, 12, stageCol, esc(stageTxt), ' letter-spacing="1"');
   body += T(G + stageW + 10, 32, 19, '#ffffff', esc(formation));
   // right side chips: AVG (if known) and X/11
@@ -290,7 +322,14 @@ export function rollCallSvg(model, faces = new Map()) {
     const st = CAT_STYLE[s.cat] ?? CAT_STYLE.def;
     body += `<rect x="${(G + i * (segW + segGap)).toFixed(1)}" y="48" width="${segW.toFixed(1)}" height="5" rx="2.5" fill="${on ? st.ring : '#ffffff'}" fill-opacity="${on ? 1 : 0.1}"/>`;
   });
-  body += `<rect x="0" y="${headH - 1}" width="${W0}" height="1" fill="url(#rcGold)" opacity="0.8"/>`;
+  if (t != null) {
+    const segs = slots.map((s, i) => ((bySlot[s.id]?.primary.length ?? 0) > 0 ? `<rect x="${(G + i * (segW + segGap)).toFixed(1)}" y="48" width="${segW.toFixed(1)}" height="5" rx="2.5"/>` : '')).join('');
+    if (segs) {
+      defs += `<clipPath id="rcSeg">${segs}</clipPath><linearGradient id="rcShine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>`;
+      body += `<rect clip-path="url(#rcSeg)" x="${(-90 + t * (W0 + 180)).toFixed(1)}" y="46" width="90" height="9" fill="url(#rcShine)"/>`;
+    }
+  }
+  body += `<rect x="0" y="${headH - 1}" width="${W0}" height="1" fill="url(#rcGold)" opacity="${t == null ? 0.8 : (0.5 + 0.5 * wave).toFixed(3)}"/>`;
 
   // ── Body: pitch panel (left) + squad panel (right) ──
   const footH = 58, bodyY = headH + G, bodyH = H0 - headH - footH - G * 2;
@@ -320,7 +359,7 @@ export function rollCallSvg(model, faces = new Map()) {
   for (const n of nodes) {
     const { s, st, cx, cy } = n, has = n.d.primary.length > 0, cid = `rn${clipN++}`;
     defs += `<clipPath id="${cid}"><circle cx="${cx}" cy="${cy}" r="${R - 1}"/></clipPath>`;
-    if (has) body += `<circle cx="${cx}" cy="${cy}" r="${R + 4}" fill="${st.ring}" fill-opacity="0.18"/>`;
+    if (has) body += `<circle cx="${cx}" cy="${cy}" r="${(R + 4 + 3 * wave).toFixed(2)}" fill="${st.ring}" fill-opacity="${(0.18 + 0.16 * wave).toFixed(3)}"/>`;
     body += `<circle cx="${cx}" cy="${cy}" r="${R}" fill="${st.bg}" stroke="${st.ring}" stroke-width="${has ? 2.2 : 1.5}"${has ? '' : ' stroke-dasharray="3 2.5"'}/>`;
     body += `<g clip-path="url(#${cid})"><g opacity="0.34" transform="translate(${cx - 15},${cy - 15}) scale(1.25)">${emblemPath(s.id, s.cat, st.fill)}</g></g>`;
     body += T(cx, cy + 4.2, s.id.length > 3 ? 10 : 11.5, '#ffffff', esc(s.id), ' text-anchor="middle" font-weight="800"');
@@ -422,7 +461,11 @@ export function rollCallSvg(model, faces = new Map()) {
   body += T(W0 - G, fy + 23, 11, '#6b7280', esc(tail), ' text-anchor="end" letter-spacing="0.6"');
 
   const S = RC_SCALE;
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W0 * S}" height="${H0 * S}" viewBox="0 0 ${W0} ${H0}"><defs>${defs}</defs><rect width="${W0}" height="${H0}" rx="14" fill="#0b0c0e"/>${body}<rect x="0.75" y="0.75" width="${W0 - 1.5}" height="${H0 - 1.5}" rx="13.5" fill="none" stroke="#fbbf24" stroke-opacity="0.75" stroke-width="1.5"/></svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W0 * S}" height="${H0 * S}" viewBox="0 0 ${W0} ${H0}"><defs>${defs}</defs><rect width="${W0}" height="${H0}" rx="14" fill="#0b0c0e"/>${body}<rect x="0.75" y="0.75" width="${W0 - 1.5}" height="${H0 - 1.5}" rx="13.5" fill="none" stroke="#fbbf24" stroke-opacity="0.75" stroke-width="1.5"/>${t == null ? '' : (() => {
+    const per = 2 * (W0 + H0 - 3), len = 150;
+    return `<rect x="0.75" y="0.75" width="${W0 - 1.5}" height="${H0 - 1.5}" rx="13.5" fill="none" stroke="#fff4c7" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="${len} ${per - len}" stroke-dashoffset="${(-t * per).toFixed(1)}" opacity="0.95"/>`
+      + `<rect x="0.75" y="0.75" width="${W0 - 1.5}" height="${H0 - 1.5}" rx="13.5" fill="none" stroke="#fbbf24" stroke-width="6" stroke-opacity="0.25" stroke-dasharray="${len + 40} ${per - len - 40}" stroke-dashoffset="${(-t * per + 20).toFixed(1)}"/>`;
+  })()}</svg>`;
 }
 
 // ---------- Stages 2, 3, 4 & Private Suggested XI SVG ----------
