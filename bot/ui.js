@@ -75,6 +75,30 @@ export function buttons(list) {
   return rows;
 }
 
+// ---------- full-width button grids ----------
+// Discord sizes a button to its label and never stretches it, so a row only "fills" the panel if its labels are long
+// enough. gridRows() pads each label with braille blanks (U+2800: not trimmed, renders empty) so every button in a row
+// gets the same width and the row adds up to the panel width of a ~375pt phone (narrow enough not to wrap there, so
+// every phone keeps the same rows). A one-button row is padded to the full width of the rows above it.
+// Widths are estimates in points from a phone screenshot ("Lock" = 22.6pt); BLANK_PT is the one value to tune after a
+// real post if rows come out short or wrap.
+export const BLANK = '⠀';
+export const GRID = { width: 254, gap: 8.5, pad: 22, emoji: 20, link: 14, BLANK_PT: 4.4, maxBlanks: 22 };
+const charPt = (c) => (/[il.,'|!·:;]/.test(c) ? 2.7 : /[ jftrI]/.test(c) ? 3.4 : /[mw]/.test(c) ? 8.6 : /[MW]/.test(c) ? 9.6 : /[A-Z]/.test(c) ? 6.9 : /\d/.test(c) ? 5.9 : 5.7);
+export const labelPt = (s) => [...String(s ?? '')].reduce((a, c) => a + charPt(c), 0);
+export function gridRows(rows, g = GRID) {
+  return rows.filter((r) => r?.length).map((list) => {
+    const bs = list.filter(Boolean).map((b) => (b.type === 2 ? { ...b } : button(b))).slice(0, 5);
+    const each = (g.width - g.gap * (bs.length - 1)) / bs.length;
+    for (const b of bs) {
+      const used = g.pad + (b.emoji ? g.emoji : 0) + (b.style === 5 ? g.link : 0) + labelPt(b.label);
+      const k = Math.max(0, Math.min(g.maxBlanks, Math.floor((each - used) / g.BLANK_PT / 2)));
+      if (k && b.label) b.label = `${BLANK.repeat(k)}${b.label}${BLANK.repeat(k)}`.slice(0, 80);
+    }
+    return { type: 1, components: bs };
+  });
+}
+
 // ---------- messages ----------
 export function panel({ accent = 'red', blocks }) {
   return { type: 17, accent_color: ACCENT[accent] ?? accent, components: blocks.flat().filter(Boolean) };

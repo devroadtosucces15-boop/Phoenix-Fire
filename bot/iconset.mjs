@@ -44,6 +44,14 @@ export const GLYPHS = {
   md_edit: [`<path d="M14.6 5.6l3.8 3.8L9 18.8l-4.6.8.8-4.6z" ${st('#e2e8f0', 2)}/><path d="M12.8 7.4l3.8 3.8" ${st('#fbbf24', 2)}/>`, '✏️'],
   md_time: [`<circle cx="12" cy="12.8" r="7.2" ${st('#e2e8f0', 2)}/><path d="M12 9v4l2.6 1.8M9.6 3.6h4.8" ${st('#fbbf24', 2.1)}/>`, '🕒'],
   md_end: [`<rect x="6.4" y="6.4" width="11.2" height="11.2" rx="2.6" fill="#ffffff"/>`, '⏹️'],
+  md_timeline: [`<circle cx="8" cy="8" r="2.6" ${st('#e2e8f0', 1.9)}/><path d="M3.6 16.4c.5-2.6 2.2-4 4.4-4 1.2 0 2.2.4 3 1.1" ${st('#e2e8f0', 1.9)}/><circle cx="16.4" cy="15.6" r="5" ${st('#fbbf24', 1.9)}/><path d="M16.4 13v2.8l1.8 1.2" ${st('#fbbf24', 1.9)}/>`, '🕓'],
+  md_override: [`<circle cx="9" cy="8" r="3" ${st('#e2e8f0', 2)}/><path d="M3.6 19c.6-3.2 2.7-5 5.4-5 1 0 1.9.2 2.7.7" ${st('#e2e8f0', 2)}/><path d="M17.8 11.4l2.4 2.4-5.8 5.8-3 .6.6-3z" ${st('#fbbf24', 1.9)}/>`, '🛠️'],
+  md_close: [`<rect x="5.6" y="10.6" width="12.8" height="9" rx="2.2" ${st('#fbbf24', 2.1)}/><path d="M8.6 10.6V8a3.4 3.4 0 0 1 6.8 0v2.6" ${st('#fbbf24', 2.1)}/><path d="M9.6 15.2l1.6 1.6 3.2-3.2" ${st('#fde68a', 1.8)}/>`, '🔒'],
+  md_cancel: [`<circle cx="12" cy="12" r="7.6" ${st('#ffffff', 2.3)}/><path d="M6.8 6.8l10.4 10.4" ${st('#ffffff', 2.3)}/>`, '🚫'],
+  md_cal: [`<rect x="4" y="5.6" width="16" height="14.4" rx="2.6" ${st('#fbbf24', 2)}/><path d="M4 10h16M8.4 3.6v3.6M15.6 3.6v3.6" ${st('#fbbf24', 2)}/><circle cx="12" cy="14.6" r="1.6" fill="#fde68a"/>`, '📅'],
+  md_kick: [`<circle cx="12" cy="12" r="7.8" ${st('#e2e8f0', 1.9)}/><path d="M12 8.3l3 2.2-1.1 3.5h-3.8l-1.1-3.5z" fill="#fbbf24"/><path d="M12 4.2v4.1M19.4 9.6l-4.4.9M16.8 18.4l-2.9-4.4M7.2 18.4l2.9-4.4M4.6 9.6l4.4.9" ${st('#e2e8f0', 1.4)}/>`, '⚽'],
+  md_pitch: [`<rect x="4" y="3.6" width="16" height="16.8" rx="2" ${st('#4ade80', 1.9)}/><path d="M4 12h16" ${st('#4ade80', 1.6)}/><circle cx="12" cy="12" r="2.8" ${st('#4ade80', 1.6)}/><path d="M9 3.6v2.8h6V3.6M9 20.4v-2.8h6v2.8" ${st('#4ade80', 1.6)}/>`, '🟩'],
+  md_trophy: [`<path d="M7.4 4.4h9.2v4.4a4.6 4.6 0 0 1-9.2 0z" fill="#fbbf24"/><path d="M7.4 6H4.6a2.4 2.4 0 0 0 2.8 3.4M16.6 6h2.8a2.4 2.4 0 0 1-2.8 3.4" ${st('#f59e0b', 1.7)}/><path d="M12 13.4v3.4M8.4 19.6h7.2" ${st('#fbbf24', 2.2)}/>`, '🏆'],
   btn_cancel: [`${tile('#3a1613', '#ef4444')}<circle cx="12" cy="12" r="6.5" ${st('#f87171', 2)}/><path d="M8.5 8.5l7 7" ${st('#f87171', 2)}/>`, '🚫'],
 };
 export const NAMES = Object.keys(GLYPHS);

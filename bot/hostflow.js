@@ -224,7 +224,7 @@ export async function hostFlowInteraction(i, env, me, who, loadSite) {
     return reply(message({
       accent: 0xf59e0b, ephemeral: true,
       blocks: [
-        text(`### 📋 Full Roster · Sign-Up Priority (${yes.length} IN)`),
+        text(`### 🕓 Squad Timeline · ${yes.length} in, in sign-up order`),
         text(lines.length ? lines.join('\n') : '_Nobody signed up yet._'),
         maybe.length ? text(`**❔ Maybe (${maybe.length}):** ${maybe.map((x) => x.name).join(', ').slice(0, 800)}`) : null,
         out.length ? text(`**❌ Out (${out.length}):** ${out.map((x) => x.name).join(', ').slice(0, 800)}`) : null,
@@ -291,7 +291,7 @@ export async function hostFlowInteraction(i, env, me, who, loadSite) {
       components: [{
         type: 17, accent_color: 0xf59e0b,
         components: [
-          text('### 🛠 Override Sign-Up\nSelect **any member in the server** to submit or edit their positions on their behalf.'),
+          text('### 🛠 Override Player\nPick **any member of the server**, then set their answer and positions for them.'),
           { type: 1, components: [{ type: 5, custom_id: `pf:h:${e.id}:ovpick`, placeholder: 'Search any server member…', min_values: 1, max_values: 1 }] },
         ],
       }],
@@ -333,14 +333,53 @@ export async function hostFlowInteraction(i, env, me, who, loadSite) {
     const nextStart = Number(parts[4]) || e.start;
     await run(env, 'UPDATE events SET start = ?, edited_by = ?, edited_at = ?, remind24_at = NULL, remind2_at = NULL WHERE id = ?', nextStart, me.n, Date.now(), e.id);
     await refreshEventPost(env, e.id, loadSite);
-    return updateMsg(notice('📅 Session Rescheduled', `Updated kickoff to **<t:${Math.floor(nextStart / 1000)}:F>** and refreshed the post.`, { accent: 'win' }));
+    return updateMsg(notice('📅 Event Rescheduled', `Moved kick-off to **<t:${Math.floor(nextStart / 1000)}:F>** and refreshed the post.`, { accent: 'win' }));
   }
 
-  // Cancel Session
+  // Edit Event: a form with the hosted details (title, formation, notes). Saving rewrites the same event and refreshes the
+  // post in place; everyone's answers and positions stay (positions map onto the new formation's nearest slots).
+  if (action === 'edit') {
+    const input = (id, lbl, value, { style = 1, max = 80, ph = '' } = {}) => ({ type: 1, components: [{ type: 4, custom_id: id, label: lbl, style, value: value ? String(value).slice(0, max) : undefined, max_length: max, required: false, placeholder: ph || undefined }] });
+    return {
+      type: 9,
+      data: {
+        custom_id: `pf:h:${e.id}:editsave`, title: 'Edit Event',
+        components: [
+          input('title', 'Title (blank = event type name)', e.title ?? '', { ph: 'League session' }),
+          input('formation', 'Formation', formation, { max: 24, ph: '3-5-2' }),
+          input('notes', 'Notes (shown under the date)', e.notes ?? '', { style: 2, max: 300, ph: 'VPG Elite Playoffs' }),
+        ],
+      },
+    };
+  }
+  if (action === 'editsave') {
+    const field = (id) => {
+      for (const c of i.data?.components ?? []) {
+        for (const x of c.components ?? (c.component ? [c.component] : [])) if (x.custom_id === id) return String(x.value ?? '').trim();
+      }
+      return '';
+    };
+    const want = field('formation');
+    const key = want ? Object.keys(FORMATIONS).find((k) => k.toLowerCase().replace(/[^a-z0-9]/g, '') === want.toLowerCase().replace(/[^a-z0-9]/g, '')) : formation;
+    if (!key) return reply(notice('Formation not found', `"${want.slice(0, 24)}" is not a formation we have. Try one like 3-5-2, 4-3-3 or 4-2-3-1.`));
+    const title = field('title').replace(/[\u0000-\u001f<>]/g, ' ').replace(/\s+/g, ' ').slice(0, 80) || null;
+    const notes = field('notes').replace(/[\u0000-\u0009\u000b-\u001f<>]/g, ' ').slice(0, 300) || null;
+    await run(env, 'UPDATE events SET title = ?, notes = ?, formation = ?, edited_by = ?, edited_at = ? WHERE id = ?', title, notes, key, me.n, Date.now(), e.id);
+    await refreshEventPost(env, e.id, loadSite);
+    return reply(notice('✏️ Event Updated', `Saved **${title ?? 'the title'}** · **${key}**${notes ? ' · notes' : ''}. The Roll Call post refreshed in place.`, { accent: 'win' }));
+  }
+
+  // Cancel Event: asks first, because it tells everyone who answered and locks the post.
   if (action === 'cancel') {
+    return reply(message({ accent: 'loss', ephemeral: true, blocks: [
+      text('### 🚫 Cancel this event?\nEveryone who said **In** or **Maybe** is told, and the Roll Call locks. This can\'t be undone from Discord.'),
+      buttons([{ label: 'Yes, cancel event', style: 'no', id: `pf:h:${e.id}:cancelok`, emoji: ic('md_cancel', env?.BOT_APP || 'matchday') }]),
+    ] }));
+  }
+  if (action === 'cancelok') {
     await run(env, "UPDATE events SET status = 'cancelled', edited_by = ?, edited_at = ? WHERE id = ?", me.n, Date.now(), e.id);
     await refreshEventPost(env, e.id, loadSite);
-    return reply(notice('🚫 Session Cancelled', 'Marked cancelled and locked the public Roll Call.', { accent: 'loss' }));
+    return updateMsg(notice('🚫 Event Cancelled', 'Marked cancelled and locked the public Roll Call.', { accent: 'loss' }));
   }
 
   return reply(notice('Unknown action', 'Please try again from the latest Roll Call post.'));

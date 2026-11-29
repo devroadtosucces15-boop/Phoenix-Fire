@@ -315,7 +315,7 @@ export default {
     if (i.type === 3 && LFG_ID.test(i.data?.custom_id ?? '')) {
       try { return json(await lfgButton(i, env, await memberOf(i, who, env), who, Date.now(), ctx)); } catch (e) { return json(privateNote(`⚠️ ${e.message}`)); }
     }
-    if (i.type === 3 && HOST_FLOW_RE.test(i.data?.custom_id ?? '')) { // 4-Stage Pro Telemetry Matchday buttons & selects
+    if ((i.type === 3 || i.type === 5) && HOST_FLOW_RE.test(i.data?.custom_id ?? '')) { // type 5 = the Edit Event form // 4-Stage Pro Telemetry Matchday buttons & selects
       try {
         const loadSite = (f) => load(site, f, ctx);
         return json(await hostFlowInteraction(i, env, await memberOf(i, who, env), who, loadSite));

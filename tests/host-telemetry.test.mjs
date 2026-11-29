@@ -61,8 +61,12 @@ test('rollCallSvg renders matte-black + glowing gold + max-3 avatar overflow + >
   assert.ok(svg.includes('#0b0c0e'), 'matte black background');
   assert.ok(svg.includes('opacity="0.34"'), 'dimmed icon watermark inside circle');
   assert.ok(svg.includes('+2'), 'max-3 avatar overflow +2 circle for 5 LS players');
-  assert.ok(svg.includes('+5 MORE SIGNED UP'), 'roster overflow bar for 15 players (10 rows + overflow row)');
-  assert.ok(/^<svg[^>]+width="1080" height="1260" viewBox="0 0 480 560"/.test(svg), 'phone-first 480-unit canvas exported at 2.25x');
+  assert.ok(svg.includes('+3 MORE SIGNED UP'), 'roster overflow bar for 15 players');
+  assert.equal((svg.match(/y="49" width="[\d.]+" height="6" rx="3"/g) ?? []).length, slots.length, 'slot meter: one segment per formation slot');
+  const f1 = rollCallSvg({ formation: '3-5-2', slots, rsvps, avgOvr: 8.34 }, new Map(), { t: 0.1 });
+  const f2 = rollCallSvg({ formation: '3-5-2', slots, rsvps, avgOvr: 8.34 }, new Map(), { t: 0.6 });
+  assert.ok(f1 !== f2 && f1.includes('rcGlow') && !svg.includes('rcGlow'), 'GIF frames differ and glow only in animated frames');
+  assert.ok(f2.includes('REPLIED') && f2.includes('rcBar'), 'second half of the loop shows the replies bar');
   assert.ok(!/norex/i.test(svg), 'zero NOREX branding');
 });
 
@@ -97,10 +101,14 @@ test('eventMessage builds Pro Telemetry Roll Call with Squad Hub accessory and M
   assert.ok(s.includes('pf:h:9:xi'), 'Suggested XI button present');
   assert.ok(s.includes('pf:h:9:roster'), 'Roster button present');
   const rows = msg.components.at(-1).components.filter((c) => c.type === 1).map((r) => r.components.length);
-  assert.deepEqual(rows, [3, 3, 4], 'answers · views · manager rows, sized to fill a phone-width panel');
+  assert.deepEqual(rows, [3, 2, 1, 2, 2, 1], 'squad grid 3/2/1 and manager grid 2/2/1');
+  for (const l of ['Best XI', 'Squad Timeline', 'Club Hub', 'Close Sign-ups', 'Override Player', 'Edit Event', 'Reschedule', 'Cancel Event']) assert.ok(s.includes(l), `${l} button`);
+  assert.ok(s.includes('SQUAD CONTROLS') && s.includes('pf:h:9:edit'), 'squad controls label and Edit Event button');
+  const btn = (id) => msg.components.at(-1).components.filter((c) => c.type === 1).flatMap((r) => r.components).find((b) => b.custom_id === id);
+  assert.equal(btn('pf:h:9:no').style, 4, 'Out stays red'); assert.equal(btn('pf:h:9:cancel').style, 4, 'Cancel Event stays red'); assert.equal(btn('pf:h:9:xi').style, 1, 'Best XI stays blurple');
   assert.ok(s.includes('In · 0') && s.includes('Maybe · 0') && s.includes('Out · 0'), 'live counts in the answer labels');
   assert.ok(!/"description"/.test(s), 'no alt text, so Discord draws no ALT badge on the picture');
-  for (const n of ['md_in', 'md_maybe', 'md_out', 'md_xi', 'md_squad', 'md_hub', 'md_lock', 'md_edit', 'md_time', 'md_end']) assert.ok(GLYPHS[n], `${n} icon exists`);
+  for (const n of ['md_in', 'md_maybe', 'md_out', 'md_xi', 'md_timeline', 'md_hub', 'md_close', 'md_override', 'md_edit', 'md_time', 'md_cancel', 'md_cal', 'md_kick', 'md_pitch', 'md_trophy']) assert.ok(GLYPHS[n], `${n} icon exists`);
 });
 
 console.log(`All ${passed} tests passed.`);

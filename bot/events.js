@@ -26,7 +26,7 @@ import { notify, notifyMembers, notifyManagers, safely } from './notify.js';
 import { broadcastRoom } from './clubroom.js';
 import { POSITIONS } from './profiles.js';
 import { discordTargets, postEmbed } from './docs.js';
-import { message, header, text, sep, facts, footer, buttons, side, thumb, toLegacy, cards, RESULT_ICON, bannerUrl, lineupUrl, autoBanner } from './ui.js';
+import { message, header, text, sep, facts, footer, buttons, gridRows, side, thumb, toLegacy, cards, RESULT_ICON, bannerUrl, lineupUrl, autoBanner } from './ui.js';
 import { orgName, channelFor, pingRoleFor } from './orgconfig.js';
 import { facesOf } from './faces.js';
 import { awardRule } from './points.js';
@@ -38,7 +38,7 @@ import { once } from './once.js';
 import { phaseOf, checkinOpen, inLineup, canPostLineup, hasLineupPosted, lineupOf, unconfirmed, nudgeDue, timelineLine, whyNotOpen, checkinClosesAt, CHECKIN_CLOSE_MIN, CHECKIN_NUDGE_MIN } from './matchflow.js';
 
 import { cleanPref, parsePref, savePref, prefTags } from './prefpos.js';
-import { ic } from './icons.js';
+import { ic, it } from './icons.js';
 import { rosterBlock, rosterOn, rosterModel, drawRoster } from './rosterpic.js';
 import { normalizeFormationSlots, solveSuggestedXI, drawHostGraphic } from './hostgraphic.js';
 const REMIND = ['dm', 'mention', 'off'];
@@ -226,50 +226,62 @@ export function eventMessage(env, e, rsvps = [], heading = '', { ping = null, me
   const list = (arr) => (arr.length ? `${arr.slice(0, 25).join(', ')}${arr.length > 25 ? ' …' : ''}` : '–');
   const hubUrl = `${site}members.html#schedule-${e.id ?? ''}`;
   const hubBtn = { type: 2, style: 5, label: 'Squad Hub', url: hubUrl };
-  // Header reads like a card: one-line eyebrow, title, full date on its own line, then one quiet detail line with the stage.
-  // The formation lives in the detail line (the picture repeats it), notes sit in a quote bar so they read as a callout.
-  const stage = cancelled ? '🚫 **Cancelled**' : locked ? '🔒 **Sign-ups closed**' : 'Roll call open';
-  const title = `${EVENT_TYPES[e.type][0]} ${heading}${label(e)}`.slice(0, 120);
-  const detail = [`Kick-off <t:${unix}:R>`, formation, stage].join(' · ');
-  const note = e.notes ? `\n> **${String(e.notes).replace(/\s+/g, ' ').slice(0, 200)}**` : '';
-  const headText = `-# ${orgName(env).toUpperCase()} · MATCHDAY\n## ${title}\n**<t:${unix}:F>**\n-# ${detail}${note}`;
   const hasButtons = rsvpButtons(env) && e.id != null;
   const icApp = env?.BOT_APP || (env?.DISCORD_BOT_TOKEN_MATCHDAY ? 'matchday' : 'core');
-  // Three rows sized for a phone: 3 answers (live counts in the labels), 3 views, 4 manager tools. Discord can't stretch
-  // buttons, so the labels are chosen to make each row about as wide as the panel. One colour per row at most:
-  // green for the main answer, red only for End; everything else grey so the picture stays the focus.
+  const em = (n) => it(n, icApp);
+  // Header in three tiers beside the crest: who/what (eyebrow + title), when (date, kick-off countdown, shape, stage),
+  // then the notes as a callout. Bold carries the facts people act on; grey subtext carries labels.
+  const stage = cancelled ? '🚫 **CANCELLED**' : locked ? '🔒 **SIGN-UPS CLOSED**' : '🟢 **ROLL CALL OPEN**';
+  const kind = EVENT_TYPES[e.type][1].replace(/ session$/i, '').toUpperCase();
+  const headTop = `-# ${orgName(env).toUpperCase()} · MATCHDAY · ${kind}\n## ${EVENT_TYPES[e.type][0]} ${heading}${label(e)}`.slice(0, 300);
+  const headWhen = `${em('md_cal')} **<t:${unix}:F>**\n${em('md_kick')} Kick-off **<t:${unix}:R>**  ·  ${em('md_pitch')} **\`${formation}\`**\n-# ${stage}`;
+  const headNote = e.notes ? `> ${em('md_trophy')} **${String(e.notes).replace(/\s+/g, ' ').slice(0, 200)}**` : null;
   const count = (st) => rsvps.filter((r) => r.status === st).length;
-  const answerRow = hasButtons ? buttons([
-    { label: `In · ${yes.length}`, style: 'ok', id: `pf:h:${e.id}:in`, emoji: ic('md_in', icApp), disabled: done },
-    { label: `Maybe · ${count('maybe')}`, style: 'grey', id: `pf:h:${e.id}:maybe`, emoji: ic('md_maybe', icApp), disabled: done },
-    { label: `Out · ${count('no')}`, style: 'grey', id: `pf:h:${e.id}:no`, emoji: ic('md_out', icApp), disabled: done },
-  ]) : null;
-  const viewRow = buttons([
-    hasButtons ? { label: 'Best XI', style: 'grey', id: `pf:h:${e.id}:xi`, emoji: ic('md_xi', icApp) } : null,
-    hasButtons ? { label: 'Squad', style: 'grey', id: `pf:h:${e.id}:roster`, emoji: ic('md_squad', icApp) } : null,
-    { label: hasButtons ? 'Hub' : 'Squad Hub', url: hubUrl, emoji: ic('md_hub', icApp) },
+  // Buttons in fixed grids (gridRows pads labels so each row spans the panel the same way on every phone):
+  //   squad    In · Maybe · Out  /  Best XI · Squad Timeline  /  Club Hub (full width)
+  //   manager  Close Sign-ups · Override Player  /  Edit Event · Reschedule  /  Cancel Event (full width)
+  // Colours as before: green In, red Out and Cancel, blurple Best XI, the rest grey.
+  const squadRows = gridRows([
+    hasButtons ? [
+      { label: `In · ${yes.length}`, style: 'ok', id: `pf:h:${e.id}:in`, emoji: ic('md_in', icApp), disabled: done },
+      { label: `Maybe · ${count('maybe')}`, style: 'grey', id: `pf:h:${e.id}:maybe`, emoji: ic('md_maybe', icApp), disabled: done },
+      { label: `Out · ${count('no')}`, style: 'no', id: `pf:h:${e.id}:no`, emoji: ic('md_out', icApp), disabled: done },
+    ] : null,
+    hasButtons ? [
+      { label: 'Best XI', style: 'brand', id: `pf:h:${e.id}:xi`, emoji: ic('md_xi', icApp) },
+      { label: 'Squad Timeline', style: 'grey', id: `pf:h:${e.id}:roster`, emoji: ic('md_timeline', icApp) },
+    ] : null,
+    [{ type: 2, style: 5, label: hasButtons ? 'Club Hub' : 'Squad Hub', url: hubUrl, emoji: ic('md_hub', icApp) }],
   ]);
-  const managerRow = hasButtons ? buttons([
-    { label: locked ? 'Lineup' : 'Lock', style: 'grey', id: `pf:h:${e.id}:close`, emoji: ic(locked ? 'md_xi' : 'md_lock', icApp), disabled: cancelled },
-    { label: 'Edit', style: 'grey', id: `pf:h:${e.id}:override`, emoji: ic('md_edit', icApp), disabled: cancelled },
-    { label: 'Time', style: 'grey', id: `pf:h:${e.id}:resched`, emoji: ic('md_time', icApp), disabled: cancelled },
-    { label: 'End', style: 'no', id: `pf:h:${e.id}:cancel`, emoji: ic('md_end', icApp), disabled: cancelled },
+  const managerRows = hasButtons ? gridRows([
+    [
+      { label: locked ? 'Lineup Call' : 'Close Sign-ups', style: 'grey', id: `pf:h:${e.id}:close`, emoji: ic(locked ? 'md_xi' : 'md_close', icApp), disabled: cancelled },
+      { label: 'Override Player', style: 'grey', id: `pf:h:${e.id}:override`, emoji: ic('md_override', icApp), disabled: cancelled },
+    ],
+    [
+      { label: 'Edit Event', style: 'grey', id: `pf:h:${e.id}:edit`, emoji: ic('md_edit', icApp), disabled: cancelled },
+      { label: 'Reschedule', style: 'grey', id: `pf:h:${e.id}:resched`, emoji: ic('md_time', icApp), disabled: cancelled },
+    ],
+    [{ label: 'Cancel Event', style: 'no', id: `pf:h:${e.id}:cancel`, emoji: ic('md_cancel', icApp), disabled: cancelled }],
   ]) : null;
+  const headBlock = crestUrl
+    ? { type: 9, components: [text(headTop), text(headWhen), headNote ? text(headNote) : null].filter(Boolean), accessory: thumb(crestUrl) }
+    : side([headTop, headWhen, headNote].filter(Boolean).join('\n'), hubBtn);
   return message({ ping, mentions, accent: cancelled ? 'steel' : locked ? 'loss' : 0xf59e0b, blocks: [
-    side(headText, crestUrl ? thumb(crestUrl) : hubBtn),
+    headBlock,
     cancelled && (e.cancelReason ?? e.cancel_reason) ? text(`**Why** ${String(e.cancelReason ?? e.cancel_reason).slice(0, 300)}`) : null,
-    sep({ big: false, line: true }),
+    sep({ big: true, line: true }),
     roster ?? cards(bannerUrl(env, cancelled ? 'eventcancelled' : 'matchnight')),
     !roster ? facts([['Answers', `✅ ${yes.length} · ❔ ${names('maybe').length} · ❌ ${names('no').length}`]]) : null,
     !roster && faces ? yes.slice(0, FACE_ROWS).map((r) => side(`\`${String(rsvps.indexOf(r) + 1).padStart(2)}\` ✅ **${r.name}**${posOf(r) ? ` · ${posOf(r)}` : ''}`, thumb(faces.get(String(r.user_id))))) : null,
     roster ? null : faces && yes.length > FACE_ROWS ? text(`+ ${list(names('yes').slice(FACE_ROWS))}`) : !faces && yes.length ? facts([['In', list(names('yes'))]]) : null,
     who && !roster ? facts([[`❔ Maybe (${names('maybe').length})`, list(names('maybe'))], [`❌ Out (${names('no').length})`, list(names('no'))]]) : null,
-    sep({ big: false, line: false }),
-    answerRow,
-    viewRow,
-    managerRow ? sep({ big: true, line: true }) : null,
-    managerRow ? text('-# **MANAGER CONTROLS**') : null,
-    managerRow,
+    sep({ big: true, line: true }),
+    text('-# **SQUAD CONTROLS**'),
+    squadRows,
+    managerRows ? sep({ big: true, line: true }) : null,
+    managerRows ? text('-# **MANAGER CONTROLS**') : null,
+    managerRows,
   ] });
 }
 // Six rows of faces keeps the post under Discord's 40-component limit with room for the buttons and /schedule's 2nd panel.
