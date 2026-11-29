@@ -41,7 +41,7 @@ import { cleanPref, parsePref, savePref, prefTags } from './prefpos.js';
 import { ic, it } from './icons.js';
 import { stripUrl, headerStrip, sectionStrip, footerStrip, mdMessage, framed, fitStrips, countComponents } from './mdkit.js';
 import { rosterBlock, rosterOn, rosterModel, drawRoster } from './rosterpic.js';
-import { normalizeFormationSlots, solveSuggestedXI, drawHostGraphic } from './hostgraphic.js';
+import { normalizeFormationSlots, solveSuggestedXI, drawHostGraphic, mapSlotToFormation, slotCategory } from './hostgraphic.js';
 const REMIND = ['dm', 'mention', 'off'];
 
 const MIN = 60e3, HOUR = 3600e3, DAY = 86400e3;
@@ -582,24 +582,31 @@ export async function setCheckin(env, me, row, on, trial = null, state = 'ready'
 }
 
 // Stage 2: Publishes the Provisional Lineup Call card (with real Pro Telemetry PNG) directly to Discord.
-export async function publishLineupCall(env, eventId, me = null, loadSite = null) {
-  const e = await one(env, 'SELECT * FROM events WHERE id = ?', Number(eventId) || 0);
-  if (!e || e.status !== 'scheduled') return null;
+// The lineup call message from the event's stored line-up (or a fresh suggestion when none is stored yet).
+export async function lineupCallMessage(env, e, answers, lineupMap = null) {
   const formation = FORMATIONS[e.formation] ? e.formation : '3-5-2';
   const slots = normalizeFormationSlots(FORMATIONS[formation]);
-  const answers = await rsvpRows(env, e.id);
   const enriched = answers.map((r) => ({ ...r, prefs: parsePref(r.pref_pos) }));
   const yesIds = answers.filter((r) => r.status === 'yes').map((r) => r.user_id);
   const solved = solveSuggestedXI(slots, enriched);
-  const lineupMap = {};
-  for (const [slotId, pick] of Object.entries(solved.assigned)) {
-    if (pick?.p?.id) lineupMap[String(pick.p.id)] = slotId;
+  let assigned = solved.assigned, bench = solved.bench;
+  if (lineupMap && Object.keys(lineupMap).length) { // keep the line-up that was called (a manager may have changed it)
+    const byId = new Map(answers.map((r) => [String(r.user_id), r]));
+    assigned = {};
+    for (const [uid, slot] of Object.entries(lineupMap)) {
+      // a line-up saved on an older shape (e.g. LWB / CDM before 3-5-2 became the CAM shape) lands on the nearest free slot
+      let at = slots.some((x) => x.id === slot) ? slot : mapSlotToFormation(slot, slots);
+      if (assigned[at]) at = slots.find((x) => !assigned[x.id] && slotCategory(x.id) === slotCategory(at))?.id ?? slots.find((x) => !assigned[x.id])?.id;
+      if (at) assigned[at] = { p: { id: uid, name: byId.get(uid)?.name ?? 'Player', ovr: 7.5 }, mode: 'primary' };
+    }
+    bench = solved.bench.filter((b) => !lineupMap[String(b.id)]);
+  } else {
+    lineupMap = {};
+    for (const [slotId, pick] of Object.entries(assigned)) if (pick?.p?.id) lineupMap[String(pick.p.id)] = slotId;
   }
-  await run(env, "UPDATE events SET signup_closed_at = COALESCE(signup_closed_at, ?), lineup_phase = 'call', lineup = ?, lineup_at = ?, manager_id = COALESCE(manager_id, ?) WHERE id = ?",
-    Date.now(), JSON.stringify(lineupMap), Date.now(), me?.u ?? null, e.id);
-  const captainId = Object.values(solved.assigned).sort((a, b) => b.p.ovr - a.p.ovr)[0]?.p?.id ?? null;
+  const captainId = Object.values(assigned).sort((x, y) => (y.p.ovr ?? 0) - (x.p.ovr ?? 0))[0]?.p?.id ?? null;
   const drawn = await drawHostGraphic(env, 'call', e.id, {
-    mode: 'call', org: orgName(env), title: label(e), formation, slots, assigned: solved.assigned, bench: solved.bench,
+    mode: 'call', org: orgName(env), title: label(e), formation, slots, assigned, bench,
     avgOvr: solved.avgOvr, chemScore: 92, captainId,
   }, yesIds);
   const site = String(env.SITE_URL || '').replace(/\/?$/, '/');
@@ -615,7 +622,7 @@ export async function publishLineupCall(env, eventId, me = null, loadSite = null
       text(`## 📣 ${label(e)}\n${it('md_cal', icApp)} **<t:${unix}:D>**\n${it('md_kick', icApp)} **<t:${unix}:t>**  ·  <t:${unix}:R>\n${it('md_pitch', icApp)} **\`${formation}\`**`),
       sectionStrip(env, ''),
       drawn.url ? cards(drawn.url) : null,
-      solved.bench.length ? text(`**Standby · ${solved.bench.length}**\n${solved.bench.slice(0, 12).map((b) => b.name).join(' · ')}`) : null,
+      bench.length ? text(`**Standby · ${bench.length}**\n${bench.slice(0, 12).map((x) => x.name).join(' · ')}`) : null,
       text('-# Check-in opens 15 minutes before kick-off, or now from the button below.'),
     ],
     sections: [{ label: 'Manager controls', rows: [
@@ -624,6 +631,16 @@ export async function publishLineupCall(env, eventId, me = null, loadSite = null
     ] }],
     foot: e.by_name ? `Hosted by ${String(e.by_name).slice(0, 30)}` : '',
   });
+  return { msg, lineupMap };
+}
+
+export async function publishLineupCall(env, eventId, me = null, loadSite = null) {
+  const e = await one(env, 'SELECT * FROM events WHERE id = ?', Number(eventId) || 0);
+  if (!e || e.status !== 'scheduled') return null;
+  const answers = await rsvpRows(env, e.id);
+  const { msg, lineupMap } = await lineupCallMessage(env, e, answers);
+  await run(env, "UPDATE events SET signup_closed_at = COALESCE(signup_closed_at, ?), lineup_phase = 'call', lineup = ?, lineup_at = ?, manager_id = COALESCE(manager_id, ?) WHERE id = ?",
+    Date.now(), JSON.stringify(lineupMap), Date.now(), me?.u ?? null, e.id);
   const channel = await channelFor(env, 'lineup') || e.discord_channel;
   const tokens = [...new Set([env.DISCORD_BOT_TOKEN_MATCHDAY, env.DISCORD_BOT_TOKEN].filter(Boolean))];
   if (!channel || !tokens.length) return null;
@@ -727,11 +744,45 @@ export async function autoFinalLineupFallback(env, loadSite) {
 }
 
 // Refreshes all currently active scheduled Discord posts in place (e.g. your 3 already-scheduled games) without losing RSVPs.
+// Run once after a design change (worker.js hostTelemetrySync): redraws every live matchday post in place with its own
+// answers, line-up and current formation: the Roll Call, the lineup call, the check-in post and the Final XI post.
+// Edits never re-ping anyone. Never throws.
 export async function refreshActiveEventPosts(env) {
-  const rows = await all(env, "SELECT id FROM events WHERE status = 'scheduled' AND discord_msg IS NOT NULL AND discord_channel IS NOT NULL AND start + duration * 60000 > ? ORDER BY start LIMIT 20", Date.now());
-  let refreshed = 0;
-  for (const r of rows) { await refreshEventPost(env, r.id); refreshed++; }
-  return { refreshed, ids: rows.map((r) => r.id) };
+  const rows = await all(env, "SELECT * FROM events WHERE status = 'scheduled' AND start + duration * 60000 > ? ORDER BY start LIMIT 20", Date.now());
+  const done = { roll: 0, call: 0, checkin: 0, final: 0 };
+  const tok = env.DISCORD_BOT_TOKEN_MATCHDAY || env.DISCORD_BOT_TOKEN;
+  const patch = async (channel, msgId, msg) => {
+    const tokens = [...new Set([env.DISCORD_BOT_TOKEN_MATCHDAY, env.DISCORD_BOT_TOKEN].filter(Boolean))];
+    for (const t of tokens) {
+      const res = await safely(fetch(`https://discord.com/api/v10/channels/${channel}/messages/${msgId}`, {
+        method: 'PATCH', headers: { Authorization: `Bot ${t}`, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ components: msg.components, flags: msg.flags, allowed_mentions: { parse: [] } }),
+      }));
+      if (res?.ok) return true;
+    }
+    return false;
+  };
+  for (const e of rows) {
+    try {
+      if (e.discord_msg && e.discord_channel) { await refreshEventPost(env, e.id); done.roll++; }
+      if (!tok) continue;
+      const answers = await rsvpRows(env, e.id);
+      if (e.lineup_msg && (e.lineup_channel || e.discord_channel)) {
+        const { msg } = await lineupCallMessage(env, e, answers, parse(e.lineup, {}));
+        if (await patch(e.lineup_channel || e.discord_channel, e.lineup_msg, msg)) done.call++;
+      }
+      if (e.checkin_msg && e.discord_channel) { await refreshCheckinPost(env, e.id); done.checkin++; }
+      if (e.final_lineup_msg && (e.final_lineup_channel || e.discord_channel)) {
+        const formation = FORMATIONS[e.formation] ? e.formation : '3-5-2', lineup = parse(e.lineup, {});
+        const names = new Map(answers.map((r) => [r.user_id, r.name]));
+        const bench = answers.map((r, i) => ({ rank: i + 1, name: r.name, status: r.status, id: r.user_id })).filter((b) => b.status !== 'no' && !lineup[b.id]);
+        const msg = framed(env, lineupEmbed(env, { ...e, formation, lineup_phase: 'final' }, lineup, names, { suggested: false, bench }), { kind: 'Final XI', stage: 'Locked', tone: 'green', foot: e.by_name ? `Hosted by ${String(e.by_name).slice(0, 30)}` : '' });
+        if (await patch(e.final_lineup_channel || e.discord_channel, e.final_lineup_msg, msg)) done.final++;
+      }
+    } catch (err) { console.log('matchday refresh failed for', e.id, err.message); }
+  }
+  console.log('matchday posts refreshed', JSON.stringify(done));
+  return { ...done, ids: rows.map((r) => r.id) };
 }
 
 async function nightRoute(p, method, body, me, env, log, loadSite, url) {
