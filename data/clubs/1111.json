@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-11-30T22:20:49.521Z",
+ "fetchedAt": "2026-11-30T22:30:43.375Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2188,12 +2188,12 @@
   {
    "name": "AliasX47",
    "proPos": "25",
-   "gamesPlayed": "423",
+   "gamesPlayed": "424",
    "goals": "504",
-   "assists": "287",
+   "assists": "288",
    "manOfTheMatch": "47",
    "ratingAve": "7.7",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -2243,8 +2243,8 @@
   {
    "name": "LaPassionnn",
    "proPos": "25",
-   "gamesPlayed": "17",
-   "goals": "23",
+   "gamesPlayed": "18",
+   "goals": "25",
    "assists": "13",
    "manOfTheMatch": "7",
    "ratingAve": "8.3",
@@ -2457,6 +2457,6 @@
   "promotions": 5,
   "relegations": 0,
   "rep": 4,
-  "fetchedAt": "2026-11-30T22:20:49.521Z"
+  "fetchedAt": "2026-11-30T22:30:43.375Z"
  }
 }
