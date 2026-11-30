@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-11-30T22:00:41.541Z",
+ "fetchedAt": "2026-11-30T22:10:42.989Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -484,8 +484,8 @@
   {
    "name": "xWickedWitch",
    "proPos": "25",
-   "gamesPlayed": "42",
-   "goals": "57",
+   "gamesPlayed": "43",
+   "goals": "58",
    "assists": "13",
    "manOfTheMatch": "9",
    "ratingAve": "7.6",
@@ -577,6 +577,6 @@
   "promotions": 3,
   "relegations": 1,
   "rep": 0,
-  "fetchedAt": "2026-11-30T22:00:41.541Z"
+  "fetchedAt": "2026-11-30T22:10:42.989Z"
  }
 }
