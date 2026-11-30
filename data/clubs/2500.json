@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-11-30T01:32:25.453Z",
+ "fetchedAt": "2026-11-30T10:39:05.915Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1854,12 +1854,12 @@
   {
    "name": "Ana Montana8022",
    "proPos": "25",
-   "gamesPlayed": "71",
-   "goals": "31",
-   "assists": "44",
+   "gamesPlayed": "74",
+   "goals": "34",
+   "assists": "47",
    "manOfTheMatch": "4",
    "ratingAve": "7.3",
-   "prevGoals": "1",
+   "prevGoals": "2",
    "favoritePosition": "forward"
   },
   {
@@ -1953,12 +1953,12 @@
   {
    "name": "iTry_Clutxh",
    "proPos": "25",
-   "gamesPlayed": "86",
-   "goals": "47",
-   "assists": "29",
-   "manOfTheMatch": "9",
+   "gamesPlayed": "92",
+   "goals": "54",
+   "assists": "32",
+   "manOfTheMatch": "11",
    "ratingAve": "7.4",
-   "prevGoals": "0",
+   "prevGoals": "5",
    "favoritePosition": "forward"
   },
   {
@@ -2118,10 +2118,10 @@
   {
    "name": "Glekke-93",
    "proPos": "25",
-   "gamesPlayed": "133",
-   "goals": "97",
-   "assists": "45",
-   "manOfTheMatch": "22",
+   "gamesPlayed": "135",
+   "goals": "99",
+   "assists": "46",
+   "manOfTheMatch": "23",
    "ratingAve": "7.2",
    "prevGoals": "2",
    "favoritePosition": "forward"
@@ -2222,6 +2222,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-11-30T01:32:25.453Z"
+  "fetchedAt": "2026-11-30T10:39:05.915Z"
  }
 }
