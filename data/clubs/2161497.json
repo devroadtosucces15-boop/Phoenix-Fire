@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-11-30T10:39:05.915Z",
+ "fetchedAt": "2026-11-30T21:53:55.432Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -516,14 +516,14 @@
   },
   {
    "name": "junior-Ng69",
-   "proPos": "14",
-   "gamesPlayed": "446",
-   "goals": "338",
-   "assists": "200",
-   "manOfTheMatch": "62",
+   "proPos": "25",
+   "gamesPlayed": "448",
+   "goals": "340",
+   "assists": "201",
+   "manOfTheMatch": "63",
    "ratingAve": "7.4",
    "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "forward"
   },
   {
    "name": "WhyYouEatSlap",
@@ -577,6 +577,6 @@
   "promotions": 3,
   "relegations": 1,
   "rep": 0,
-  "fetchedAt": "2026-11-30T10:39:05.915Z"
+  "fetchedAt": "2026-11-30T21:53:55.432Z"
  }
 }

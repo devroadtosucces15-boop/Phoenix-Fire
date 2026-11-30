@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-11-30T10:39:05.915Z",
+ "fetchedAt": "2026-11-30T21:53:55.432Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1449,7 +1449,7 @@
    "prevGoals10": "0"
   },
   {
-   "name": "RealMinato7",
+   "name": "FakeMinato7",
    "gamesPlayed": "0",
    "favoritePosition": "",
    "winRate": "0",
@@ -1773,6 +1773,42 @@
    "prevGoals10": "0"
   },
   {
+   "name": "LaPassionnn",
+   "gamesPlayed": "0",
+   "favoritePosition": "",
+   "winRate": "0",
+   "goals": "0",
+   "assists": "0",
+   "cleanSheetsDef": "0",
+   "cleanSheetsGK": "0",
+   "shotSuccessRate": "0",
+   "passesMade": "0",
+   "passSuccessRate": "0",
+   "ratingAve": "0.0",
+   "tacklesMade": "0",
+   "tackleSuccessRate": "0",
+   "proName": "",
+   "proPos": "",
+   "proStyle": "",
+   "proHeight": "",
+   "proNationality": "",
+   "proOverall": "0",
+   "proOverallStr": "",
+   "manOfTheMatch": "0",
+   "redCards": "0",
+   "prevGoals": "0",
+   "prevGoals1": "0",
+   "prevGoals2": "0",
+   "prevGoals3": "0",
+   "prevGoals4": "0",
+   "prevGoals5": "0",
+   "prevGoals6": "0",
+   "prevGoals7": "0",
+   "prevGoals8": "0",
+   "prevGoals9": "0",
+   "prevGoals10": "0"
+  },
+  {
    "name": "x_MrMike_x",
    "gamesPlayed": "0",
    "favoritePosition": "",
@@ -1919,7 +1955,7 @@
    "favoritePosition": "forward"
   },
   {
-   "name": "RealMinato7",
+   "name": "FakeMinato7",
    "proPos": "5",
    "gamesPlayed": "358",
    "goals": "153",
@@ -2129,14 +2165,14 @@
   },
   {
    "name": "MejMech",
-   "proPos": "0",
-   "gamesPlayed": "735",
+   "proPos": "14",
+   "gamesPlayed": "739",
    "goals": "559",
-   "assists": "583",
+   "assists": "588",
    "manOfTheMatch": "159",
    "ratingAve": "7.5",
-   "prevGoals": "1",
-   "favoritePosition": "goalkeeper"
+   "prevGoals": "0",
+   "favoritePosition": "midfielder"
   },
   {
    "name": "Lucus1997",
@@ -2152,12 +2188,12 @@
   {
    "name": "AliasX47",
    "proPos": "25",
-   "gamesPlayed": "415",
-   "goals": "490",
-   "assists": "278",
+   "gamesPlayed": "421",
+   "goals": "502",
+   "assists": "284",
    "manOfTheMatch": "47",
    "ratingAve": "7.7",
-   "prevGoals": "2",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -2173,14 +2209,14 @@
   },
   {
    "name": "CapoGroot",
-   "proPos": "25",
-   "gamesPlayed": "53",
+   "proPos": "14",
+   "gamesPlayed": "56",
    "goals": "5",
-   "assists": "7",
+   "assists": "8",
    "manOfTheMatch": "4",
    "ratingAve": "6.8",
-   "prevGoals": "1",
-   "favoritePosition": "forward"
+   "prevGoals": "0",
+   "favoritePosition": "midfielder"
   },
   {
    "name": "Peru-Chocolate",
@@ -2203,6 +2239,17 @@
    "ratingAve": "7.2",
    "prevGoals": "0",
    "favoritePosition": "midfielder"
+  },
+  {
+   "name": "LaPassionnn",
+   "proPos": "25",
+   "gamesPlayed": "15",
+   "goals": "19",
+   "assists": "10",
+   "manOfTheMatch": "5",
+   "ratingAve": "8.1",
+   "prevGoals": "0",
+   "favoritePosition": "forward"
   },
   {
    "name": "khytEN_Prodige",
@@ -2383,9 +2430,9 @@
   {
    "name": "Morpho Vs All",
    "proPos": "14",
-   "gamesPlayed": "433",
-   "goals": "219",
-   "assists": "182",
+   "gamesPlayed": "441",
+   "goals": "222",
+   "assists": "187",
    "manOfTheMatch": "55",
    "ratingAve": "7.4",
    "prevGoals": "1",
@@ -2410,6 +2457,6 @@
   "promotions": 5,
   "relegations": 0,
   "rep": 4,
-  "fetchedAt": "2026-11-30T10:39:05.915Z"
+  "fetchedAt": "2026-11-30T21:53:55.432Z"
  }
 }

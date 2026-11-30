@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-11-30T10:39:05.915Z",
+ "fetchedAt": "2026-11-30T21:53:55.432Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -189,7 +189,7 @@
    "favoritePosition": "forward"
   },
   {
-   "name": "RealMinato7",
+   "name": "FakeMinato7",
    "gamesPlayed": "12",
    "winRate": "100",
    "goals": "2",
@@ -1465,7 +1465,7 @@
    "favoritePosition": "forward"
   },
   {
-   "name": "RealMinato7",
+   "name": "FakeMinato7",
    "proPos": "5",
    "gamesPlayed": "358",
    "goals": "153",
@@ -1598,14 +1598,14 @@
   },
   {
    "name": "CapoGroot",
-   "proPos": "25",
-   "gamesPlayed": "53",
+   "proPos": "14",
+   "gamesPlayed": "56",
    "goals": "5",
-   "assists": "7",
+   "assists": "8",
    "manOfTheMatch": "4",
    "ratingAve": "6.8",
-   "prevGoals": "1",
-   "favoritePosition": "forward"
+   "prevGoals": "0",
+   "favoritePosition": "midfielder"
   },
   {
    "name": "leo77romano",
@@ -1764,12 +1764,12 @@
   {
    "name": "Glekke-93",
    "proPos": "25",
-   "gamesPlayed": "135",
-   "goals": "99",
-   "assists": "46",
-   "manOfTheMatch": "23",
-   "ratingAve": "7.2",
-   "prevGoals": "2",
+   "gamesPlayed": "143",
+   "goals": "113",
+   "assists": "55",
+   "manOfTheMatch": "28",
+   "ratingAve": "7.3",
+   "prevGoals": "3",
    "favoritePosition": "forward"
   },
   {
@@ -1846,6 +1846,6 @@
   "promotions": 5,
   "relegations": 0,
   "rep": 4,
-  "fetchedAt": "2026-11-30T10:39:05.915Z"
+  "fetchedAt": "2026-11-30T21:53:55.432Z"
  }
 }
