@@ -86,6 +86,7 @@ import { WATCH_COMMANDS, WATCH_BUTTON, watchCommand, watchButton, watchlistCron 
 import { DISCOVERY_COMMANDS, DISCOVERY_BUTTON, discoveryCommand, discoveryButton } from './discoveries.js';
 import { FUN_COMMANDS, FUN_BUTTON, funCommand, funButton, birthdayCheck } from './fun.js';
 import { SERVER_COMMANDS, SERVER_BUTTON, serverCommand, serverButton, memberWatch, sendDueReminders, tagChoices } from './servertools.js';
+import { once } from './once.js';
 
 
 export default {
@@ -93,7 +94,11 @@ export default {
     const base = await withOrgEnv(env); // Discord server + role IDs from the Organization config
     env = appEnv(base, 'core'); // cron posts come from core …
     const off = await disabledOutputs(env, 'job:'); // the Control Center's job switches (bot/controls.js), read on every run: no deploy
-    const job = (name, make) => { if (off.has(`job:${name}`)) return; ctx.waitUntil(make()); };
+    // One broken job must never stop the ones after it (or the site update at the end): a missing import once did exactly that, silently, for days.
+    const job = (name, make) => {
+      if (off.has(`job:${name}`)) return;
+      try { ctx.waitUntil(make()); } catch (e) { console.error(`job ${name} crashed`, e.message); }
+    };
     useIconApp('core');
     // … except fun posts (birthdays), which go through the fun app when it has a token, so their buttons come back to fun.
     const funEnv = appConfigured(base, 'fun') && appCreds(base, 'fun').token ? appEnv(base, 'fun') : env;
