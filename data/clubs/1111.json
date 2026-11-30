@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-11-30T22:40:38.148Z",
+ "fetchedAt": "2026-11-30T22:50:40.141Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2457,6 +2457,6 @@
   "promotions": 5,
   "relegations": 0,
   "rep": 4,
-  "fetchedAt": "2026-11-30T22:40:38.148Z"
+  "fetchedAt": "2026-11-30T22:50:40.141Z"
  }
 }
