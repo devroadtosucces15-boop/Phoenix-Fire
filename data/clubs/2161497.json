@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-11-29T19:17:28.903Z",
+ "fetchedAt": "2026-11-30T01:32:25.453Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -505,25 +505,25 @@
   },
   {
    "name": "KOEN WIE",
-   "proPos": "14",
-   "gamesPlayed": "138",
+   "proPos": "25",
+   "gamesPlayed": "151",
    "goals": "13",
    "assists": "10",
-   "manOfTheMatch": "3",
+   "manOfTheMatch": "5",
    "ratingAve": "7.1",
    "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "forward"
   },
   {
    "name": "junior-Ng69",
-   "proPos": "25",
-   "gamesPlayed": "440",
-   "goals": "335",
-   "assists": "198",
-   "manOfTheMatch": "60",
+   "proPos": "14",
+   "gamesPlayed": "446",
+   "goals": "338",
+   "assists": "200",
+   "manOfTheMatch": "62",
    "ratingAve": "7.4",
-   "prevGoals": "3",
-   "favoritePosition": "forward"
+   "prevGoals": "0",
+   "favoritePosition": "midfielder"
   },
   {
    "name": "WhyYouEatSlap",
@@ -577,6 +577,6 @@
   "promotions": 3,
   "relegations": 1,
   "rep": 0,
-  "fetchedAt": "2026-11-29T19:17:28.903Z"
+  "fetchedAt": "2026-11-30T01:32:25.453Z"
  }
 }

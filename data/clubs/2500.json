@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-11-29T19:17:28.903Z",
+ "fetchedAt": "2026-11-30T01:32:25.453Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1710,14 +1710,14 @@
  "career": [
   {
    "name": "kingmitch93",
-   "proPos": "25",
-   "gamesPlayed": "211",
-   "goals": "34",
-   "assists": "74",
+   "proPos": "14",
+   "gamesPlayed": "224",
+   "goals": "36",
+   "assists": "80",
    "manOfTheMatch": "25",
    "ratingAve": "7.7",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "SirLogma",
@@ -1810,10 +1810,10 @@
   {
    "name": "Dimantu_",
    "proPos": "25",
-   "gamesPlayed": "178",
-   "goals": "105",
-   "assists": "77",
-   "manOfTheMatch": "28",
+   "gamesPlayed": "191",
+   "goals": "119",
+   "assists": "89",
+   "manOfTheMatch": "31",
    "ratingAve": "7.6",
    "prevGoals": "0",
    "favoritePosition": "forward"
@@ -1842,14 +1842,14 @@
   },
   {
    "name": "Hargravee123",
-   "proPos": "14",
-   "gamesPlayed": "55",
+   "proPos": "5",
+   "gamesPlayed": "58",
    "goals": "1",
    "assists": "4",
    "manOfTheMatch": "4",
    "ratingAve": "7.4",
    "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "defender"
   },
   {
    "name": "Ana Montana8022",
@@ -1953,12 +1953,12 @@
   {
    "name": "iTry_Clutxh",
    "proPos": "25",
-   "gamesPlayed": "84",
-   "goals": "46",
-   "assists": "28",
+   "gamesPlayed": "86",
+   "goals": "47",
+   "assists": "29",
    "manOfTheMatch": "9",
    "ratingAve": "7.4",
-   "prevGoals": "2",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -1996,19 +1996,19 @@
   },
   {
    "name": "HristoNL",
-   "proPos": "14",
-   "gamesPlayed": "309",
-   "goals": "188",
+   "proPos": "0",
+   "gamesPlayed": "322",
+   "goals": "189",
    "assists": "258",
    "manOfTheMatch": "12",
    "ratingAve": "7.1",
    "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "goalkeeper"
   },
   {
    "name": "schivera",
    "proPos": "14",
-   "gamesPlayed": "249",
+   "gamesPlayed": "262",
    "goals": "62",
    "assists": "55",
    "manOfTheMatch": "24",
@@ -2019,10 +2019,10 @@
   {
    "name": "GUYR-1999",
    "proPos": "5",
-   "gamesPlayed": "56",
+   "gamesPlayed": "66",
    "goals": "9",
-   "assists": "9",
-   "manOfTheMatch": "4",
+   "assists": "10",
+   "manOfTheMatch": "5",
    "ratingAve": "7.8",
    "prevGoals": "0",
    "favoritePosition": "defender"
@@ -2052,7 +2052,7 @@
   {
    "name": "Jaliens45",
    "proPos": "5",
-   "gamesPlayed": "94",
+   "gamesPlayed": "99",
    "goals": "18",
    "assists": "28",
    "manOfTheMatch": "6",
@@ -2117,19 +2117,19 @@
   },
   {
    "name": "Glekke-93",
-   "proPos": "0",
-   "gamesPlayed": "130",
-   "goals": "93",
+   "proPos": "25",
+   "gamesPlayed": "133",
+   "goals": "97",
    "assists": "45",
-   "manOfTheMatch": "21",
+   "manOfTheMatch": "22",
    "ratingAve": "7.2",
-   "prevGoals": "0",
-   "favoritePosition": "goalkeeper"
+   "prevGoals": "2",
+   "favoritePosition": "forward"
   },
   {
    "name": "EL-FEN0MENO1",
    "proPos": "0",
-   "gamesPlayed": "84",
+   "gamesPlayed": "91",
    "goals": "17",
    "assists": "20",
    "manOfTheMatch": "3",
@@ -2222,6 +2222,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-11-29T19:17:28.903Z"
+  "fetchedAt": "2026-11-30T01:32:25.453Z"
  }
 }
