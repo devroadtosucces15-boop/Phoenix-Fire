@@ -141,6 +141,12 @@ try {
     if (MOCK) claim = claim.replace('<head>', '<head><script src="phoenix-mock.js"></script>');
     fs.writeFileSync(path.join(out, 'members.html'), claim);
   } else warn('Phoenix claim page template missing; members.html will not be published');
+  // Player Studio (owner only, Phoenix only): the page for the studio that runs on the owner's computer (bot/studiobridge.js)
+  const studio = path.join(here, 'studio');
+  for (const name of fs.readdirSync(studio)) {
+    if (name === 'player-studio.html') fs.writeFileSync(path.join(out, name), fs.readFileSync(path.join(studio, name), 'utf8').replace('__PHOENIX_API__', API));
+    else fs.copyFileSync(path.join(studio, name), path.join(out, name));
+  }
   if (LAUNCH) { // allow robots.txt plus a sitemap of the built public pages. The staged config carries a placeholder siteUrl, so the real one comes from the repo config.
     const site = String(JSON.parse(fs.readFileSync(path.join(repo, 'config.json'), 'utf8')).siteUrl || '').replace(/\/?$/, '/');
     const day = new Date().toISOString().slice(0, 10), esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');

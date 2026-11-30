@@ -842,4 +842,5 @@ async function playerMessage(p, club, site, deck, { eyebrow = 'Player card', env
 
 export { ChatRoom } from './chatroom.js'; // P6.3b live chat rooms (Durable Object)
 export { ClubRoom } from './clubroom.js'; // BE0 live rooms (Locker/Dugout/Studio broadcast)
+export { StudioBridge } from './studiobridge.js'; // Player Studio: the one line to the owner's computer
 export { HubRoom } from './hubroom.js'; // BE8 Hub live presence/waves (Durable Object)

@@ -76,6 +76,7 @@ import { discoveriesRoute } from './discoveries.js';
 import { watchlistRoute } from './watchlist.js';
 import { memberLiveRoute } from './memberlive.js';
 import { streamRoute } from './streamevents.js';
+import { studioRoute } from './studiobridge.js';
 
 const enc = new TextEncoder();
 const DAY = 86400;
@@ -339,6 +340,10 @@ export async function handleMembers(request, env, ctx, loadSite) {
       return cors(env, d.error ? fail(d.error, d.status) : json(d));
     }
     const me = await unseal(env, (request.headers.get('Authorization') || '').replace(/^Bearer /, ''));
+    if (url.pathname.startsWith('/api/studio/')) { // Player Studio: the owner's page and the owner's computer (bot/studiobridge.js)
+      const isOwner = async (_userId, session) => (await currentRole(env, { ...session })) === 'owner'; // the real role: x-view-as is not passed
+      return studioRoute(request, env, url, me, { isOwner, cors: (_env, res) => cors(env, res) });
+    }
     const wsChat = url.pathname.match(/^\/api\/chats\/(\d+)\/ws$/); // P6.3b live chat – token in ?t= (no headers on a socket), no CORS wrap on a 101
     if (wsChat) {
       const who = await unseal(env, url.searchParams.get('t'));

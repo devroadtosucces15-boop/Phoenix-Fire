@@ -73,6 +73,15 @@ new_sqlite_classes = ["HubRoom"]
 tag = "v3"
 new_sqlite_classes = ["ClubRoom"]
 
+# Player Studio (owner only): holds the open line to the studio running on the owner's computer (bot/studiobridge.js)
+[[durable_objects.bindings]]
+name = "STUDIO_BRIDGE"
+class_name = "StudioBridge"
+
+[[migrations]]
+tag = "v4"
+new_sqlite_classes = ["StudioBridge"]
+
 # A2: one namespace, two names. PHOENIX_KV is what the code reads first; NOREX_KV stays bound until a deploy
 # with only PHOENIX_KV has been verified (then this second block can go).
 [[kv_namespaces]]

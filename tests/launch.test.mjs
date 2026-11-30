@@ -18,7 +18,7 @@ const build = (name, extra = []) => {
 const isStub = (d, f) => fs.readFileSync(path.join(d, f), 'utf8').includes('http-equiv="refresh"');
 const pages = (d) => fs.readdirSync(d).filter((f) => f.endsWith('.html') && !isStub(d, f));
 const noindex = (d, f) => /<meta name="robots" content="[^"]*noindex/.test(fs.readFileSync(path.join(d, f), 'utf8'));
-const HIDDEN = /^(hub|staff|lookbook|canvas|playstyle|offline|404|members)/; // members = player-claim page (squad.html is the public redesigned Squad page)
+const HIDDEN = /^(hub|staff|lookbook|canvas|playstyle|offline|404|members|player-studio)/; // members = player-claim page (squad.html is the public redesigned Squad page)
 
 try {
   // ---------- closed (--closed forces the hidden state whatever config.json says) ----------

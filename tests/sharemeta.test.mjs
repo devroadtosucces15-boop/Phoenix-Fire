@@ -6,7 +6,7 @@ const ROOT = path.resolve(import.meta.dirname, '..');
 const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'config.json'), 'utf8'));
 const site = cfg.siteUrl.replace(/\/?$/, '/');
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'sharemeta-'));
-const HIDDEN = /^(hub|staff|lookbook|canvas|playstyle|offline|404|squad|members)/;
+const HIDDEN = /^(hub|staff|lookbook|canvas|playstyle|offline|404|squad|members|player-studio)/;
 const read = (d, f) => fs.readFileSync(path.join(d, f), 'utf8');
 
 try {
