@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-01T23:30:41.972Z",
+ "fetchedAt": "2026-12-01T23:40:41.115Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -28,7 +28,7 @@
    "kitThrdColor2": "1485447",
    "kitThrdColor3": "16696614",
    "kitThrdColor4": "16696614",
-   "dCustomKit": "3",
+   "dCustomKit": "1",
    "customKeeperKitId": "5007",
    "crestColor": "16495884",
    "crestAssetId": "99160802"
@@ -2457,6 +2457,6 @@
   "promotions": 5,
   "relegations": 0,
   "rep": 4,
-  "fetchedAt": "2026-12-01T23:30:41.972Z"
+  "fetchedAt": "2026-12-01T23:40:41.115Z"
  }
 }
