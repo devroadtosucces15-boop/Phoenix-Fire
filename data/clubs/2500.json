@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-01T13:20:43.026Z",
+ "fetchedAt": "2026-12-01T13:30:44.530Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1806,14 +1806,14 @@
   },
   {
    "name": "Ana Montana8022",
-   "proPos": "14",
-   "gamesPlayed": "78",
+   "proPos": "25",
+   "gamesPlayed": "79",
    "goals": "37",
    "assists": "51",
    "manOfTheMatch": "4",
    "ratingAve": "7.3",
-   "prevGoals": "1",
-   "favoritePosition": "midfielder"
+   "prevGoals": "0",
+   "favoritePosition": "forward"
   },
   {
    "name": "MsEfilism",
@@ -2175,6 +2175,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-01T13:20:43.026Z"
+  "fetchedAt": "2026-12-01T13:30:44.530Z"
  }
 }
