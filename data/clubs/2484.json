@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-01T19:20:43.338Z",
+ "fetchedAt": "2026-12-01T19:30:48.904Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1197,6 +1197,42 @@
    "favoritePosition": "goalkeeper"
   },
   {
+   "name": "-KRS-Tesoro-",
+   "gamesPlayed": "12",
+   "winRate": "100",
+   "goals": "2",
+   "assists": "0",
+   "cleanSheetsDef": "0",
+   "cleanSheetsGK": "6",
+   "shotSuccessRate": "100",
+   "passesMade": "36",
+   "passSuccessRate": "97",
+   "ratingAve": "6.6",
+   "tacklesMade": "0",
+   "tackleSuccessRate": "0",
+   "proName": "Tesoro",
+   "proPos": "0",
+   "proStyle": "0",
+   "proHeight": "192",
+   "proNationality": "27",
+   "proOverall": "89",
+   "proOverallStr": "89",
+   "manOfTheMatch": "0",
+   "redCards": "0",
+   "prevGoals": "0",
+   "prevGoals1": "0",
+   "prevGoals2": "0",
+   "prevGoals3": "0",
+   "prevGoals4": "2",
+   "prevGoals5": "0",
+   "prevGoals6": "0",
+   "prevGoals7": "0",
+   "prevGoals8": "0",
+   "prevGoals9": "0",
+   "prevGoals10": "0",
+   "favoritePosition": "goalkeeper"
+  },
+  {
    "name": "Superdaddysi",
    "gamesPlayed": "15",
    "winRate": "100",
@@ -1415,7 +1451,7 @@
  ],
  "positionCount": {
   "midfielder": 7,
-  "goalkeeper": 5,
+  "goalkeeper": 6,
   "forward": 15,
   "defender": 8
  },
@@ -1784,6 +1820,17 @@
    "favoritePosition": "goalkeeper"
   },
   {
+   "name": "-KRS-Tesoro-",
+   "proPos": "0",
+   "gamesPlayed": "148",
+   "goals": "77",
+   "assists": "89",
+   "manOfTheMatch": "2",
+   "ratingAve": "6.7",
+   "prevGoals": "0",
+   "favoritePosition": "goalkeeper"
+  },
+  {
    "name": "Superdaddysi",
    "proPos": "25",
    "gamesPlayed": "79",
@@ -1846,6 +1893,6 @@
   "promotions": 5,
   "relegations": 0,
   "rep": 4,
-  "fetchedAt": "2026-12-01T19:20:43.338Z"
+  "fetchedAt": "2026-12-01T19:30:48.904Z"
  }
 }
