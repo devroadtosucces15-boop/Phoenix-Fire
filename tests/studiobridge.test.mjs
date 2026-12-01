@@ -121,6 +121,13 @@ t('computer drops mid-request → told at once', (await hanging).s === 503);
 t('the page is told it disconnected', JSON.parse(view.sent.at(-1)).connected === false);
 t('unpairing forgets the computer', (await call('/api/studio/unpair', { token: owner, method: 'POST', body: '{}' })).s === 200 && !store.has('paired'));
 
+// ---------- a crash on the server still tells the page why ----------
+const working = env.STUDIO_BRIDGE;
+env.STUDIO_BRIDGE = { idFromName: (n) => n, get: () => ({ fetch: async () => { throw new Error('the object broke'); } }) };
+const broken = await call('/api/studio/r/api/create', { token: owner, method: 'POST', body: '{}' }).catch((e) => ({ s: 0, d: null, h: new Headers(), thrown: e.message }));
+t('a crash comes back with the reason and the CORS header, not a bare failure', broken.s === 500 && broken.d?.error === 'the object broke' && broken.h.get('Access-Control-Allow-Origin') === new URL(env.SITE_URL).origin);
+env.STUDIO_BRIDGE = working;
+
 // ---------- the published page and server config ----------
 const toml = fs.readFileSync(new URL('../bot/wrangler.toml', import.meta.url), 'utf8');
 t('wrangler declares the object and its migration', /name = "STUDIO_BRIDGE"/.test(toml) && /new_sqlite_classes = \["StudioBridge"\]/.test(toml));

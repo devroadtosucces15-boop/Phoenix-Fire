@@ -342,7 +342,7 @@ export async function handleMembers(request, env, ctx, loadSite) {
     const me = await unseal(env, (request.headers.get('Authorization') || '').replace(/^Bearer /, ''));
     if (url.pathname.startsWith('/api/studio/')) { // Player Studio: the owner's page and the owner's computer (bot/studiobridge.js)
       const isOwner = async (_userId, session) => (await currentRole(env, { ...session })) === 'owner'; // the real role: x-view-as is not passed
-      return studioRoute(request, env, url, me, { isOwner, cors: (_env, res) => cors(env, res) });
+      return await studioRoute(request, env, url, me, { isOwner, cors: (_env, res) => cors(env, res) }); // await: a crash must reach the catch below, which answers with CORS and the reason
     }
     const wsChat = url.pathname.match(/^\/api\/chats\/(\d+)\/ws$/); // P6.3b live chat – token in ?t= (no headers on a socket), no CORS wrap on a 101
     if (wsChat) {

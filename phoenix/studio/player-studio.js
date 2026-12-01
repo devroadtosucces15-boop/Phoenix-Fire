@@ -41,7 +41,10 @@ async function post(path, body) {
     const data = await res.json();
     if (!res.ok) throw new Error(data.error);
     return data;
-  } catch (e) { say(e.message); return null; } finally { busyPost = false; }
+  } catch (e) {
+    say(e instanceof TypeError ? `No answer came back (${e.message}). Check Requests before trying again, in case it did arrive.` : e.message);
+    return null;
+  } finally { busyPost = false; }
 }
 async function refresh(redraw) {
   try {
