@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-01T14:00:55.104Z",
+ "fetchedAt": "2026-12-01T14:10:46.560Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2144,12 +2144,12 @@
   {
    "name": "Ana Montana8022",
    "proPos": "25",
-   "gamesPlayed": "80",
-   "goals": "37",
-   "assists": "51",
+   "gamesPlayed": "81",
+   "goals": "38",
+   "assists": "52",
    "manOfTheMatch": "4",
    "ratingAve": "7.3",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2166,9 +2166,9 @@
   {
    "name": "MejMech",
    "proPos": "25",
-   "gamesPlayed": "740",
-   "goals": "561",
-   "assists": "589",
+   "gamesPlayed": "741",
+   "goals": "563",
+   "assists": "590",
    "manOfTheMatch": "159",
    "ratingAve": "7.5",
    "prevGoals": "2",
@@ -2457,6 +2457,6 @@
   "promotions": 5,
   "relegations": 0,
   "rep": 4,
-  "fetchedAt": "2026-12-01T14:00:55.104Z"
+  "fetchedAt": "2026-12-01T14:10:46.560Z"
  }
 }
