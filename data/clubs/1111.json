@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-03T13:35:15.662Z",
+ "fetchedAt": "2026-12-03T13:40:46.588Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1932,12 +1932,12 @@
   {
    "name": "zouz94230",
    "proPos": "14",
-   "gamesPlayed": "264",
-   "goals": "170",
-   "assists": "124",
+   "gamesPlayed": "267",
+   "goals": "173",
+   "assists": "125",
    "manOfTheMatch": "42",
    "ratingAve": "7.5",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
@@ -2107,14 +2107,14 @@
   },
   {
    "name": "Ana Montana8022",
-   "proPos": "14",
-   "gamesPlayed": "92",
-   "goals": "42",
-   "assists": "55",
+   "proPos": "25",
+   "gamesPlayed": "93",
+   "goals": "43",
+   "assists": "56",
    "manOfTheMatch": "4",
    "ratingAve": "7.2",
-   "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "prevGoals": "1",
+   "favoritePosition": "forward"
   },
   {
    "name": "itsjay030",
@@ -2130,12 +2130,12 @@
   {
    "name": "MejMech",
    "proPos": "25",
-   "gamesPlayed": "803",
-   "goals": "631",
-   "assists": "646",
+   "gamesPlayed": "806",
+   "goals": "634",
+   "assists": "649",
    "manOfTheMatch": "159",
-   "ratingAve": "7.5",
-   "prevGoals": "0",
+   "ratingAve": "7.4",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
