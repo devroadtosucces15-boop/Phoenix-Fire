@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-03T10:20:51.947Z",
+ "fetchedAt": "2026-12-03T10:30:50.799Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1921,10 +1921,10 @@
   {
    "name": "FakeMinato7",
    "proPos": "5",
-   "gamesPlayed": "361",
-   "goals": "154",
-   "assists": "166",
-   "manOfTheMatch": "30",
+   "gamesPlayed": "363",
+   "goals": "155",
+   "assists": "168",
+   "manOfTheMatch": "31",
    "ratingAve": "7.0",
    "prevGoals": "0",
    "favoritePosition": "defender"
@@ -2064,9 +2064,9 @@
   {
    "name": "Clutch_byrner_",
    "proPos": "5",
-   "gamesPlayed": "166",
-   "goals": "77",
-   "assists": "77",
+   "gamesPlayed": "168",
+   "goals": "79",
+   "assists": "78",
    "manOfTheMatch": "11",
    "ratingAve": "6.9",
    "prevGoals": "0",
@@ -2097,10 +2097,10 @@
   {
    "name": "zZ_zid",
    "proPos": "25",
-   "gamesPlayed": "335",
-   "goals": "335",
-   "assists": "360",
-   "manOfTheMatch": "34",
+   "gamesPlayed": "337",
+   "goals": "336",
+   "assists": "362",
+   "manOfTheMatch": "35",
    "ratingAve": "7.2",
    "prevGoals": "1",
    "favoritePosition": "forward"
@@ -2130,9 +2130,9 @@
   {
    "name": "MejMech",
    "proPos": "25",
-   "gamesPlayed": "762",
-   "goals": "598",
-   "assists": "618",
+   "gamesPlayed": "764",
+   "goals": "600",
+   "assists": "619",
    "manOfTheMatch": "159",
    "ratingAve": "7.5",
    "prevGoals": "2",
