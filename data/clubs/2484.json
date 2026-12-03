@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-03T13:40:46.588Z",
+ "fetchedAt": "2026-12-03T13:50:47.822Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1420,24 +1420,24 @@
   {
    "name": "NTRS-Y",
    "proPos": "25",
-   "gamesPlayed": "42",
+   "gamesPlayed": "43",
    "goals": "33",
    "assists": "18",
    "manOfTheMatch": "6",
-   "ratingAve": "7.9",
-   "prevGoals": "1",
+   "ratingAve": "7.8",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
    "name": "MV33xChris",
-   "proPos": "25",
-   "gamesPlayed": "249",
+   "proPos": "5",
+   "gamesPlayed": "250",
    "goals": "170",
    "assists": "122",
    "manOfTheMatch": "40",
    "ratingAve": "7.6",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "defender"
   },
   {
    "name": "Ibekayne",
@@ -1706,7 +1706,7 @@
   {
    "name": "Glekke-93",
    "proPos": "0",
-   "gamesPlayed": "150",
+   "gamesPlayed": "151",
    "goals": "113",
    "assists": "59",
    "manOfTheMatch": "29",

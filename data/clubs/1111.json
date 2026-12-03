@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-03T13:40:46.588Z",
+ "fetchedAt": "2026-12-03T13:50:47.822Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1899,12 +1899,12 @@
   {
    "name": "NTRS-Y",
    "proPos": "25",
-   "gamesPlayed": "42",
+   "gamesPlayed": "43",
    "goals": "33",
    "assists": "18",
    "manOfTheMatch": "6",
-   "ratingAve": "7.9",
-   "prevGoals": "1",
+   "ratingAve": "7.8",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -1921,35 +1921,35 @@
   {
    "name": "FakeMinato7",
    "proPos": "25",
-   "gamesPlayed": "387",
+   "gamesPlayed": "388",
    "goals": "174",
-   "assists": "189",
+   "assists": "190",
    "manOfTheMatch": "44",
    "ratingAve": "7.1",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
    "name": "zouz94230",
    "proPos": "14",
-   "gamesPlayed": "267",
-   "goals": "173",
-   "assists": "125",
+   "gamesPlayed": "268",
+   "goals": "174",
+   "assists": "127",
    "manOfTheMatch": "42",
    "ratingAve": "7.5",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "midfielder"
   },
   {
    "name": "MV33xChris",
-   "proPos": "25",
-   "gamesPlayed": "249",
+   "proPos": "5",
+   "gamesPlayed": "250",
    "goals": "170",
    "assists": "122",
    "manOfTheMatch": "40",
    "ratingAve": "7.6",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "defender"
   },
   {
    "name": "Ibekayne",
@@ -2064,7 +2064,7 @@
   {
    "name": "Clutch_byrner_",
    "proPos": "5",
-   "gamesPlayed": "192",
+   "gamesPlayed": "193",
    "goals": "98",
    "assists": "96",
    "manOfTheMatch": "11",
@@ -2085,14 +2085,14 @@
   },
   {
    "name": "GoldenFrize",
-   "proPos": "25",
-   "gamesPlayed": "197",
-   "goals": "205",
+   "proPos": "14",
+   "gamesPlayed": "198",
+   "goals": "206",
    "assists": "151",
    "manOfTheMatch": "36",
    "ratingAve": "7.9",
-   "prevGoals": "3",
-   "favoritePosition": "forward"
+   "prevGoals": "1",
+   "favoritePosition": "midfielder"
   },
   {
    "name": "zZ_zid",
@@ -2130,12 +2130,12 @@
   {
    "name": "MejMech",
    "proPos": "25",
-   "gamesPlayed": "806",
+   "gamesPlayed": "807",
    "goals": "634",
    "assists": "649",
    "manOfTheMatch": "159",
    "ratingAve": "7.4",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -2152,12 +2152,12 @@
   {
    "name": "AliasX47",
    "proPos": "25",
-   "gamesPlayed": "426",
-   "goals": "507",
-   "assists": "289",
+   "gamesPlayed": "427",
+   "goals": "508",
+   "assists": "290",
    "manOfTheMatch": "47",
    "ratingAve": "7.7",
-   "prevGoals": "3",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2295,7 +2295,7 @@
   {
    "name": "Jaliens45",
    "proPos": "5",
-   "gamesPlayed": "103",
+   "gamesPlayed": "104",
    "goals": "18",
    "assists": "28",
    "manOfTheMatch": "6",
