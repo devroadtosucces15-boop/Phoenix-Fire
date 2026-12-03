@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-03T23:30:41.851Z",
+ "fetchedAt": "2026-12-03T23:40:41.690Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2122,9 +2122,9 @@
   {
    "name": "GoldenFrize",
    "proPos": "14",
-   "gamesPlayed": "201",
-   "goals": "210",
-   "assists": "154",
+   "gamesPlayed": "202",
+   "goals": "211",
+   "assists": "155",
    "manOfTheMatch": "36",
    "ratingAve": "7.9",
    "prevGoals": "1",
@@ -2166,12 +2166,12 @@
   {
    "name": "MejMech",
    "proPos": "25",
-   "gamesPlayed": "847",
-   "goals": "663",
-   "assists": "678",
-   "manOfTheMatch": "159",
+   "gamesPlayed": "848",
+   "goals": "664",
+   "assists": "680",
+   "manOfTheMatch": "160",
    "ratingAve": "7.4",
-   "prevGoals": "2",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2243,12 +2243,12 @@
   {
    "name": "LaPassionnn",
    "proPos": "14",
-   "gamesPlayed": "22",
-   "goals": "26",
+   "gamesPlayed": "23",
+   "goals": "27",
    "assists": "15",
    "manOfTheMatch": "7",
    "ratingAve": "8.1",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "midfielder"
   },
   {
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-03T23:30:41.851Z"
+  "fetchedAt": "2026-12-03T23:40:41.690Z"
  }
 }
