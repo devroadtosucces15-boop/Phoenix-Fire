@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-03T08:30:42.868Z",
+ "fetchedAt": "2026-12-03T08:40:50.474Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2184,14 +2184,14 @@
   },
   {
    "name": "Peru-Chocolate",
-   "proPos": "5",
-   "gamesPlayed": "290",
+   "proPos": "14",
+   "gamesPlayed": "291",
    "goals": "38",
    "assists": "31",
    "manOfTheMatch": "48",
    "ratingAve": "7.7",
    "prevGoals": "0",
-   "favoritePosition": "defender"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "leo77romano",
