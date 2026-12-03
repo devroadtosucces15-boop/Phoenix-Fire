@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-03T22:00:42.662Z",
+ "fetchedAt": "2026-12-03T22:10:42.575Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2221,11 +2221,11 @@
   {
    "name": "Peru-Chocolate",
    "proPos": "14",
-   "gamesPlayed": "297",
+   "gamesPlayed": "298",
    "goals": "38",
    "assists": "31",
    "manOfTheMatch": "50",
-   "ratingAve": "7.8",
+   "ratingAve": "7.7",
    "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
@@ -2375,7 +2375,7 @@
   {
    "name": "Glekke-93",
    "proPos": "0",
-   "gamesPlayed": "154",
+   "gamesPlayed": "155",
    "goals": "113",
    "assists": "59",
    "manOfTheMatch": "30",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-03T22:00:42.662Z"
+  "fetchedAt": "2026-12-03T22:10:42.575Z"
  }
 }
