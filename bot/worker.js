@@ -23,7 +23,7 @@ import { updateLive } from './live.js';
 import { memberLiveCron } from './memberlive.js';
 import { remindersCron } from './reminders.js';
 import { notifyCron } from './notify.js';
-import { eventReminders, CHECKIN_RE } from './events.js';
+import { eventReminders, CHECKIN_RE, refreshActiveEventPosts } from './events.js';
 import { closeDue } from './awards.js';
 import { hotwDue } from './hotw.js';
 import { scoreDue } from './predict.js';
@@ -44,6 +44,7 @@ import { can, discordRole, flagOn, loadFlagOverrides, withFlagOverrides } from '
 import { withOrgEnv } from './orgconfig.js';
 import { mediaCron, serveMedia } from './media.js';
 import { serveStrip } from './mdkit.js';
+import { once } from './once.js'; // the 10-minute timer's one-time jobs (hostTelemetrySync); missing since #81, which crashed every tick
 import { exportContent } from './exportcontent.js';
 import { checkUptime } from './monitor.js';
 import { runSpike, spikeReport } from './aispike.js';
