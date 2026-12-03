@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-03T16:10:44.399Z",
+ "fetchedAt": "2026-12-03T16:20:45.610Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1675,7 +1675,7 @@
   {
    "name": "kingmitch93",
    "proPos": "14",
-   "gamesPlayed": "227",
+   "gamesPlayed": "228",
    "goals": "36",
    "assists": "81",
    "manOfTheMatch": "26",
@@ -2071,11 +2071,11 @@
   {
    "name": "Glekke-93",
    "proPos": "0",
-   "gamesPlayed": "153",
+   "gamesPlayed": "154",
    "goals": "113",
    "assists": "59",
    "manOfTheMatch": "30",
-   "ratingAve": "7.3",
+   "ratingAve": "7.2",
    "prevGoals": "0",
    "favoritePosition": "goalkeeper"
   },

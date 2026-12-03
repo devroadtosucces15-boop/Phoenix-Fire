@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-03T16:10:44.399Z",
+ "fetchedAt": "2026-12-03T16:20:45.610Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1387,7 +1387,7 @@
   {
    "name": "kingmitch93",
    "proPos": "14",
-   "gamesPlayed": "227",
+   "gamesPlayed": "228",
    "goals": "36",
    "assists": "81",
    "manOfTheMatch": "26",
@@ -1431,12 +1431,12 @@
   {
    "name": "MV33xChris",
    "proPos": "5",
-   "gamesPlayed": "254",
+   "gamesPlayed": "255",
    "goals": "171",
    "assists": "122",
    "manOfTheMatch": "40",
    "ratingAve": "7.6",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "defender"
   },
   {
@@ -1453,12 +1453,12 @@
   {
    "name": "ed44ed",
    "proPos": "25",
-   "gamesPlayed": "237",
+   "gamesPlayed": "238",
    "goals": "285",
    "assists": "163",
    "manOfTheMatch": "46",
    "ratingAve": "7.8",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -1475,7 +1475,7 @@
   {
    "name": "Dimantu_",
    "proPos": "25",
-   "gamesPlayed": "193",
+   "gamesPlayed": "194",
    "goals": "119",
    "assists": "89",
    "manOfTheMatch": "31",
@@ -1530,7 +1530,7 @@
   {
    "name": "Lucus1997",
    "proPos": "25",
-   "gamesPlayed": "228",
+   "gamesPlayed": "229",
    "goals": "261",
    "assists": "122",
    "manOfTheMatch": "14",
@@ -1695,7 +1695,7 @@
   {
    "name": "Two_K_Two",
    "proPos": "5",
-   "gamesPlayed": "99",
+   "gamesPlayed": "100",
    "goals": "8",
    "assists": "9",
    "manOfTheMatch": "2",
@@ -1706,11 +1706,11 @@
   {
    "name": "Glekke-93",
    "proPos": "0",
-   "gamesPlayed": "153",
+   "gamesPlayed": "154",
    "goals": "113",
    "assists": "59",
    "manOfTheMatch": "30",
-   "ratingAve": "7.3",
+   "ratingAve": "7.2",
    "prevGoals": "0",
    "favoritePosition": "goalkeeper"
   },
@@ -1750,11 +1750,11 @@
   {
    "name": "iAnton18",
    "proPos": "25",
-   "gamesPlayed": "31",
+   "gamesPlayed": "32",
    "goals": "21",
    "assists": "19",
    "manOfTheMatch": "8",
-   "ratingAve": "7.8",
+   "ratingAve": "7.7",
    "prevGoals": "0",
    "favoritePosition": "forward"
   },
@@ -1772,10 +1772,10 @@
   {
    "name": "Hitchzyy",
    "proPos": "14",
-   "gamesPlayed": "166",
+   "gamesPlayed": "167",
    "goals": "79",
    "assists": "137",
-   "manOfTheMatch": "46",
+   "manOfTheMatch": "47",
    "ratingAve": "8.3",
    "prevGoals": "0",
    "favoritePosition": "midfielder"
