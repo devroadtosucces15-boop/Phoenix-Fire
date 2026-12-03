@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-12-03T11:40:40.468Z",
+ "fetchedAt": "2026-12-03T11:50:50.801Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -450,14 +450,14 @@
  "career": [
   {
    "name": "DavidSwede",
-   "proPos": "14",
-   "gamesPlayed": "192",
+   "proPos": "5",
+   "gamesPlayed": "193",
    "goals": "9",
    "assists": "17",
    "manOfTheMatch": "15",
    "ratingAve": "7.2",
    "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "defender"
   },
   {
    "name": "rubNiyo",
