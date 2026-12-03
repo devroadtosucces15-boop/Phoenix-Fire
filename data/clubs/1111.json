@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-03T14:10:43.349Z",
+ "fetchedAt": "2026-12-03T14:20:51.752Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1932,12 +1932,12 @@
   {
    "name": "zouz94230",
    "proPos": "14",
-   "gamesPlayed": "271",
-   "goals": "175",
-   "assists": "129",
+   "gamesPlayed": "272",
+   "goals": "176",
+   "assists": "131",
    "manOfTheMatch": "42",
    "ratingAve": "7.5",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "midfielder"
   },
   {
@@ -2130,12 +2130,12 @@
   {
    "name": "MejMech",
    "proPos": "25",
-   "gamesPlayed": "810",
+   "gamesPlayed": "811",
    "goals": "636",
    "assists": "653",
    "manOfTheMatch": "159",
    "ratingAve": "7.4",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
