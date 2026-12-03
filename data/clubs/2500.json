@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-03T15:50:43.425Z",
+ "fetchedAt": "2026-12-03T16:00:46.726Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1675,10 +1675,10 @@
   {
    "name": "kingmitch93",
    "proPos": "14",
-   "gamesPlayed": "226",
+   "gamesPlayed": "227",
    "goals": "36",
-   "assists": "80",
-   "manOfTheMatch": "25",
+   "assists": "81",
+   "manOfTheMatch": "26",
    "ratingAve": "7.7",
    "prevGoals": "0",
    "favoritePosition": "midfielder"
@@ -2004,14 +2004,14 @@
   },
   {
    "name": "Jaliens45",
-   "proPos": "0",
-   "gamesPlayed": "106",
+   "proPos": "5",
+   "gamesPlayed": "107",
    "goals": "18",
    "assists": "28",
    "manOfTheMatch": "6",
-   "ratingAve": "7.0",
+   "ratingAve": "7.1",
    "prevGoals": "0",
-   "favoritePosition": "goalkeeper"
+   "favoritePosition": "defender"
   },
   {
    "name": "Ghostz_x12",
@@ -2071,7 +2071,7 @@
   {
    "name": "Glekke-93",
    "proPos": "0",
-   "gamesPlayed": "152",
+   "gamesPlayed": "153",
    "goals": "113",
    "assists": "59",
    "manOfTheMatch": "30",

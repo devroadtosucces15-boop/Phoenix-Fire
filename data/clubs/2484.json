@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-03T15:50:43.425Z",
+ "fetchedAt": "2026-12-03T16:00:46.726Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1387,10 +1387,10 @@
   {
    "name": "kingmitch93",
    "proPos": "14",
-   "gamesPlayed": "226",
+   "gamesPlayed": "227",
    "goals": "36",
-   "assists": "80",
-   "manOfTheMatch": "25",
+   "assists": "81",
+   "manOfTheMatch": "26",
    "ratingAve": "7.7",
    "prevGoals": "0",
    "favoritePosition": "midfielder"
@@ -1431,12 +1431,12 @@
   {
    "name": "MV33xChris",
    "proPos": "5",
-   "gamesPlayed": "253",
-   "goals": "170",
+   "gamesPlayed": "254",
+   "goals": "171",
    "assists": "122",
    "manOfTheMatch": "40",
    "ratingAve": "7.6",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "defender"
   },
   {
@@ -1453,12 +1453,12 @@
   {
    "name": "ed44ed",
    "proPos": "25",
-   "gamesPlayed": "236",
-   "goals": "284",
+   "gamesPlayed": "237",
+   "goals": "285",
    "assists": "163",
    "manOfTheMatch": "46",
    "ratingAve": "7.8",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -1475,7 +1475,7 @@
   {
    "name": "Dimantu_",
    "proPos": "25",
-   "gamesPlayed": "192",
+   "gamesPlayed": "193",
    "goals": "119",
    "assists": "89",
    "manOfTheMatch": "31",
@@ -1530,9 +1530,9 @@
   {
    "name": "Lucus1997",
    "proPos": "25",
-   "gamesPlayed": "227",
+   "gamesPlayed": "228",
    "goals": "261",
-   "assists": "121",
+   "assists": "122",
    "manOfTheMatch": "14",
    "ratingAve": "7.3",
    "prevGoals": "0",
@@ -1695,7 +1695,7 @@
   {
    "name": "Two_K_Two",
    "proPos": "5",
-   "gamesPlayed": "98",
+   "gamesPlayed": "99",
    "goals": "8",
    "assists": "9",
    "manOfTheMatch": "2",
@@ -1706,7 +1706,7 @@
   {
    "name": "Glekke-93",
    "proPos": "0",
-   "gamesPlayed": "152",
+   "gamesPlayed": "153",
    "goals": "113",
    "assists": "59",
    "manOfTheMatch": "30",
@@ -1750,9 +1750,9 @@
   {
    "name": "iAnton18",
    "proPos": "25",
-   "gamesPlayed": "30",
+   "gamesPlayed": "31",
    "goals": "21",
-   "assists": "18",
+   "assists": "19",
    "manOfTheMatch": "8",
    "ratingAve": "7.8",
    "prevGoals": "0",
