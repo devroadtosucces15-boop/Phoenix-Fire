@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-03T01:50:45.702Z",
+ "fetchedAt": "2026-12-03T02:00:40.512Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -28,7 +28,7 @@
    "kitThrdColor2": "12762028",
    "kitThrdColor3": "12762028",
    "kitThrdColor4": "12762028",
-   "dCustomKit": "1",
+   "dCustomKit": "0",
    "customKeeperKitId": "5026",
    "crestColor": "16495884",
    "crestAssetId": "99160802"
@@ -1893,6 +1893,6 @@
   "promotions": 5,
   "relegations": 0,
   "rep": 4,
-  "fetchedAt": "2026-12-03T01:50:45.702Z"
+  "fetchedAt": "2026-12-03T02:00:40.512Z"
  }
 }
