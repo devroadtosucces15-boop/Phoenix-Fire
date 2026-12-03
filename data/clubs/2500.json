@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-03T02:10:43.014Z",
+ "fetchedAt": "2026-12-03T02:20:44.184Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1053,42 +1053,6 @@
    "prevGoals10": "0"
   },
   {
-   "name": "Ana Montana8022",
-   "gamesPlayed": "0",
-   "favoritePosition": "",
-   "winRate": "0",
-   "goals": "0",
-   "assists": "0",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "0",
-   "passesMade": "0",
-   "passSuccessRate": "0",
-   "ratingAve": "0.0",
-   "tacklesMade": "0",
-   "tackleSuccessRate": "0",
-   "proName": "",
-   "proPos": "",
-   "proStyle": "",
-   "proHeight": "",
-   "proNationality": "",
-   "proOverall": "0",
-   "proOverallStr": "",
-   "manOfTheMatch": "0",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0"
-  },
-  {
    "name": "MsEfilism",
    "gamesPlayed": "0",
    "favoritePosition": "",
@@ -1888,17 +1852,6 @@
    "favoritePosition": "midfielder"
   },
   {
-   "name": "Ana Montana8022",
-   "proPos": "25",
-   "gamesPlayed": "90",
-   "goals": "42",
-   "assists": "55",
-   "manOfTheMatch": "4",
-   "ratingAve": "7.2",
-   "prevGoals": "0",
-   "favoritePosition": "forward"
-  },
-  {
    "name": "MsEfilism",
    "proPos": "25",
    "gamesPlayed": "18",
@@ -2269,6 +2222,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-03T02:10:43.014Z"
+  "fetchedAt": "2026-12-03T02:20:44.184Z"
  }
 }
