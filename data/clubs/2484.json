@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-03T15:20:42.993Z",
+ "fetchedAt": "2026-12-03T15:30:50.994Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1387,7 +1387,7 @@
   {
    "name": "kingmitch93",
    "proPos": "14",
-   "gamesPlayed": "225",
+   "gamesPlayed": "226",
    "goals": "36",
    "assists": "80",
    "manOfTheMatch": "25",
@@ -1420,18 +1420,18 @@
   {
    "name": "NTRS-Y",
    "proPos": "25",
-   "gamesPlayed": "45",
+   "gamesPlayed": "46",
    "goals": "34",
    "assists": "20",
    "manOfTheMatch": "6",
-   "ratingAve": "7.8",
-   "prevGoals": "1",
+   "ratingAve": "7.7",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
    "name": "MV33xChris",
    "proPos": "5",
-   "gamesPlayed": "252",
+   "gamesPlayed": "253",
    "goals": "170",
    "assists": "122",
    "manOfTheMatch": "40",
@@ -1453,12 +1453,12 @@
   {
    "name": "ed44ed",
    "proPos": "25",
-   "gamesPlayed": "235",
+   "gamesPlayed": "236",
    "goals": "284",
    "assists": "163",
    "manOfTheMatch": "46",
    "ratingAve": "7.8",
-   "prevGoals": "3",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -1530,12 +1530,12 @@
   {
    "name": "Lucus1997",
    "proPos": "25",
-   "gamesPlayed": "226",
+   "gamesPlayed": "227",
    "goals": "261",
    "assists": "121",
    "manOfTheMatch": "14",
    "ratingAve": "7.3",
-   "prevGoals": "2",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -1552,7 +1552,7 @@
   {
    "name": "leo77romano",
    "proPos": "14",
-   "gamesPlayed": "181",
+   "gamesPlayed": "182",
    "goals": "41",
    "assists": "27",
    "manOfTheMatch": "8",
@@ -1695,7 +1695,7 @@
   {
    "name": "Two_K_Two",
    "proPos": "5",
-   "gamesPlayed": "97",
+   "gamesPlayed": "98",
    "goals": "8",
    "assists": "9",
    "manOfTheMatch": "2",
@@ -1750,7 +1750,7 @@
   {
    "name": "iAnton18",
    "proPos": "25",
-   "gamesPlayed": "29",
+   "gamesPlayed": "30",
    "goals": "21",
    "assists": "18",
    "manOfTheMatch": "8",
