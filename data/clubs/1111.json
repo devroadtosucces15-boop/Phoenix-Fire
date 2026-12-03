@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-03T21:40:47.378Z",
+ "fetchedAt": "2026-12-03T21:50:49.019Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2221,7 +2221,7 @@
   {
    "name": "Peru-Chocolate",
    "proPos": "14",
-   "gamesPlayed": "296",
+   "gamesPlayed": "297",
    "goals": "38",
    "assists": "31",
    "manOfTheMatch": "50",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-03T21:40:47.378Z"
+  "fetchedAt": "2026-12-03T21:50:49.019Z"
  }
 }

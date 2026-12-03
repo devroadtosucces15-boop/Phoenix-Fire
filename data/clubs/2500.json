@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-03T21:40:47.378Z",
+ "fetchedAt": "2026-12-03T21:50:49.019Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1836,14 +1836,14 @@
   },
   {
    "name": "YAMI-_-77",
-   "proPos": "25",
-   "gamesPlayed": "318",
+   "proPos": "14",
+   "gamesPlayed": "319",
    "goals": "136",
    "assists": "96",
    "manOfTheMatch": "39",
    "ratingAve": "7.7",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "CanerAKC",
@@ -2068,12 +2068,12 @@
   {
    "name": "Slug17-_-",
    "proPos": "25",
-   "gamesPlayed": "413",
-   "goals": "453",
-   "assists": "461",
-   "manOfTheMatch": "103",
+   "gamesPlayed": "414",
+   "goals": "456",
+   "assists": "462",
+   "manOfTheMatch": "104",
    "ratingAve": "8.4",
-   "prevGoals": "0",
+   "prevGoals": "3",
    "favoritePosition": "forward"
   },
   {
