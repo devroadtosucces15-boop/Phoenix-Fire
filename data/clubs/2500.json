@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-03T22:50:45.883Z",
+ "fetchedAt": "2026-12-03T23:00:41.442Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -2068,12 +2068,12 @@
   {
    "name": "Slug17-_-",
    "proPos": "25",
-   "gamesPlayed": "416",
-   "goals": "461",
-   "assists": "467",
-   "manOfTheMatch": "105",
+   "gamesPlayed": "417",
+   "goals": "463",
+   "assists": "473",
+   "manOfTheMatch": "106",
    "ratingAve": "8.4",
-   "prevGoals": "1",
+   "prevGoals": "2",
    "favoritePosition": "forward"
   },
   {
