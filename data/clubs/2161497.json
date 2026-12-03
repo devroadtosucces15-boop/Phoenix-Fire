@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-12-03T06:50:42.454Z",
+ "fetchedAt": "2026-12-03T07:00:44.144Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -563,20 +563,5 @@
   "currentDivision": "4",
   "bestDivision": "3",
   "points": "35"
- },
- "seasonBoard": {
-  "currentDivision": 4,
-  "points": 35,
-  "gp": 49,
-  "w": 23,
-  "d": 7,
-  "l": 19,
-  "gf": 93,
-  "ga": 104,
-  "cs": 13,
-  "promotions": 3,
-  "relegations": 1,
-  "rep": 0,
-  "fetchedAt": "2026-12-03T06:50:42.454Z"
  }
 }

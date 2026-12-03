@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-03T06:50:42.454Z",
+ "fetchedAt": "2026-12-03T07:00:44.144Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -2208,20 +2208,5 @@
   "currentDivision": "6",
   "bestDivision": "3",
   "points": "86"
- },
- "seasonBoard": {
-  "currentDivision": 6,
-  "points": 52,
-  "gp": 31,
-  "w": 23,
-  "d": 2,
-  "l": 6,
-  "gf": 87,
-  "ga": 41,
-  "cs": 17,
-  "promotions": 3,
-  "relegations": 0,
-  "rep": 2,
-  "fetchedAt": "2026-12-03T06:50:42.454Z"
  }
 }

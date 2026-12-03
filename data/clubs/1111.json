@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-03T06:50:42.454Z",
+ "fetchedAt": "2026-12-03T07:00:44.144Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -36,8 +36,8 @@
  },
  "overall": {
   "clubId": "1111",
-  "bestDivision": "1",
-  "bestFinishGroup": "6",
+  "bestDivision": "6",
+  "bestFinishGroup": "1",
   "finishesInDivision1Group1": "0",
   "finishesInDivision2Group1": "0",
   "finishesInDivision3Group1": "0",
@@ -2396,20 +2396,5 @@
   "currentDivision": "6",
   "bestDivision": "6",
   "points": "15"
- },
- "seasonBoard": {
-  "currentDivision": 2,
-  "points": 81,
-  "gp": 50,
-  "w": 42,
-  "d": 4,
-  "l": 4,
-  "gf": 160,
-  "ga": 36,
-  "cs": 25,
-  "promotions": 5,
-  "relegations": 0,
-  "rep": 4,
-  "fetchedAt": "2026-12-03T06:50:42.454Z"
  }
 }
