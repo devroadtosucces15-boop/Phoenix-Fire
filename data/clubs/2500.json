@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-03T13:20:47.368Z",
+ "fetchedAt": "2026-12-03T13:30:45.041Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -187,42 +187,6 @@
    "prevGoals9": "0",
    "prevGoals10": "0",
    "favoritePosition": "goalkeeper"
-  },
-  {
-   "name": "MV33xChris",
-   "gamesPlayed": "40",
-   "winRate": "82",
-   "goals": "30",
-   "assists": "22",
-   "cleanSheetsDef": "2",
-   "cleanSheetsGK": "1",
-   "shotSuccessRate": "49",
-   "passesMade": "579",
-   "passSuccessRate": "82",
-   "ratingAve": "7.6",
-   "tacklesMade": "41",
-   "tackleSuccessRate": "50",
-   "proName": "Raphinha",
-   "proPos": "25",
-   "proStyle": "0",
-   "proHeight": "173",
-   "proNationality": "54",
-   "proOverall": "85",
-   "proOverallStr": "85",
-   "manOfTheMatch": "9",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "1",
-   "prevGoals6": "0",
-   "prevGoals7": "8",
-   "prevGoals8": "5",
-   "prevGoals9": "1",
-   "prevGoals10": "1",
-   "favoritePosition": "forward"
   },
   {
    "name": "Hargravee123",
@@ -1704,7 +1668,7 @@
  "positionCount": {
   "midfielder": 6,
   "goalkeeper": 5,
-  "forward": 7,
+  "forward": 6,
   "defender": 1
  },
  "career": [
@@ -1782,17 +1746,6 @@
    "assists": "5",
    "manOfTheMatch": "2",
    "ratingAve": "6.9",
-   "prevGoals": "0",
-   "favoritePosition": "forward"
-  },
-  {
-   "name": "MV33xChris",
-   "proPos": "25",
-   "gamesPlayed": "249",
-   "goals": "170",
-   "assists": "122",
-   "manOfTheMatch": "40",
-   "ratingAve": "7.6",
    "prevGoals": "0",
    "favoritePosition": "forward"
   },
