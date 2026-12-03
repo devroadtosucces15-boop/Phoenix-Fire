@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-03T10:10:44.572Z",
+ "fetchedAt": "2026-12-03T10:20:51.947Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1921,10 +1921,10 @@
   {
    "name": "FakeMinato7",
    "proPos": "5",
-   "gamesPlayed": "358",
-   "goals": "153",
-   "assists": "164",
-   "manOfTheMatch": "29",
+   "gamesPlayed": "361",
+   "goals": "154",
+   "assists": "166",
+   "manOfTheMatch": "30",
    "ratingAve": "7.0",
    "prevGoals": "0",
    "favoritePosition": "defender"
@@ -2063,14 +2063,14 @@
   },
   {
    "name": "Clutch_byrner_",
-   "proPos": "14",
-   "gamesPlayed": "163",
-   "goals": "75",
-   "assists": "76",
+   "proPos": "5",
+   "gamesPlayed": "166",
+   "goals": "77",
+   "assists": "77",
    "manOfTheMatch": "11",
    "ratingAve": "6.9",
    "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "defender"
   },
   {
    "name": "KOEN WIE",
@@ -2096,14 +2096,14 @@
   },
   {
    "name": "zZ_zid",
-   "proPos": "14",
-   "gamesPlayed": "332",
-   "goals": "333",
-   "assists": "356",
-   "manOfTheMatch": "32",
+   "proPos": "25",
+   "gamesPlayed": "335",
+   "goals": "335",
+   "assists": "360",
+   "manOfTheMatch": "34",
    "ratingAve": "7.2",
-   "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "prevGoals": "1",
+   "favoritePosition": "forward"
   },
   {
    "name": "Ana Montana8022",
@@ -2130,12 +2130,12 @@
   {
    "name": "MejMech",
    "proPos": "25",
-   "gamesPlayed": "759",
-   "goals": "594",
-   "assists": "616",
+   "gamesPlayed": "762",
+   "goals": "598",
+   "assists": "618",
    "manOfTheMatch": "159",
    "ratingAve": "7.5",
-   "prevGoals": "3",
+   "prevGoals": "2",
    "favoritePosition": "forward"
   },
   {
