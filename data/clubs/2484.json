@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-03T09:50:44.265Z",
+ "fetchedAt": "2026-12-03T10:00:46.566Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -187,42 +187,6 @@
    "prevGoals9": "0",
    "prevGoals10": "0",
    "favoritePosition": "forward"
-  },
-  {
-   "name": "FakeMinato7",
-   "gamesPlayed": "12",
-   "winRate": "100",
-   "goals": "2",
-   "assists": "0",
-   "cleanSheetsDef": "3",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "33",
-   "passesMade": "116",
-   "passSuccessRate": "78",
-   "ratingAve": "7.2",
-   "tacklesMade": "8",
-   "tackleSuccessRate": "30",
-   "proName": "SAHAR",
-   "proPos": "5",
-   "proStyle": "0",
-   "proHeight": "182",
-   "proNationality": "183",
-   "proOverall": "75",
-   "proOverallStr": "75",
-   "manOfTheMatch": "0",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "0",
-   "prevGoals3": "1",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "1",
-   "prevGoals7": "1",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "defender"
   },
   {
    "name": "MV33xChris",
@@ -1453,7 +1417,7 @@
   "midfielder": 7,
   "goalkeeper": 6,
   "forward": 15,
-  "defender": 8
+  "defender": 7
  },
  "career": [
   {
@@ -1499,17 +1463,6 @@
    "ratingAve": "7.9",
    "prevGoals": "0",
    "favoritePosition": "forward"
-  },
-  {
-   "name": "FakeMinato7",
-   "proPos": "5",
-   "gamesPlayed": "358",
-   "goals": "153",
-   "assists": "164",
-   "manOfTheMatch": "29",
-   "ratingAve": "7.0",
-   "prevGoals": "0",
-   "favoritePosition": "defender"
   },
   {
    "name": "MV33xChris",
