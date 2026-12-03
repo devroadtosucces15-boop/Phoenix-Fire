@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-03T15:00:47.592Z",
+ "fetchedAt": "2026-12-03T15:10:45.074Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1675,7 +1675,7 @@
   {
    "name": "kingmitch93",
    "proPos": "14",
-   "gamesPlayed": "224",
+   "gamesPlayed": "225",
    "goals": "36",
    "assists": "80",
    "manOfTheMatch": "25",
@@ -1906,7 +1906,7 @@
   {
    "name": "leo77romano",
    "proPos": "14",
-   "gamesPlayed": "180",
+   "gamesPlayed": "181",
    "goals": "41",
    "assists": "27",
    "manOfTheMatch": "8",
@@ -2004,14 +2004,14 @@
   },
   {
    "name": "Jaliens45",
-   "proPos": "5",
-   "gamesPlayed": "104",
+   "proPos": "0",
+   "gamesPlayed": "105",
    "goals": "18",
    "assists": "28",
    "manOfTheMatch": "6",
    "ratingAve": "7.1",
    "prevGoals": "0",
-   "favoritePosition": "defender"
+   "favoritePosition": "goalkeeper"
   },
   {
    "name": "Ghostz_x12",

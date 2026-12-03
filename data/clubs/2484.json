@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-03T15:00:47.592Z",
+ "fetchedAt": "2026-12-03T15:10:45.074Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1387,7 +1387,7 @@
   {
    "name": "kingmitch93",
    "proPos": "14",
-   "gamesPlayed": "224",
+   "gamesPlayed": "225",
    "goals": "36",
    "assists": "80",
    "manOfTheMatch": "25",
@@ -1420,18 +1420,18 @@
   {
    "name": "NTRS-Y",
    "proPos": "25",
-   "gamesPlayed": "44",
-   "goals": "33",
-   "assists": "19",
+   "gamesPlayed": "45",
+   "goals": "34",
+   "assists": "20",
    "manOfTheMatch": "6",
    "ratingAve": "7.8",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
    "name": "MV33xChris",
    "proPos": "5",
-   "gamesPlayed": "251",
+   "gamesPlayed": "252",
    "goals": "170",
    "assists": "122",
    "manOfTheMatch": "40",
@@ -1530,12 +1530,12 @@
   {
    "name": "Lucus1997",
    "proPos": "25",
-   "gamesPlayed": "225",
-   "goals": "259",
+   "gamesPlayed": "226",
+   "goals": "261",
    "assists": "121",
-   "manOfTheMatch": "13",
+   "manOfTheMatch": "14",
    "ratingAve": "7.3",
-   "prevGoals": "1",
+   "prevGoals": "2",
    "favoritePosition": "forward"
   },
   {
@@ -1552,7 +1552,7 @@
   {
    "name": "leo77romano",
    "proPos": "14",
-   "gamesPlayed": "180",
+   "gamesPlayed": "181",
    "goals": "41",
    "assists": "27",
    "manOfTheMatch": "8",
@@ -1695,7 +1695,7 @@
   {
    "name": "Two_K_Two",
    "proPos": "5",
-   "gamesPlayed": "96",
+   "gamesPlayed": "97",
    "goals": "8",
    "assists": "9",
    "manOfTheMatch": "2",
@@ -1750,9 +1750,9 @@
   {
    "name": "iAnton18",
    "proPos": "25",
-   "gamesPlayed": "28",
+   "gamesPlayed": "29",
    "goals": "21",
-   "assists": "17",
+   "assists": "18",
    "manOfTheMatch": "8",
    "ratingAve": "7.8",
    "prevGoals": "0",
