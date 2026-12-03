@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-03T07:00:44.144Z",
+ "fetchedAt": "2026-12-03T07:10:44.964Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -36,8 +36,8 @@
  },
  "overall": {
   "clubId": "1111",
-  "bestDivision": "6",
-  "bestFinishGroup": "1",
+  "bestDivision": "1",
+  "bestFinishGroup": "6",
   "finishesInDivision1Group1": "0",
   "finishesInDivision2Group1": "0",
   "finishesInDivision3Group1": "0",
