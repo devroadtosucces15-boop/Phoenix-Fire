@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-03T23:00:41.442Z",
+ "fetchedAt": "2026-12-03T23:10:40.192Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2121,14 +2121,14 @@
   },
   {
    "name": "GoldenFrize",
-   "proPos": "14",
-   "gamesPlayed": "198",
-   "goals": "206",
-   "assists": "151",
+   "proPos": "25",
+   "gamesPlayed": "199",
+   "goals": "209",
+   "assists": "152",
    "manOfTheMatch": "36",
    "ratingAve": "7.9",
-   "prevGoals": "1",
-   "favoritePosition": "midfielder"
+   "prevGoals": "3",
+   "favoritePosition": "forward"
   },
   {
    "name": "zZ_zid",
@@ -2166,12 +2166,12 @@
   {
    "name": "MejMech",
    "proPos": "25",
-   "gamesPlayed": "844",
+   "gamesPlayed": "845",
    "goals": "661",
-   "assists": "677",
+   "assists": "678",
    "manOfTheMatch": "159",
    "ratingAve": "7.4",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -2242,14 +2242,14 @@
   },
   {
    "name": "LaPassionnn",
-   "proPos": "25",
-   "gamesPlayed": "19",
-   "goals": "25",
-   "assists": "14",
+   "proPos": "14",
+   "gamesPlayed": "20",
+   "goals": "26",
+   "assists": "15",
    "manOfTheMatch": "7",
    "ratingAve": "8.3",
-   "prevGoals": "0",
-   "favoritePosition": "forward"
+   "prevGoals": "1",
+   "favoritePosition": "midfielder"
   },
   {
    "name": "khytEN_Prodige",
@@ -2375,7 +2375,7 @@
   {
    "name": "Glekke-93",
    "proPos": "0",
-   "gamesPlayed": "157",
+   "gamesPlayed": "158",
    "goals": "113",
    "assists": "59",
    "manOfTheMatch": "30",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-03T23:00:41.442Z"
+  "fetchedAt": "2026-12-03T23:10:40.192Z"
  }
 }
