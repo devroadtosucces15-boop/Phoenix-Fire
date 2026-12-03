@@ -2,55 +2,6 @@
  "youtube": [],
  "twitch": [
   {
-   "kind": "clip",
-   "id": "OnerousArbitraryFloofHassaanChop-PoJKHwjFKZGJHpXr",
-   "title": "4",
-   "secs": 8,
-   "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/07115746-61cd-4733-a1a6-4e39b14056de/landscape/thumb/thumb-0000000000-1280x720.jpg"
-  },
-  {
-   "kind": "clip",
-   "id": "UglyMistyMuleAsianGlow-UArYb6H6YjE0R9wX",
-   "title": "7",
-   "secs": 6,
-   "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/9f353efb-0b07-4689-8e7e-dee48b3cd6dc/landscape/thumb/thumb-0000000000-1280x720.jpg"
-  },
-  {
-   "kind": "clip",
-   "id": "TawdryReliableFlamingoPMSTwin-po1jv1RxTwMzgFn4",
-   "title": "3",
-   "secs": 6,
-   "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/250c8d84-f9da-4857-92df-dfb4dd2cb9f0/landscape/thumb/thumb-0000000000-1280x720.jpg"
-  },
-  {
-   "kind": "clip",
-   "id": "AmericanFantasticClipzKAPOW-eXILhTXMPj-Cisxr",
-   "title": "5",
-   "secs": 5,
-   "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b3173f17-c0bb-4312-bd3f-e00a90108d4b/landscape/thumb/thumb-0000000000-1280x720.jpg"
-  },
-  {
-   "kind": "clip",
-   "id": "AbstruseHardRavenYouDontSay-EfetNhenD7zVAF1l",
-   "title": "6",
-   "secs": 5,
-   "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/3ec87dbe-2c4f-43b6-8890-43e6852bc5a2/landscape/thumb/thumb-0000000000-1280x720.jpg"
-  },
-  {
-   "kind": "clip",
-   "id": "PuzzledTriangularSardineAsianGlow-lLX8-RlxUGySSYGN",
-   "title": "2",
-   "secs": 5,
-   "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/de3d4dda-821e-4e6a-b775-7074f298f7b0/landscape/thumb/thumb-0000000000-1280x720.jpg"
-  },
-  {
-   "kind": "clip",
-   "id": "AssiduousClumsySageMoreCowbell-AZXd4-BJGTCnP884",
-   "title": "1",
-   "secs": 5,
-   "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8eb291ef-0b15-4269-9992-114fd644c7c9/landscape/thumb/thumb-0000000000-1280x720.jpg"
-  },
-  {
    "kind": "video",
    "id": "2946422135",
    "title": "Phoenix Fire - Test",
