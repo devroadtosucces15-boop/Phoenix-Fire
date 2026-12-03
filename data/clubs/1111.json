@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-03T00:50:43.926Z",
+ "fetchedAt": "2026-12-03T01:00:43.376Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1053,42 +1053,6 @@
    "favoritePosition": "forward"
   },
   {
-   "name": "Luna9500",
-   "gamesPlayed": "4",
-   "winRate": "100",
-   "goals": "0",
-   "assists": "0",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "2",
-   "shotSuccessRate": "0",
-   "passesMade": "3",
-   "passSuccessRate": "50",
-   "ratingAve": "6.3",
-   "tacklesMade": "0",
-   "tackleSuccessRate": "0",
-   "proName": "Lu",
-   "proPos": "0",
-   "proStyle": "0",
-   "proHeight": "192",
-   "proNationality": "45",
-   "proOverall": "79",
-   "proOverallStr": "79",
-   "manOfTheMatch": "0",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "goalkeeper"
-  },
-  {
    "name": "Jaliens45",
    "gamesPlayed": "10",
    "winRate": "90",
@@ -1883,7 +1847,7 @@
  ],
  "positionCount": {
   "midfielder": 8,
-  "goalkeeper": 5,
+  "goalkeeper": 4,
   "forward": 16,
   "defender": 6
  },
@@ -2329,17 +2293,6 @@
    "favoritePosition": "midfielder"
   },
   {
-   "name": "Luna9500",
-   "proPos": "0",
-   "gamesPlayed": "14",
-   "goals": "0",
-   "assists": "0",
-   "manOfTheMatch": "0",
-   "ratingAve": "5.6",
-   "prevGoals": "0",
-   "favoritePosition": "goalkeeper"
-  },
-  {
    "name": "Jaliens45",
    "proPos": "5",
    "gamesPlayed": "102",
@@ -2457,6 +2410,6 @@
   "promotions": 5,
   "relegations": 0,
   "rep": 4,
-  "fetchedAt": "2026-12-03T00:50:43.926Z"
+  "fetchedAt": "2026-12-03T01:00:43.376Z"
  }
 }
