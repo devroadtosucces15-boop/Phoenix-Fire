@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-03T01:40:40.944Z",
+ "fetchedAt": "2026-12-03T01:50:45.702Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -13,23 +13,23 @@
    "seasonalTeamId": "131397",
    "seasonalKitId": "1076404224",
    "selectedKitType": "1",
-   "customKitId": "7644",
+   "customKitId": "7626",
    "kitColor1": "15921906",
-   "kitColor2": "8656677",
-   "kitColor3": "15245824",
-   "kitColor4": "592653",
-   "customAwayKitId": "7539",
-   "kitAColor1": "1711155",
-   "kitAColor2": "1485447",
-   "kitAColor3": "16696614",
-   "kitAColor4": "16696614",
-   "customThirdKitId": "7668",
-   "kitThrdColor1": "6316123",
-   "kitThrdColor2": "592653",
-   "kitThrdColor3": "16696614",
-   "kitThrdColor4": "15921906",
-   "dCustomKit": "0",
-   "customKeeperKitId": "5007",
+   "kitColor2": "11605302",
+   "kitColor3": "15921906",
+   "kitColor4": "11605302",
+   "customAwayKitId": "7524",
+   "kitAColor1": "592653",
+   "kitAColor2": "6316123",
+   "kitAColor3": "10066329",
+   "kitAColor4": "16400136",
+   "customThirdKitId": "7541",
+   "kitThrdColor1": "1259893",
+   "kitThrdColor2": "12762028",
+   "kitThrdColor3": "12762028",
+   "kitThrdColor4": "12762028",
+   "dCustomKit": "1",
+   "customKeeperKitId": "5026",
    "crestColor": "16495884",
    "crestAssetId": "99160802"
   }
@@ -1893,6 +1893,6 @@
   "promotions": 5,
   "relegations": 0,
   "rep": 4,
-  "fetchedAt": "2026-12-03T01:40:40.944Z"
+  "fetchedAt": "2026-12-03T01:50:45.702Z"
  }
 }
