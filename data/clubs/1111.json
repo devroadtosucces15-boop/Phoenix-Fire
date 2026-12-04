@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-04T21:30:55.502Z",
+ "fetchedAt": "2026-12-04T21:40:39.627Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1855,7 +1855,7 @@
   {
    "name": "kingmitch93",
    "proPos": "14",
-   "gamesPlayed": "230",
+   "gamesPlayed": "231",
    "goals": "36",
    "assists": "82",
    "manOfTheMatch": "27",
@@ -1877,7 +1877,7 @@
   {
    "name": "OH-912",
    "proPos": "25",
-   "gamesPlayed": "39",
+   "gamesPlayed": "40",
    "goals": "18",
    "assists": "19",
    "manOfTheMatch": "1",
@@ -1943,7 +1943,7 @@
   {
    "name": "MV33xChris",
    "proPos": "5",
-   "gamesPlayed": "261",
+   "gamesPlayed": "262",
    "goals": "187",
    "assists": "128",
    "manOfTheMatch": "42",
@@ -1987,9 +1987,9 @@
   {
    "name": "ed44ed",
    "proPos": "25",
-   "gamesPlayed": "240",
+   "gamesPlayed": "241",
    "goals": "285",
-   "assists": "164",
+   "assists": "165",
    "manOfTheMatch": "46",
    "ratingAve": "7.8",
    "prevGoals": "0",
@@ -2009,12 +2009,12 @@
   {
    "name": "Dimantu_",
    "proPos": "25",
-   "gamesPlayed": "196",
-   "goals": "119",
+   "gamesPlayed": "197",
+   "goals": "120",
    "assists": "89",
-   "manOfTheMatch": "31",
+   "manOfTheMatch": "32",
    "ratingAve": "7.6",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2229,7 +2229,7 @@
   {
    "name": "HristoNL",
    "proPos": "5",
-   "gamesPlayed": "324",
+   "gamesPlayed": "325",
    "goals": "189",
    "assists": "258",
    "manOfTheMatch": "12",
@@ -2240,7 +2240,7 @@
   {
    "name": "schivera",
    "proPos": "5",
-   "gamesPlayed": "264",
+   "gamesPlayed": "265",
    "goals": "62",
    "assists": "55",
    "manOfTheMatch": "24",
@@ -2305,14 +2305,14 @@
   },
   {
    "name": "Marlo7bk",
-   "proPos": "25",
-   "gamesPlayed": "98",
-   "goals": "59",
-   "assists": "47",
+   "proPos": "14",
+   "gamesPlayed": "99",
+   "goals": "60",
+   "assists": "48",
    "manOfTheMatch": "10",
    "ratingAve": "8.0",
-   "prevGoals": "0",
-   "favoritePosition": "forward"
+   "prevGoals": "1",
+   "favoritePosition": "midfielder"
   },
   {
    "name": "Two_K_Two",
@@ -2350,7 +2350,7 @@
   {
    "name": "Superdaddysi",
    "proPos": "25",
-   "gamesPlayed": "81",
+   "gamesPlayed": "82",
    "goals": "51",
    "assists": "45",
    "manOfTheMatch": "20",
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-04T21:30:55.502Z"
+  "fetchedAt": "2026-12-04T21:40:39.627Z"
  }
 }
