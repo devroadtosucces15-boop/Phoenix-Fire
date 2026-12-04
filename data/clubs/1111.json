@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-04T13:00:43.800Z",
+ "fetchedAt": "2026-12-04T13:10:42.094Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1957,7 +1957,7 @@
   {
    "name": "FakeMinato7",
    "proPos": "25",
-   "gamesPlayed": "389",
+   "gamesPlayed": "390",
    "goals": "174",
    "assists": "190",
    "manOfTheMatch": "44",
@@ -1968,20 +1968,20 @@
   {
    "name": "zouz94230",
    "proPos": "14",
-   "gamesPlayed": "278",
-   "goals": "182",
-   "assists": "135",
-   "manOfTheMatch": "43",
+   "gamesPlayed": "279",
+   "goals": "184",
+   "assists": "137",
+   "manOfTheMatch": "44",
    "ratingAve": "7.5",
-   "prevGoals": "1",
+   "prevGoals": "2",
    "favoritePosition": "midfielder"
   },
   {
    "name": "MV33xChris",
    "proPos": "25",
-   "gamesPlayed": "256",
-   "goals": "175",
-   "assists": "123",
+   "gamesPlayed": "257",
+   "goals": "179",
+   "assists": "125",
    "manOfTheMatch": "40",
    "ratingAve": "7.6",
    "prevGoals": "4",
@@ -2100,12 +2100,12 @@
   {
    "name": "Clutch_byrner_",
    "proPos": "25",
-   "gamesPlayed": "194",
+   "gamesPlayed": "195",
    "goals": "99",
    "assists": "96",
    "manOfTheMatch": "11",
    "ratingAve": "6.8",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -2166,9 +2166,9 @@
   {
    "name": "MejMech",
    "proPos": "14",
-   "gamesPlayed": "857",
+   "gamesPlayed": "858",
    "goals": "678",
-   "assists": "685",
+   "assists": "686",
    "manOfTheMatch": "165",
    "ratingAve": "7.4",
    "prevGoals": "0",
@@ -2188,12 +2188,12 @@
   {
    "name": "AliasX47",
    "proPos": "25",
-   "gamesPlayed": "428",
-   "goals": "508",
+   "gamesPlayed": "429",
+   "goals": "510",
    "assists": "291",
    "manOfTheMatch": "47",
    "ratingAve": "7.7",
-   "prevGoals": "0",
+   "prevGoals": "2",
    "favoritePosition": "forward"
   },
   {
@@ -2430,7 +2430,7 @@
   {
    "name": "Morpho Vs All",
    "proPos": "14",
-   "gamesPlayed": "448",
+   "gamesPlayed": "449",
    "goals": "223",
    "assists": "188",
    "manOfTheMatch": "55",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-04T13:00:43.800Z"
+  "fetchedAt": "2026-12-04T13:10:42.094Z"
  }
 }
