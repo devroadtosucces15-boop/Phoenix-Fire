@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-04T15:50:53.899Z",
+ "fetchedAt": "2026-12-04T16:00:41.770Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1581,14 +1581,14 @@
   },
   {
    "name": "SamESKO4",
-   "proPos": "14",
-   "gamesPlayed": "162",
-   "goals": "162",
-   "assists": "155",
+   "proPos": "25",
+   "gamesPlayed": "163",
+   "goals": "164",
+   "assists": "156",
    "manOfTheMatch": "37",
    "ratingAve": "8.1",
-   "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "prevGoals": "2",
+   "favoritePosition": "forward"
   },
   {
    "name": "Luna9500",
@@ -1752,6 +1752,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-04T15:50:53.899Z"
+  "fetchedAt": "2026-12-04T16:00:41.770Z"
  }
 }
