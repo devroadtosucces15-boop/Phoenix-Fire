@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-04T12:40:40.690Z",
+ "fetchedAt": "2026-12-04T12:50:45.146Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1957,7 +1957,7 @@
   {
    "name": "FakeMinato7",
    "proPos": "25",
-   "gamesPlayed": "388",
+   "gamesPlayed": "389",
    "goals": "174",
    "assists": "190",
    "manOfTheMatch": "44",
@@ -1968,24 +1968,24 @@
   {
    "name": "zouz94230",
    "proPos": "14",
-   "gamesPlayed": "277",
-   "goals": "181",
+   "gamesPlayed": "278",
+   "goals": "182",
    "assists": "135",
    "manOfTheMatch": "43",
    "ratingAve": "7.5",
-   "prevGoals": "2",
+   "prevGoals": "1",
    "favoritePosition": "midfielder"
   },
   {
    "name": "MV33xChris",
-   "proPos": "5",
-   "gamesPlayed": "255",
-   "goals": "171",
-   "assists": "122",
+   "proPos": "25",
+   "gamesPlayed": "256",
+   "goals": "175",
+   "assists": "123",
    "manOfTheMatch": "40",
    "ratingAve": "7.6",
-   "prevGoals": "0",
-   "favoritePosition": "defender"
+   "prevGoals": "4",
+   "favoritePosition": "forward"
   },
   {
    "name": "Ibekayne",
@@ -2099,14 +2099,14 @@
   },
   {
    "name": "Clutch_byrner_",
-   "proPos": "5",
-   "gamesPlayed": "193",
-   "goals": "98",
+   "proPos": "25",
+   "gamesPlayed": "194",
+   "goals": "99",
    "assists": "96",
    "manOfTheMatch": "11",
    "ratingAve": "6.8",
-   "prevGoals": "0",
-   "favoritePosition": "defender"
+   "prevGoals": "1",
+   "favoritePosition": "forward"
   },
   {
    "name": "KOEN WIE",
@@ -2165,14 +2165,14 @@
   },
   {
    "name": "MejMech",
-   "proPos": "25",
-   "gamesPlayed": "856",
+   "proPos": "14",
+   "gamesPlayed": "857",
    "goals": "678",
    "assists": "685",
-   "manOfTheMatch": "164",
+   "manOfTheMatch": "165",
    "ratingAve": "7.4",
-   "prevGoals": "2",
-   "favoritePosition": "forward"
+   "prevGoals": "0",
+   "favoritePosition": "midfielder"
   },
   {
    "name": "Lucus1997",
@@ -2188,12 +2188,12 @@
   {
    "name": "AliasX47",
    "proPos": "25",
-   "gamesPlayed": "427",
+   "gamesPlayed": "428",
    "goals": "508",
-   "assists": "290",
+   "assists": "291",
    "manOfTheMatch": "47",
    "ratingAve": "7.7",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-04T12:40:40.690Z"
+  "fetchedAt": "2026-12-04T12:50:45.146Z"
  }
 }
