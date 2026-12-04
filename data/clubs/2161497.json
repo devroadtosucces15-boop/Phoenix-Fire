@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-12-04T14:30:45.004Z",
+ "fetchedAt": "2026-12-04T14:40:46.140Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -369,42 +369,6 @@
    "favoritePosition": "midfielder"
   },
   {
-   "name": "Ghostz_x12",
-   "gamesPlayed": "23",
-   "winRate": "34",
-   "goals": "23",
-   "assists": "9",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "41",
-   "passesMade": "511",
-   "passSuccessRate": "82",
-   "ratingAve": "7.8",
-   "tacklesMade": "38",
-   "tackleSuccessRate": "39",
-   "proName": "D. Reaper",
-   "proPos": "25",
-   "proStyle": "0",
-   "proHeight": "167",
-   "proNationality": "14",
-   "proOverall": "81",
-   "proOverallStr": "81",
-   "manOfTheMatch": "6",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "1",
-   "prevGoals3": "0",
-   "prevGoals4": "3",
-   "prevGoals5": "0",
-   "prevGoals6": "1",
-   "prevGoals7": "2",
-   "prevGoals8": "2",
-   "prevGoals9": "2",
-   "prevGoals10": "1",
-   "favoritePosition": "forward"
-  },
-  {
    "name": "ManiManolo88",
    "gamesPlayed": "20",
    "winRate": "65",
@@ -444,7 +408,7 @@
  "positionCount": {
   "midfielder": 3,
   "goalkeeper": 0,
-  "forward": 6,
+  "forward": 5,
   "defender": 1
  },
  "career": [
@@ -535,17 +499,6 @@
    "ratingAve": "7.1",
    "prevGoals": "0",
    "favoritePosition": "midfielder"
-  },
-  {
-   "name": "Ghostz_x12",
-   "proPos": "25",
-   "gamesPlayed": "38",
-   "goals": "45",
-   "assists": "22",
-   "manOfTheMatch": "6",
-   "ratingAve": "7.9",
-   "prevGoals": "0",
-   "favoritePosition": "forward"
   },
   {
    "name": "ManiManolo88",
