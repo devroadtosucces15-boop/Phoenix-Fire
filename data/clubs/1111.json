@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-04T16:40:43.647Z",
+ "fetchedAt": "2026-12-04T16:50:40.421Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2218,12 +2218,12 @@
   {
    "name": "Usman4518",
    "proPos": "25",
-   "gamesPlayed": "350",
-   "goals": "266",
-   "assists": "289",
+   "gamesPlayed": "351",
+   "goals": "267",
+   "assists": "290",
    "manOfTheMatch": "58",
    "ratingAve": "7.4",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2262,12 +2262,12 @@
   {
    "name": "SamESKO4",
    "proPos": "25",
-   "gamesPlayed": "165",
-   "goals": "167",
-   "assists": "160",
+   "gamesPlayed": "166",
+   "goals": "171",
+   "assists": "161",
    "manOfTheMatch": "38",
    "ratingAve": "8.1",
-   "prevGoals": "1",
+   "prevGoals": "4",
    "favoritePosition": "forward"
   },
   {
@@ -2372,12 +2372,12 @@
   {
    "name": "Hitchzyy",
    "proPos": "14",
-   "gamesPlayed": "170",
-   "goals": "80",
+   "gamesPlayed": "171",
+   "goals": "81",
    "assists": "140",
    "manOfTheMatch": "47",
    "ratingAve": "8.3",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "midfielder"
   },
   {
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-04T16:40:43.647Z"
+  "fetchedAt": "2026-12-04T16:50:40.421Z"
  }
 }
