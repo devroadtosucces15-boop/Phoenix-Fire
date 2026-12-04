@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-04T21:00:50.755Z",
+ "fetchedAt": "2026-12-04T21:10:42.028Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1855,10 +1855,10 @@
   {
    "name": "kingmitch93",
    "proPos": "14",
-   "gamesPlayed": "229",
+   "gamesPlayed": "230",
    "goals": "36",
    "assists": "82",
-   "manOfTheMatch": "26",
+   "manOfTheMatch": "27",
    "ratingAve": "7.7",
    "prevGoals": "0",
    "favoritePosition": "midfielder"
@@ -1877,7 +1877,7 @@
   {
    "name": "OH-912",
    "proPos": "25",
-   "gamesPlayed": "38",
+   "gamesPlayed": "39",
    "goals": "18",
    "assists": "19",
    "manOfTheMatch": "1",
@@ -1931,24 +1931,24 @@
   },
   {
    "name": "zouz94230",
-   "proPos": "14",
-   "gamesPlayed": "283",
+   "proPos": "5",
+   "gamesPlayed": "284",
    "goals": "185",
    "assists": "137",
    "manOfTheMatch": "45",
    "ratingAve": "7.5",
    "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "defender"
   },
   {
    "name": "MV33xChris",
    "proPos": "5",
-   "gamesPlayed": "260",
+   "gamesPlayed": "261",
    "goals": "187",
    "assists": "128",
    "manOfTheMatch": "42",
    "ratingAve": "7.7",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "defender"
   },
   {
@@ -1987,7 +1987,7 @@
   {
    "name": "ed44ed",
    "proPos": "25",
-   "gamesPlayed": "239",
+   "gamesPlayed": "240",
    "goals": "285",
    "assists": "164",
    "manOfTheMatch": "46",
@@ -2009,7 +2009,7 @@
   {
    "name": "Dimantu_",
    "proPos": "25",
-   "gamesPlayed": "195",
+   "gamesPlayed": "196",
    "goals": "119",
    "assists": "89",
    "manOfTheMatch": "31",
@@ -2086,12 +2086,12 @@
   {
    "name": "zZ_zid",
    "proPos": "25",
-   "gamesPlayed": "349",
-   "goals": "345",
-   "assists": "371",
-   "manOfTheMatch": "41",
+   "gamesPlayed": "350",
+   "goals": "346",
+   "assists": "373",
+   "manOfTheMatch": "42",
    "ratingAve": "7.2",
-   "prevGoals": "2",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2119,7 +2119,7 @@
   {
    "name": "MejMech",
    "proPos": "5",
-   "gamesPlayed": "863",
+   "gamesPlayed": "864",
    "goals": "680",
    "assists": "691",
    "manOfTheMatch": "166",
@@ -2141,9 +2141,9 @@
   {
    "name": "AliasX47",
    "proPos": "25",
-   "gamesPlayed": "434",
-   "goals": "518",
-   "assists": "296",
+   "gamesPlayed": "435",
+   "goals": "519",
+   "assists": "297",
    "manOfTheMatch": "47",
    "ratingAve": "7.7",
    "prevGoals": "1",
@@ -2196,11 +2196,11 @@
   {
    "name": "LaPassionnn",
    "proPos": "14",
-   "gamesPlayed": "25",
+   "gamesPlayed": "26",
    "goals": "27",
    "assists": "16",
    "manOfTheMatch": "8",
-   "ratingAve": "8.2",
+   "ratingAve": "8.1",
    "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
@@ -2218,9 +2218,9 @@
   {
    "name": "Usman4518",
    "proPos": "25",
-   "gamesPlayed": "355",
+   "gamesPlayed": "356",
    "goals": "270",
-   "assists": "291",
+   "assists": "292",
    "manOfTheMatch": "58",
    "ratingAve": "7.5",
    "prevGoals": "0",
@@ -2229,7 +2229,7 @@
   {
    "name": "HristoNL",
    "proPos": "5",
-   "gamesPlayed": "323",
+   "gamesPlayed": "324",
    "goals": "189",
    "assists": "258",
    "manOfTheMatch": "12",
@@ -2240,7 +2240,7 @@
   {
    "name": "schivera",
    "proPos": "5",
-   "gamesPlayed": "263",
+   "gamesPlayed": "264",
    "goals": "62",
    "assists": "55",
    "manOfTheMatch": "24",
@@ -2262,7 +2262,7 @@
   {
    "name": "SamESKO4",
    "proPos": "14",
-   "gamesPlayed": "168",
+   "gamesPlayed": "169",
    "goals": "171",
    "assists": "163",
    "manOfTheMatch": "38",
@@ -2350,12 +2350,12 @@
   {
    "name": "Superdaddysi",
    "proPos": "25",
-   "gamesPlayed": "80",
+   "gamesPlayed": "81",
    "goals": "51",
    "assists": "45",
    "manOfTheMatch": "20",
-   "ratingAve": "7.9",
-   "prevGoals": "1",
+   "ratingAve": "7.8",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-04T21:00:50.755Z"
+  "fetchedAt": "2026-12-04T21:10:42.028Z"
  }
 }
