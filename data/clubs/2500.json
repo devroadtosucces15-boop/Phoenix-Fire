@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-04T02:30:45.531Z",
+ "fetchedAt": "2026-12-04T02:40:45.019Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -2067,14 +2067,14 @@
   },
   {
    "name": "Slug17-_-",
-   "proPos": "14",
-   "gamesPlayed": "426",
-   "goals": "483",
-   "assists": "496",
-   "manOfTheMatch": "112",
+   "proPos": "25",
+   "gamesPlayed": "427",
+   "goals": "485",
+   "assists": "497",
+   "manOfTheMatch": "113",
    "ratingAve": "8.5",
-   "prevGoals": "1",
-   "favoritePosition": "midfielder"
+   "prevGoals": "2",
+   "favoritePosition": "forward"
   },
   {
    "name": "alicerce-sulista",
