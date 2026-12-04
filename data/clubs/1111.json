@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-04T13:30:46.882Z",
+ "fetchedAt": "2026-12-04T13:40:40.785Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1921,7 +1921,7 @@
   {
    "name": "FakeMinato7",
    "proPos": "25",
-   "gamesPlayed": "390",
+   "gamesPlayed": "391",
    "goals": "174",
    "assists": "190",
    "manOfTheMatch": "44",
@@ -1932,12 +1932,12 @@
   {
    "name": "zouz94230",
    "proPos": "14",
-   "gamesPlayed": "279",
+   "gamesPlayed": "280",
    "goals": "184",
    "assists": "137",
    "manOfTheMatch": "44",
    "ratingAve": "7.5",
-   "prevGoals": "2",
+   "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
@@ -2053,12 +2053,12 @@
   {
    "name": "Clutch_byrner_",
    "proPos": "25",
-   "gamesPlayed": "195",
-   "goals": "99",
+   "gamesPlayed": "196",
+   "goals": "100",
    "assists": "96",
    "manOfTheMatch": "11",
    "ratingAve": "6.8",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2118,14 +2118,14 @@
   },
   {
    "name": "MejMech",
-   "proPos": "14",
-   "gamesPlayed": "858",
+   "proPos": "25",
+   "gamesPlayed": "859",
    "goals": "678",
-   "assists": "686",
+   "assists": "687",
    "manOfTheMatch": "165",
    "ratingAve": "7.4",
    "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "forward"
   },
   {
    "name": "Lucus1997",
@@ -2141,9 +2141,9 @@
   {
    "name": "AliasX47",
    "proPos": "25",
-   "gamesPlayed": "429",
-   "goals": "510",
-   "assists": "291",
+   "gamesPlayed": "430",
+   "goals": "512",
+   "assists": "293",
    "manOfTheMatch": "47",
    "ratingAve": "7.7",
    "prevGoals": "2",
@@ -2383,7 +2383,7 @@
   {
    "name": "Morpho Vs All",
    "proPos": "14",
-   "gamesPlayed": "449",
+   "gamesPlayed": "450",
    "goals": "223",
    "assists": "188",
    "manOfTheMatch": "55",
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-04T13:30:46.882Z"
+  "fetchedAt": "2026-12-04T13:40:40.785Z"
  }
 }
