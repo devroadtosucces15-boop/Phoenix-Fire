@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-04T01:40:42.125Z",
+ "fetchedAt": "2026-12-04T01:50:41.570Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -28,7 +28,7 @@
    "kitThrdColor2": "7122142",
    "kitThrdColor3": "12762028",
    "kitThrdColor4": "12762028",
-   "dCustomKit": "3",
+   "dCustomKit": "1",
    "customKeeperKitId": "5026",
    "crestColor": "16495884",
    "crestAssetId": "99160802"
@@ -2068,12 +2068,12 @@
   {
    "name": "Slug17-_-",
    "proPos": "25",
-   "gamesPlayed": "423",
-   "goals": "477",
-   "assists": "491",
-   "manOfTheMatch": "111",
+   "gamesPlayed": "424",
+   "goals": "479",
+   "assists": "492",
+   "manOfTheMatch": "112",
    "ratingAve": "8.5",
-   "prevGoals": "4",
+   "prevGoals": "2",
    "favoritePosition": "forward"
   },
   {
