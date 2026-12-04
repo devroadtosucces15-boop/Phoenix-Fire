@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-04T21:10:42.028Z",
+ "fetchedAt": "2026-12-04T21:20:44.585Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1760,12 +1760,12 @@
   {
    "name": "Fez-_-Fez",
    "proPos": "25",
-   "gamesPlayed": "144",
+   "gamesPlayed": "145",
    "goals": "221",
-   "assists": "132",
+   "assists": "133",
    "manOfTheMatch": "58",
    "ratingAve": "8.6",
-   "prevGoals": "2",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {

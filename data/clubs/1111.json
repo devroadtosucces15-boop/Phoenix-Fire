@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-04T21:10:42.028Z",
+ "fetchedAt": "2026-12-04T21:20:44.585Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2086,12 +2086,12 @@
   {
    "name": "zZ_zid",
    "proPos": "25",
-   "gamesPlayed": "350",
+   "gamesPlayed": "351",
    "goals": "346",
    "assists": "373",
    "manOfTheMatch": "42",
    "ratingAve": "7.2",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -2119,7 +2119,7 @@
   {
    "name": "MejMech",
    "proPos": "5",
-   "gamesPlayed": "864",
+   "gamesPlayed": "865",
    "goals": "680",
    "assists": "691",
    "manOfTheMatch": "166",
@@ -2141,8 +2141,8 @@
   {
    "name": "AliasX47",
    "proPos": "25",
-   "gamesPlayed": "435",
-   "goals": "519",
+   "gamesPlayed": "436",
+   "goals": "520",
    "assists": "297",
    "manOfTheMatch": "47",
    "ratingAve": "7.7",
@@ -2196,12 +2196,12 @@
   {
    "name": "LaPassionnn",
    "proPos": "14",
-   "gamesPlayed": "26",
-   "goals": "27",
+   "gamesPlayed": "27",
+   "goals": "28",
    "assists": "16",
-   "manOfTheMatch": "8",
+   "manOfTheMatch": "9",
    "ratingAve": "8.1",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "midfielder"
   },
   {
@@ -2218,7 +2218,7 @@
   {
    "name": "Usman4518",
    "proPos": "25",
-   "gamesPlayed": "356",
+   "gamesPlayed": "357",
    "goals": "270",
    "assists": "292",
    "manOfTheMatch": "58",
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-04T21:10:42.028Z"
+  "fetchedAt": "2026-12-04T21:20:44.585Z"
  }
 }
