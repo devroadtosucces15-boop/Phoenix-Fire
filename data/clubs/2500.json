@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-05T21:40:36.976Z",
+ "fetchedAt": "2026-12-05T21:50:39.666Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1922,11 +1922,11 @@
   {
    "name": "Jaliens45",
    "proPos": "5",
-   "gamesPlayed": "121",
+   "gamesPlayed": "122",
    "goals": "18",
    "assists": "28",
    "manOfTheMatch": "6",
-   "ratingAve": "7.0",
+   "ratingAve": "7.1",
    "prevGoals": "0",
    "favoritePosition": "defender"
   },
@@ -2021,12 +2021,12 @@
   {
    "name": "Slug17-_-",
    "proPos": "14",
-   "gamesPlayed": "436",
+   "gamesPlayed": "437",
    "goals": "506",
-   "assists": "515",
+   "assists": "517",
    "manOfTheMatch": "120",
    "ratingAve": "8.5",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
