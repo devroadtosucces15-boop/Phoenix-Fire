@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-05T00:10:41.907Z",
+ "fetchedAt": "2026-12-05T00:20:50.529Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1855,9 +1855,9 @@
   {
    "name": "kingmitch93",
    "proPos": "14",
-   "gamesPlayed": "236",
+   "gamesPlayed": "237",
    "goals": "36",
-   "assists": "83",
+   "assists": "85",
    "manOfTheMatch": "27",
    "ratingAve": "7.8",
    "prevGoals": "0",
@@ -1877,7 +1877,7 @@
   {
    "name": "OH-912",
    "proPos": "25",
-   "gamesPlayed": "45",
+   "gamesPlayed": "46",
    "goals": "18",
    "assists": "20",
    "manOfTheMatch": "1",
@@ -1910,23 +1910,23 @@
   {
    "name": "GOODIEx10",
    "proPos": "25",
-   "gamesPlayed": "34",
-   "goals": "53",
-   "assists": "25",
+   "gamesPlayed": "35",
+   "goals": "55",
+   "assists": "27",
    "manOfTheMatch": "5",
    "ratingAve": "8.2",
-   "prevGoals": "1",
+   "prevGoals": "2",
    "favoritePosition": "forward"
   },
   {
    "name": "FakeMinato7",
    "proPos": "25",
-   "gamesPlayed": "393",
+   "gamesPlayed": "394",
    "goals": "175",
-   "assists": "190",
+   "assists": "191",
    "manOfTheMatch": "44",
    "ratingAve": "7.1",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -1943,11 +1943,11 @@
   {
    "name": "MV33xChris",
    "proPos": "5",
-   "gamesPlayed": "267",
+   "gamesPlayed": "268",
    "goals": "187",
    "assists": "128",
    "manOfTheMatch": "42",
-   "ratingAve": "7.7",
+   "ratingAve": "7.6",
    "prevGoals": "0",
    "favoritePosition": "defender"
   },
@@ -1997,20 +1997,20 @@
   },
   {
    "name": "xEthxnH-_-",
-   "proPos": "25",
-   "gamesPlayed": "67",
-   "goals": "28",
-   "assists": "50",
-   "manOfTheMatch": "10",
-   "ratingAve": "7.6",
-   "prevGoals": "0",
-   "favoritePosition": "forward"
+   "proPos": "14",
+   "gamesPlayed": "68",
+   "goals": "30",
+   "assists": "52",
+   "manOfTheMatch": "11",
+   "ratingAve": "7.7",
+   "prevGoals": "2",
+   "favoritePosition": "midfielder"
   },
   {
    "name": "Dimantu_",
    "proPos": "25",
-   "gamesPlayed": "202",
-   "goals": "129",
+   "gamesPlayed": "203",
+   "goals": "131",
    "assists": "91",
    "manOfTheMatch": "34",
    "ratingAve": "7.6",
@@ -2130,12 +2130,12 @@
   {
    "name": "Lucus1997",
    "proPos": "25",
-   "gamesPlayed": "233",
-   "goals": "264",
+   "gamesPlayed": "234",
+   "goals": "265",
    "assists": "126",
    "manOfTheMatch": "14",
    "ratingAve": "7.3",
-   "prevGoals": "2",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2229,18 +2229,18 @@
   {
    "name": "HristoNL",
    "proPos": "5",
-   "gamesPlayed": "330",
-   "goals": "189",
+   "gamesPlayed": "331",
+   "goals": "190",
    "assists": "259",
    "manOfTheMatch": "12",
    "ratingAve": "7.2",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "defender"
   },
   {
    "name": "schivera",
    "proPos": "5",
-   "gamesPlayed": "270",
+   "gamesPlayed": "271",
    "goals": "63",
    "assists": "55",
    "manOfTheMatch": "25",
@@ -2306,9 +2306,9 @@
   {
    "name": "Marlo7bk",
    "proPos": "14",
-   "gamesPlayed": "104",
+   "gamesPlayed": "105",
    "goals": "61",
-   "assists": "51",
+   "assists": "53",
    "manOfTheMatch": "11",
    "ratingAve": "8.0",
    "prevGoals": "0",
@@ -2372,12 +2372,12 @@
   {
    "name": "Hitchzyy",
    "proPos": "14",
-   "gamesPlayed": "172",
-   "goals": "81",
+   "gamesPlayed": "173",
+   "goals": "82",
    "assists": "142",
-   "manOfTheMatch": "47",
+   "manOfTheMatch": "48",
    "ratingAve": "8.3",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "midfielder"
   },
   {
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-05T00:10:41.907Z"
+  "fetchedAt": "2026-12-05T00:20:50.529Z"
  }
 }
