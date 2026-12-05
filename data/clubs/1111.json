@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-05T02:10:39.767Z",
+ "fetchedAt": "2026-12-05T02:20:43.833Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1910,12 +1910,12 @@
   {
    "name": "GOODIEx10",
    "proPos": "25",
-   "gamesPlayed": "41",
-   "goals": "67",
+   "gamesPlayed": "42",
+   "goals": "70",
    "assists": "36",
    "manOfTheMatch": "5",
-   "ratingAve": "8.3",
-   "prevGoals": "0",
+   "ratingAve": "8.4",
+   "prevGoals": "3",
    "favoritePosition": "forward"
   },
   {
@@ -1998,23 +1998,23 @@
   {
    "name": "xEthxnH-_-",
    "proPos": "14",
-   "gamesPlayed": "74",
-   "goals": "37",
-   "assists": "68",
+   "gamesPlayed": "75",
+   "goals": "38",
+   "assists": "70",
    "manOfTheMatch": "13",
    "ratingAve": "7.8",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "midfielder"
   },
   {
    "name": "Dimantu_",
    "proPos": "25",
-   "gamesPlayed": "206",
-   "goals": "134",
-   "assists": "91",
+   "gamesPlayed": "207",
+   "goals": "135",
+   "assists": "92",
    "manOfTheMatch": "35",
    "ratingAve": "7.6",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2283,14 +2283,14 @@
   },
   {
    "name": "Jaliens45",
-   "proPos": "14",
-   "gamesPlayed": "113",
+   "proPos": "25",
+   "gamesPlayed": "114",
    "goals": "18",
    "assists": "28",
    "manOfTheMatch": "6",
-   "ratingAve": "7.1",
+   "ratingAve": "7.0",
    "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "forward"
   },
   {
    "name": "x_MrMike_x",
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-05T02:10:39.767Z"
+  "fetchedAt": "2026-12-05T02:20:43.833Z"
  }
 }
