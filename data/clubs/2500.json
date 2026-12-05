@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-05T01:40:40.864Z",
+ "fetchedAt": "2026-12-05T01:50:43.119Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -28,7 +28,7 @@
    "kitThrdColor2": "7122142",
    "kitThrdColor3": "12762028",
    "kitThrdColor4": "12762028",
-   "dCustomKit": "1",
+   "dCustomKit": "3",
    "customKeeperKitId": "5026",
    "crestColor": "16495884",
    "crestAssetId": "99160802"
