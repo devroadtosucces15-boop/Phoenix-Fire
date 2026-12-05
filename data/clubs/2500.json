@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-05T18:20:48.550Z",
+ "fetchedAt": "2026-12-05T18:30:38.768Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1921,14 +1921,14 @@
   },
   {
    "name": "Jaliens45",
-   "proPos": "25",
-   "gamesPlayed": "114",
+   "proPos": "5",
+   "gamesPlayed": "115",
    "goals": "18",
    "assists": "28",
    "manOfTheMatch": "6",
    "ratingAve": "7.0",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "defender"
   },
   {
    "name": "Ghostz_x12",
