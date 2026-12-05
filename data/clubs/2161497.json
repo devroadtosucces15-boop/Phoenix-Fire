@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-12-05T22:10:47.432Z",
+ "fetchedAt": "2026-12-05T22:20:39.570Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -494,14 +494,14 @@
   },
   {
    "name": "MV33xChris",
-   "proPos": "25",
-   "gamesPlayed": "273",
+   "proPos": "5",
+   "gamesPlayed": "274",
    "goals": "187",
    "assists": "131",
    "manOfTheMatch": "42",
    "ratingAve": "7.6",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "defender"
   },
   {
    "name": "Der_Synnlos",
@@ -516,14 +516,14 @@
   },
   {
    "name": "KOEN WIE",
-   "proPos": "25",
-   "gamesPlayed": "151",
+   "proPos": "14",
+   "gamesPlayed": "152",
    "goals": "13",
    "assists": "10",
    "manOfTheMatch": "5",
    "ratingAve": "7.1",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "junior-Ng69",
@@ -550,7 +550,7 @@
   {
    "name": "ManiManolo88",
    "proPos": "14",
-   "gamesPlayed": "56",
+   "gamesPlayed": "57",
    "goals": "6",
    "assists": "5",
    "manOfTheMatch": "6",

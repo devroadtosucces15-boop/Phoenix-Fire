@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-05T22:10:47.432Z",
+ "fetchedAt": "2026-12-05T22:20:39.570Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1603,7 +1603,7 @@
   {
    "name": "kingmitch93",
    "proPos": "14",
-   "gamesPlayed": "242",
+   "gamesPlayed": "243",
    "goals": "36",
    "assists": "85",
    "manOfTheMatch": "27",
@@ -1713,7 +1713,7 @@
   {
    "name": "Hargravee123",
    "proPos": "5",
-   "gamesPlayed": "61",
+   "gamesPlayed": "62",
    "goals": "1",
    "assists": "4",
    "manOfTheMatch": "4",
@@ -1823,12 +1823,12 @@
   {
    "name": "leo77romano",
    "proPos": "25",
-   "gamesPlayed": "185",
+   "gamesPlayed": "186",
    "goals": "42",
    "assists": "27",
    "manOfTheMatch": "8",
    "ratingAve": "7.2",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -1867,10 +1867,10 @@
   {
    "name": "HristoNL",
    "proPos": "5",
-   "gamesPlayed": "336",
+   "gamesPlayed": "337",
    "goals": "190",
-   "assists": "259",
-   "manOfTheMatch": "12",
+   "assists": "260",
+   "manOfTheMatch": "13",
    "ratingAve": "7.2",
    "prevGoals": "0",
    "favoritePosition": "defender"
@@ -1878,7 +1878,7 @@
   {
    "name": "schivera",
    "proPos": "5",
-   "gamesPlayed": "276",
+   "gamesPlayed": "277",
    "goals": "63",
    "assists": "55",
    "manOfTheMatch": "26",
@@ -1955,7 +1955,7 @@
   {
    "name": "ManiManolo88",
    "proPos": "14",
-   "gamesPlayed": "56",
+   "gamesPlayed": "57",
    "goals": "6",
    "assists": "5",
    "manOfTheMatch": "6",
@@ -1999,7 +1999,7 @@
   {
    "name": "-KRS-Tesoro-",
    "proPos": "0",
-   "gamesPlayed": "162",
+   "gamesPlayed": "163",
    "goals": "77",
    "assists": "89",
    "manOfTheMatch": "2",
