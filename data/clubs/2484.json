@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-05T20:00:39.408Z",
+ "fetchedAt": "2026-12-05T20:10:40.229Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -403,6 +403,42 @@
    "prevGoals9": "0",
    "prevGoals10": "0",
    "favoritePosition": "forward"
+  },
+  {
+   "name": "Hargravee123",
+   "gamesPlayed": "33",
+   "winRate": "87",
+   "goals": "1",
+   "assists": "1",
+   "cleanSheetsDef": "11",
+   "cleanSheetsGK": "0",
+   "shotSuccessRate": "20",
+   "passesMade": "334",
+   "passSuccessRate": "81",
+   "ratingAve": "7.5",
+   "tacklesMade": "36",
+   "tackleSuccessRate": "66",
+   "proName": "Greaves",
+   "proPos": "5",
+   "proStyle": "0",
+   "proHeight": "186",
+   "proNationality": "14",
+   "proOverall": "84",
+   "proOverallStr": "84",
+   "manOfTheMatch": "2",
+   "redCards": "0",
+   "prevGoals": "0",
+   "prevGoals1": "0",
+   "prevGoals2": "0",
+   "prevGoals3": "0",
+   "prevGoals4": "0",
+   "prevGoals5": "0",
+   "prevGoals6": "1",
+   "prevGoals7": "0",
+   "prevGoals8": "0",
+   "prevGoals9": "0",
+   "prevGoals10": "0",
+   "favoritePosition": "defender"
   },
   {
    "name": "KOEN WIE",
@@ -1345,7 +1381,7 @@
   "midfielder": 6,
   "goalkeeper": 6,
   "forward": 14,
-  "defender": 8
+  "defender": 9
  },
  "career": [
   {
@@ -1457,6 +1493,17 @@
    "ratingAve": "7.4",
    "prevGoals": "1",
    "favoritePosition": "forward"
+  },
+  {
+   "name": "Hargravee123",
+   "proPos": "5",
+   "gamesPlayed": "58",
+   "goals": "1",
+   "assists": "4",
+   "manOfTheMatch": "4",
+   "ratingAve": "7.4",
+   "prevGoals": "0",
+   "favoritePosition": "defender"
   },
   {
    "name": "KOEN WIE",
@@ -1752,6 +1799,6 @@
   "promotions": 2,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-05T20:00:39.408Z"
+  "fetchedAt": "2026-12-05T20:10:40.229Z"
  }
 }
