@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-05T20:40:39.756Z",
+ "fetchedAt": "2026-12-05T20:50:38.617Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1855,11 +1855,11 @@
   {
    "name": "kingmitch93",
    "proPos": "14",
-   "gamesPlayed": "239",
+   "gamesPlayed": "240",
    "goals": "36",
    "assists": "85",
    "manOfTheMatch": "27",
-   "ratingAve": "7.8",
+   "ratingAve": "7.7",
    "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
@@ -1943,9 +1943,9 @@
   {
    "name": "MV33xChris",
    "proPos": "25",
-   "gamesPlayed": "270",
+   "gamesPlayed": "271",
    "goals": "187",
-   "assists": "128",
+   "assists": "129",
    "manOfTheMatch": "42",
    "ratingAve": "7.6",
    "prevGoals": "0",
@@ -1987,12 +1987,12 @@
   {
    "name": "ed44ed",
    "proPos": "25",
-   "gamesPlayed": "242",
-   "goals": "285",
-   "assists": "166",
-   "manOfTheMatch": "46",
+   "gamesPlayed": "243",
+   "goals": "287",
+   "assists": "167",
+   "manOfTheMatch": "47",
    "ratingAve": "7.8",
-   "prevGoals": "0",
+   "prevGoals": "2",
    "favoritePosition": "forward"
   },
   {
@@ -2009,8 +2009,8 @@
   {
    "name": "Dimantu_",
    "proPos": "25",
-   "gamesPlayed": "207",
-   "goals": "135",
+   "gamesPlayed": "208",
+   "goals": "136",
    "assists": "92",
    "manOfTheMatch": "35",
    "ratingAve": "7.6",
@@ -2042,7 +2042,7 @@
   {
    "name": "Hargravee123",
    "proPos": "5",
-   "gamesPlayed": "58",
+   "gamesPlayed": "59",
    "goals": "1",
    "assists": "4",
    "manOfTheMatch": "4",
@@ -2184,14 +2184,14 @@
   },
   {
    "name": "leo77romano",
-   "proPos": "14",
-   "gamesPlayed": "182",
+   "proPos": "25",
+   "gamesPlayed": "183",
    "goals": "41",
    "assists": "27",
    "manOfTheMatch": "8",
    "ratingAve": "7.2",
    "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "forward"
   },
   {
    "name": "LaPassionnn",
@@ -2229,7 +2229,7 @@
   {
    "name": "HristoNL",
    "proPos": "5",
-   "gamesPlayed": "333",
+   "gamesPlayed": "334",
    "goals": "190",
    "assists": "259",
    "manOfTheMatch": "12",
@@ -2240,7 +2240,7 @@
   {
    "name": "schivera",
    "proPos": "5",
-   "gamesPlayed": "273",
+   "gamesPlayed": "274",
    "goals": "63",
    "assists": "55",
    "manOfTheMatch": "26",
@@ -2284,7 +2284,7 @@
   {
    "name": "Jaliens45",
    "proPos": "5",
-   "gamesPlayed": "118",
+   "gamesPlayed": "119",
    "goals": "18",
    "assists": "28",
    "manOfTheMatch": "6",
@@ -2383,9 +2383,9 @@
   {
    "name": "Morpho Vs All",
    "proPos": "14",
-   "gamesPlayed": "458",
+   "gamesPlayed": "459",
    "goals": "224",
-   "assists": "190",
+   "assists": "191",
    "manOfTheMatch": "55",
    "ratingAve": "7.4",
    "prevGoals": "0",
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-05T20:40:39.756Z"
+  "fetchedAt": "2026-12-05T20:50:38.617Z"
  }
 }
