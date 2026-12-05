@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-04T23:50:38.568Z",
+ "fetchedAt": "2026-12-05T00:04:06.619Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -225,6 +225,42 @@
    "favoritePosition": "forward"
   },
   {
+   "name": "FakeMinato7",
+   "gamesPlayed": "12",
+   "winRate": "100",
+   "goals": "2",
+   "assists": "0",
+   "cleanSheetsDef": "3",
+   "cleanSheetsGK": "0",
+   "shotSuccessRate": "33",
+   "passesMade": "116",
+   "passSuccessRate": "78",
+   "ratingAve": "7.2",
+   "tacklesMade": "8",
+   "tackleSuccessRate": "30",
+   "proName": "SAHAR",
+   "proPos": "5",
+   "proStyle": "0",
+   "proHeight": "182",
+   "proNationality": "183",
+   "proOverall": "75",
+   "proOverallStr": "75",
+   "manOfTheMatch": "0",
+   "redCards": "0",
+   "prevGoals": "0",
+   "prevGoals1": "0",
+   "prevGoals2": "0",
+   "prevGoals3": "1",
+   "prevGoals4": "0",
+   "prevGoals5": "0",
+   "prevGoals6": "1",
+   "prevGoals7": "1",
+   "prevGoals8": "0",
+   "prevGoals9": "0",
+   "prevGoals10": "0",
+   "favoritePosition": "defender"
+  },
+  {
    "name": "MV33xChris",
    "gamesPlayed": "107",
    "winRate": "87",
@@ -330,42 +366,6 @@
    "prevGoals8": "4",
    "prevGoals9": "1",
    "prevGoals10": "3",
-   "favoritePosition": "forward"
-  },
-  {
-   "name": "xEthxnH-_-",
-   "gamesPlayed": "20",
-   "winRate": "100",
-   "goals": "6",
-   "assists": "2",
-   "cleanSheetsDef": "1",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "46",
-   "passesMade": "248",
-   "passSuccessRate": "85",
-   "ratingAve": "7.4",
-   "tacklesMade": "13",
-   "tackleSuccessRate": "25",
-   "proName": "Ethan",
-   "proPos": "25",
-   "proStyle": "0",
-   "proHeight": "172",
-   "proNationality": "14",
-   "proOverall": "83",
-   "proOverallStr": "83",
-   "manOfTheMatch": "0",
-   "redCards": "0",
-   "prevGoals": "1",
-   "prevGoals1": "1",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "2",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
    "favoritePosition": "forward"
   },
   {
@@ -1416,8 +1416,8 @@
  "positionCount": {
   "midfielder": 7,
   "goalkeeper": 6,
-  "forward": 14,
-  "defender": 9
+  "forward": 13,
+  "defender": 10
  },
  "career": [
   {
@@ -1476,6 +1476,17 @@
    "favoritePosition": "forward"
   },
   {
+   "name": "FakeMinato7",
+   "proPos": "25",
+   "gamesPlayed": "393",
+   "goals": "175",
+   "assists": "190",
+   "manOfTheMatch": "44",
+   "ratingAve": "7.1",
+   "prevGoals": "1",
+   "favoritePosition": "forward"
+  },
+  {
    "name": "MV33xChris",
    "proPos": "5",
    "gamesPlayed": "267",
@@ -1505,17 +1516,6 @@
    "assists": "166",
    "manOfTheMatch": "46",
    "ratingAve": "7.8",
-   "prevGoals": "0",
-   "favoritePosition": "forward"
-  },
-  {
-   "name": "xEthxnH-_-",
-   "proPos": "25",
-   "gamesPlayed": "67",
-   "goals": "28",
-   "assists": "50",
-   "manOfTheMatch": "10",
-   "ratingAve": "7.6",
    "prevGoals": "0",
    "favoritePosition": "forward"
   },
@@ -1610,11 +1610,11 @@
   {
    "name": "Voro2rt",
    "proPos": "25",
-   "gamesPlayed": "365",
+   "gamesPlayed": "366",
    "goals": "502",
    "assists": "165",
    "manOfTheMatch": "106",
-   "ratingAve": "8.1",
+   "ratingAve": "8.0",
    "prevGoals": "0",
    "favoritePosition": "forward"
   },
@@ -1846,6 +1846,6 @@
   "promotions": 1,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-04T23:50:38.568Z"
+  "fetchedAt": "2026-12-05T00:04:06.619Z"
  }
 }
