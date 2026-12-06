@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-06T20:40:40.532Z",
+ "fetchedAt": "2026-12-06T20:50:38.874Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1525,7 +1525,7 @@
   {
    "name": "Ibekayne",
    "proPos": "5",
-   "gamesPlayed": "105",
+   "gamesPlayed": "106",
    "goals": "1",
    "assists": "0",
    "manOfTheMatch": "2",
@@ -1536,12 +1536,12 @@
   {
    "name": "ed44ed",
    "proPos": "25",
-   "gamesPlayed": "253",
-   "goals": "300",
-   "assists": "173",
+   "gamesPlayed": "254",
+   "goals": "301",
+   "assists": "174",
    "manOfTheMatch": "51",
    "ratingAve": "7.8",
-   "prevGoals": "2",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -1646,9 +1646,9 @@
   {
    "name": "Voro2rt",
    "proPos": "25",
-   "gamesPlayed": "378",
+   "gamesPlayed": "379",
    "goals": "518",
-   "assists": "171",
+   "assists": "173",
    "manOfTheMatch": "110",
    "ratingAve": "8.0",
    "prevGoals": "0",
@@ -1822,9 +1822,9 @@
   {
    "name": "-KRS-Tesoro-",
    "proPos": "0",
-   "gamesPlayed": "176",
+   "gamesPlayed": "177",
    "goals": "77",
-   "assists": "89",
+   "assists": "90",
    "manOfTheMatch": "2",
    "ratingAve": "6.6",
    "prevGoals": "0",
@@ -1893,6 +1893,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-06T20:40:40.532Z"
+  "fetchedAt": "2026-12-06T20:50:38.874Z"
  }
 }
