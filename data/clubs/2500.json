@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-06T01:50:48.864Z",
+ "fetchedAt": "2026-12-06T02:00:39.778Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1567,12 +1567,12 @@
   {
    "name": "kingmitch93",
    "proPos": "14",
-   "gamesPlayed": "248",
+   "gamesPlayed": "249",
    "goals": "38",
    "assists": "89",
    "manOfTheMatch": "29",
    "ratingAve": "7.7",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
@@ -1776,24 +1776,24 @@
   {
    "name": "iTry_Clutxh",
    "proPos": "25",
-   "gamesPlayed": "102",
-   "goals": "61",
+   "gamesPlayed": "103",
+   "goals": "62",
    "assists": "36",
    "manOfTheMatch": "12",
-   "ratingAve": "7.4",
-   "prevGoals": "0",
+   "ratingAve": "7.5",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
    "name": "leo77romano",
-   "proPos": "25",
-   "gamesPlayed": "191",
+   "proPos": "14",
+   "gamesPlayed": "192",
    "goals": "42",
    "assists": "27",
    "manOfTheMatch": "8",
    "ratingAve": "7.2",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "stramm-King0",
@@ -1842,7 +1842,7 @@
   {
    "name": "schivera",
    "proPos": "5",
-   "gamesPlayed": "282",
+   "gamesPlayed": "283",
    "goals": "64",
    "assists": "55",
    "manOfTheMatch": "26",
@@ -1875,7 +1875,7 @@
   {
    "name": "Jaliens45",
    "proPos": "5",
-   "gamesPlayed": "126",
+   "gamesPlayed": "127",
    "goals": "18",
    "assists": "28",
    "manOfTheMatch": "8",
@@ -1952,7 +1952,7 @@
   {
    "name": "-KRS-Tesoro-",
    "proPos": "0",
-   "gamesPlayed": "168",
+   "gamesPlayed": "169",
    "goals": "77",
    "assists": "89",
    "manOfTheMatch": "2",
