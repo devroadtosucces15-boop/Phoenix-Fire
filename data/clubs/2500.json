@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-06T18:40:41.889Z",
+ "fetchedAt": "2026-12-06T18:50:39.300Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1952,11 +1952,11 @@
   {
    "name": "-KRS-Tesoro-",
    "proPos": "0",
-   "gamesPlayed": "170",
+   "gamesPlayed": "171",
    "goals": "77",
    "assists": "89",
    "manOfTheMatch": "2",
-   "ratingAve": "6.7",
+   "ratingAve": "6.6",
    "prevGoals": "0",
    "favoritePosition": "goalkeeper"
   },
