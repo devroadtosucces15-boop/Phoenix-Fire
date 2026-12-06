@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-05T23:50:40.853Z",
+ "fetchedAt": "2026-12-06T00:00:40.201Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1855,12 +1855,12 @@
   {
    "name": "kingmitch93",
    "proPos": "14",
-   "gamesPlayed": "246",
-   "goals": "36",
-   "assists": "87",
-   "manOfTheMatch": "27",
+   "gamesPlayed": "247",
+   "goals": "37",
+   "assists": "89",
+   "manOfTheMatch": "28",
    "ratingAve": "7.7",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "midfielder"
   },
   {
@@ -1943,7 +1943,7 @@
   {
    "name": "MV33xChris",
    "proPos": "5",
-   "gamesPlayed": "277",
+   "gamesPlayed": "278",
    "goals": "191",
    "assists": "131",
    "manOfTheMatch": "42",
@@ -2009,12 +2009,12 @@
   {
    "name": "Dimantu_",
    "proPos": "25",
-   "gamesPlayed": "214",
-   "goals": "140",
+   "gamesPlayed": "215",
+   "goals": "141",
    "assists": "94",
    "manOfTheMatch": "37",
    "ratingAve": "7.6",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2064,7 +2064,7 @@
   {
    "name": "KOEN WIE",
    "proPos": "5",
-   "gamesPlayed": "155",
+   "gamesPlayed": "156",
    "goals": "13",
    "assists": "10",
    "manOfTheMatch": "5",
@@ -2185,7 +2185,7 @@
   {
    "name": "leo77romano",
    "proPos": "25",
-   "gamesPlayed": "189",
+   "gamesPlayed": "190",
    "goals": "42",
    "assists": "27",
    "manOfTheMatch": "8",
@@ -2229,7 +2229,7 @@
   {
    "name": "HristoNL",
    "proPos": "5",
-   "gamesPlayed": "340",
+   "gamesPlayed": "341",
    "goals": "190",
    "assists": "260",
    "manOfTheMatch": "13",
@@ -2240,12 +2240,12 @@
   {
    "name": "schivera",
    "proPos": "5",
-   "gamesPlayed": "280",
-   "goals": "63",
+   "gamesPlayed": "281",
+   "goals": "64",
    "assists": "55",
    "manOfTheMatch": "26",
    "ratingAve": "7.3",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "defender"
   },
   {
@@ -2262,12 +2262,12 @@
   {
    "name": "SamESKO4",
    "proPos": "25",
-   "gamesPlayed": "174",
-   "goals": "181",
+   "gamesPlayed": "175",
+   "goals": "182",
    "assists": "166",
    "manOfTheMatch": "42",
    "ratingAve": "8.1",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2372,7 +2372,7 @@
   {
    "name": "Hitchzyy",
    "proPos": "14",
-   "gamesPlayed": "177",
+   "gamesPlayed": "178",
    "goals": "82",
    "assists": "144",
    "manOfTheMatch": "48",
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-05T23:50:40.853Z"
+  "fetchedAt": "2026-12-06T00:00:40.201Z"
  }
 }
