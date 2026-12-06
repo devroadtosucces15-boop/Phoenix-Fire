@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-06T21:10:39.856Z",
+ "fetchedAt": "2026-12-06T21:19:27.394Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1525,11 +1525,11 @@
   {
    "name": "Ibekayne",
    "proPos": "5",
-   "gamesPlayed": "106",
+   "gamesPlayed": "107",
    "goals": "1",
    "assists": "0",
    "manOfTheMatch": "2",
-   "ratingAve": "7.3",
+   "ratingAve": "7.2",
    "prevGoals": "0",
    "favoritePosition": "defender"
   },
@@ -1893,6 +1893,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-06T21:10:39.856Z"
+  "fetchedAt": "2026-12-06T21:19:27.394Z"
  }
 }
