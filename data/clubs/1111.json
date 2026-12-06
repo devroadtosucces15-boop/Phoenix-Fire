@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-06T15:00:38.958Z",
+ "fetchedAt": "2026-12-06T15:10:48.259Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2105,12 +2105,12 @@
   {
    "name": "AliasX47",
    "proPos": "25",
-   "gamesPlayed": "440",
-   "goals": "525",
-   "assists": "299",
+   "gamesPlayed": "441",
+   "goals": "526",
+   "assists": "301",
    "manOfTheMatch": "48",
    "ratingAve": "7.7",
-   "prevGoals": "2",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2226,9 +2226,9 @@
   {
    "name": "SamESKO4",
    "proPos": "25",
-   "gamesPlayed": "183",
+   "gamesPlayed": "184",
    "goals": "193",
-   "assists": "177",
+   "assists": "179",
    "manOfTheMatch": "46",
    "ratingAve": "8.1",
    "prevGoals": "0",
@@ -2336,7 +2336,7 @@
   {
    "name": "Morpho Vs All",
    "proPos": "14",
-   "gamesPlayed": "465",
+   "gamesPlayed": "466",
    "goals": "225",
    "assists": "193",
    "manOfTheMatch": "55",
@@ -2363,6 +2363,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-06T15:00:38.958Z"
+  "fetchedAt": "2026-12-06T15:10:48.259Z"
  }
 }
