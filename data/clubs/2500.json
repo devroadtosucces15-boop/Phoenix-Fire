@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-06T02:10:40.098Z",
+ "fetchedAt": "2026-12-06T02:20:40.067Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1875,7 +1875,7 @@
   {
    "name": "Jaliens45",
    "proPos": "5",
-   "gamesPlayed": "127",
+   "gamesPlayed": "128",
    "goals": "18",
    "assists": "28",
    "manOfTheMatch": "8",
