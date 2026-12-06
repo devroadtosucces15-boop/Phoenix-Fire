@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-06T01:30:40.435Z",
+ "fetchedAt": "2026-12-06T01:40:44.476Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -837,6 +837,42 @@
    "favoritePosition": "defender"
   },
   {
+   "name": "GUYR-1999",
+   "gamesPlayed": "3",
+   "winRate": "100",
+   "goals": "0",
+   "assists": "0",
+   "cleanSheetsDef": "1",
+   "cleanSheetsGK": "0",
+   "shotSuccessRate": "0",
+   "passesMade": "27",
+   "passSuccessRate": "90",
+   "ratingAve": "7.2",
+   "tacklesMade": "1",
+   "tackleSuccessRate": "8",
+   "proName": "Tomo",
+   "proPos": "5",
+   "proStyle": "0",
+   "proHeight": "194",
+   "proNationality": "96",
+   "proOverall": "80",
+   "proOverallStr": "80",
+   "manOfTheMatch": "0",
+   "redCards": "0",
+   "prevGoals": "0",
+   "prevGoals1": "0",
+   "prevGoals2": "0",
+   "prevGoals3": "0",
+   "prevGoals4": "0",
+   "prevGoals5": "0",
+   "prevGoals6": "0",
+   "prevGoals7": "0",
+   "prevGoals8": "0",
+   "prevGoals9": "0",
+   "prevGoals10": "0",
+   "favoritePosition": "defender"
+  },
+  {
    "name": "SamESKO4",
    "gamesPlayed": "41",
    "winRate": "87",
@@ -1453,7 +1489,7 @@
   "midfielder": 6,
   "goalkeeper": 6,
   "forward": 14,
-  "defender": 11
+  "defender": 12
  },
  "career": [
   {
@@ -1699,6 +1735,17 @@
    "favoritePosition": "defender"
   },
   {
+   "name": "GUYR-1999",
+   "proPos": "5",
+   "gamesPlayed": "66",
+   "goals": "9",
+   "assists": "10",
+   "manOfTheMatch": "5",
+   "ratingAve": "7.8",
+   "prevGoals": "0",
+   "favoritePosition": "defender"
+  },
+  {
    "name": "SamESKO4",
    "proPos": "25",
    "gamesPlayed": "176",
@@ -1893,6 +1940,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-06T01:30:40.435Z"
+  "fetchedAt": "2026-12-06T01:40:44.476Z"
  }
 }
