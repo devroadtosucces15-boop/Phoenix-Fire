@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-06T14:00:40.915Z",
+ "fetchedAt": "2026-12-06T14:10:40.345Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1712,12 +1712,12 @@
   {
    "name": "SamESKO4",
    "proPos": "25",
-   "gamesPlayed": "181",
+   "gamesPlayed": "182",
    "goals": "193",
-   "assists": "175",
+   "assists": "176",
    "manOfTheMatch": "46",
    "ratingAve": "8.1",
-   "prevGoals": "2",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -1866,12 +1866,12 @@
   {
    "name": "Hitchzyy",
    "proPos": "25",
-   "gamesPlayed": "184",
-   "goals": "87",
+   "gamesPlayed": "185",
+   "goals": "89",
    "assists": "152",
    "manOfTheMatch": "49",
    "ratingAve": "8.3",
-   "prevGoals": "1",
+   "prevGoals": "2",
    "favoritePosition": "forward"
   }
  ],
@@ -1893,6 +1893,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-06T14:00:40.915Z"
+  "fetchedAt": "2026-12-06T14:10:40.345Z"
  }
 }
