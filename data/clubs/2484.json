@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-06T21:00:51.077Z",
+ "fetchedAt": "2026-12-06T21:10:39.856Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1645,14 +1645,14 @@
   },
   {
    "name": "Voro2rt",
-   "proPos": "25",
-   "gamesPlayed": "379",
+   "proPos": "14",
+   "gamesPlayed": "380",
    "goals": "518",
    "assists": "173",
    "manOfTheMatch": "110",
    "ratingAve": "8.0",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "khytEN_Prodige",
@@ -1822,7 +1822,7 @@
   {
    "name": "-KRS-Tesoro-",
    "proPos": "0",
-   "gamesPlayed": "177",
+   "gamesPlayed": "178",
    "goals": "77",
    "assists": "90",
    "manOfTheMatch": "2",
@@ -1893,6 +1893,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-06T21:00:51.077Z"
+  "fetchedAt": "2026-12-06T21:10:39.856Z"
  }
 }
