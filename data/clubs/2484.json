@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-06T13:10:38.103Z",
+ "fetchedAt": "2026-12-06T13:20:38.289Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1413,42 +1413,6 @@
    "favoritePosition": "midfielder"
   },
   {
-   "name": "Morpho Vs All",
-   "gamesPlayed": "3",
-   "winRate": "100",
-   "goals": "1",
-   "assists": "2",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "100",
-   "passesMade": "22",
-   "passSuccessRate": "75",
-   "ratingAve": "6.0",
-   "tacklesMade": "1",
-   "tackleSuccessRate": "100",
-   "proName": "Hamodyyy",
-   "proPos": "14",
-   "proStyle": "0",
-   "proHeight": "170",
-   "proNationality": "162",
-   "proOverall": "85",
-   "proOverallStr": "85",
-   "manOfTheMatch": "0",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "1",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "midfielder"
-  },
-  {
    "name": "lll_Jay_lll",
    "gamesPlayed": "0",
    "favoritePosition": "",
@@ -1486,7 +1450,7 @@
   }
  ],
  "positionCount": {
-  "midfielder": 7,
+  "midfielder": 6,
   "goalkeeper": 6,
   "forward": 14,
   "defender": 11
@@ -1748,12 +1712,12 @@
   {
    "name": "SamESKO4",
    "proPos": "25",
-   "gamesPlayed": "178",
-   "goals": "187",
-   "assists": "167",
-   "manOfTheMatch": "43",
+   "gamesPlayed": "179",
+   "goals": "190",
+   "assists": "169",
+   "manOfTheMatch": "44",
    "ratingAve": "8.1",
-   "prevGoals": "2",
+   "prevGoals": "3",
    "favoritePosition": "forward"
   },
   {
@@ -1901,25 +1865,14 @@
   },
   {
    "name": "Hitchzyy",
-   "proPos": "14",
-   "gamesPlayed": "181",
-   "goals": "84",
-   "assists": "148",
+   "proPos": "25",
+   "gamesPlayed": "182",
+   "goals": "85",
+   "assists": "150",
    "manOfTheMatch": "49",
    "ratingAve": "8.3",
-   "prevGoals": "0",
-   "favoritePosition": "midfielder"
-  },
-  {
-   "name": "Morpho Vs All",
-   "proPos": "14",
-   "gamesPlayed": "461",
-   "goals": "225",
-   "assists": "192",
-   "manOfTheMatch": "55",
-   "ratingAve": "7.4",
-   "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "prevGoals": "1",
+   "favoritePosition": "forward"
   }
  ],
  "leaderboard": {
@@ -1940,6 +1893,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-06T13:10:38.103Z"
+  "fetchedAt": "2026-12-06T13:20:38.289Z"
  }
 }
