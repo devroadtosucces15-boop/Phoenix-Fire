@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-06T21:30:38.599Z",
+ "fetchedAt": "2026-12-06T21:40:38.549Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1918,7 +1918,7 @@
   {
    "name": "Ibekayne",
    "proPos": "5",
-   "gamesPlayed": "107",
+   "gamesPlayed": "108",
    "goals": "1",
    "assists": "0",
    "manOfTheMatch": "2",
@@ -2336,12 +2336,12 @@
   {
    "name": "Morpho Vs All",
    "proPos": "25",
-   "gamesPlayed": "475",
-   "goals": "228",
-   "assists": "196",
+   "gamesPlayed": "476",
+   "goals": "230",
+   "assists": "198",
    "manOfTheMatch": "55",
    "ratingAve": "7.4",
-   "prevGoals": "0",
+   "prevGoals": "2",
    "favoritePosition": "forward"
   }
  ],
@@ -2363,6 +2363,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-06T21:30:38.599Z"
+  "fetchedAt": "2026-12-06T21:40:38.549Z"
  }
 }
