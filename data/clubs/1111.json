@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-06T15:50:38.938Z",
+ "fetchedAt": "2026-12-06T16:00:51.979Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1921,9 +1921,9 @@
   {
    "name": "FakeMinato7",
    "proPos": "5",
-   "gamesPlayed": "404",
-   "goals": "187",
-   "assists": "198",
+   "gamesPlayed": "405",
+   "goals": "188",
+   "assists": "199",
    "manOfTheMatch": "44",
    "ratingAve": "7.1",
    "prevGoals": "1",
@@ -2119,8 +2119,8 @@
   {
    "name": "MejMech",
    "proPos": "25",
-   "gamesPlayed": "883",
-   "goals": "699",
+   "gamesPlayed": "884",
+   "goals": "701",
    "assists": "709",
    "manOfTheMatch": "166",
    "ratingAve": "7.4",
@@ -2218,12 +2218,12 @@
   {
    "name": "Usman4518",
    "proPos": "14",
-   "gamesPlayed": "365",
+   "gamesPlayed": "366",
    "goals": "284",
-   "assists": "303",
+   "assists": "304",
    "manOfTheMatch": "58",
    "ratingAve": "7.4",
-   "prevGoals": "3",
+   "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-06T15:50:38.938Z"
+  "fetchedAt": "2026-12-06T16:00:51.979Z"
  }
 }
