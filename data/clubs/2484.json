@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-06T18:30:42.841Z",
+ "fetchedAt": "2026-12-06T18:40:41.889Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1536,12 +1536,12 @@
   {
    "name": "ed44ed",
    "proPos": "25",
-   "gamesPlayed": "248",
-   "goals": "292",
-   "assists": "170",
-   "manOfTheMatch": "48",
+   "gamesPlayed": "249",
+   "goals": "293",
+   "assists": "171",
+   "manOfTheMatch": "49",
    "ratingAve": "7.8",
-   "prevGoals": "3",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -1893,6 +1893,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-06T18:30:42.841Z"
+  "fetchedAt": "2026-12-06T18:40:41.889Z"
  }
 }
