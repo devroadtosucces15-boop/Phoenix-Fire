@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-06T18:00:38.649Z",
+ "fetchedAt": "2026-12-06T18:10:41.083Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -331,42 +331,6 @@
    "prevGoals9": "0",
    "prevGoals10": "0",
    "favoritePosition": "defender"
-  },
-  {
-   "name": "ed44ed",
-   "gamesPlayed": "13",
-   "winRate": "84",
-   "goals": "19",
-   "assists": "7",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "57",
-   "passesMade": "165",
-   "passSuccessRate": "84",
-   "ratingAve": "8.3",
-   "tacklesMade": "14",
-   "tackleSuccessRate": "16",
-   "proName": "El Jefe",
-   "proPos": "25",
-   "proStyle": "0",
-   "proHeight": "168",
-   "proNationality": "45",
-   "proOverall": "85",
-   "proOverallStr": "85",
-   "manOfTheMatch": "4",
-   "redCards": "0",
-   "prevGoals": "5",
-   "prevGoals1": "5",
-   "prevGoals2": "4",
-   "prevGoals3": "3",
-   "prevGoals4": "5",
-   "prevGoals5": "2",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "forward"
   },
   {
    "name": "xEthxnH-_-",
@@ -1848,7 +1812,7 @@
  "positionCount": {
   "midfielder": 8,
   "goalkeeper": 3,
-  "forward": 18,
+  "forward": 17,
   "defender": 8
  },
  "career": [
@@ -1983,17 +1947,6 @@
    "ratingAve": "0.0",
    "prevGoals": "0",
    "favoritePosition": ""
-  },
-  {
-   "name": "ed44ed",
-   "proPos": "25",
-   "gamesPlayed": "247",
-   "goals": "289",
-   "assists": "169",
-   "manOfTheMatch": "47",
-   "ratingAve": "7.8",
-   "prevGoals": "0",
-   "favoritePosition": "forward"
   },
   {
    "name": "xEthxnH-_-",
@@ -2410,6 +2363,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-06T18:00:38.649Z"
+  "fetchedAt": "2026-12-06T18:10:41.083Z"
  }
 }
