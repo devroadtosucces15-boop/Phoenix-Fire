@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-06T15:10:48.259Z",
+ "fetchedAt": "2026-12-06T15:20:38.247Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1885,12 +1885,12 @@
   {
    "name": "FakeMinato7",
    "proPos": "5",
-   "gamesPlayed": "402",
-   "goals": "185",
-   "assists": "196",
+   "gamesPlayed": "403",
+   "goals": "186",
+   "assists": "198",
    "manOfTheMatch": "44",
    "ratingAve": "7.1",
-   "prevGoals": "2",
+   "prevGoals": "1",
    "favoritePosition": "defender"
   },
   {
@@ -2105,9 +2105,9 @@
   {
    "name": "AliasX47",
    "proPos": "25",
-   "gamesPlayed": "441",
-   "goals": "526",
-   "assists": "301",
+   "gamesPlayed": "442",
+   "goals": "527",
+   "assists": "302",
    "manOfTheMatch": "48",
    "ratingAve": "7.7",
    "prevGoals": "1",
@@ -2182,12 +2182,12 @@
   {
    "name": "Usman4518",
    "proPos": "14",
-   "gamesPlayed": "363",
-   "goals": "278",
-   "assists": "300",
+   "gamesPlayed": "364",
+   "goals": "281",
+   "assists": "302",
    "manOfTheMatch": "58",
    "ratingAve": "7.4",
-   "prevGoals": "2",
+   "prevGoals": "3",
    "favoritePosition": "midfielder"
   },
   {
@@ -2226,12 +2226,12 @@
   {
    "name": "SamESKO4",
    "proPos": "25",
-   "gamesPlayed": "184",
-   "goals": "193",
-   "assists": "179",
-   "manOfTheMatch": "46",
+   "gamesPlayed": "185",
+   "goals": "194",
+   "assists": "180",
+   "manOfTheMatch": "47",
    "ratingAve": "8.1",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2336,12 +2336,12 @@
   {
    "name": "Morpho Vs All",
    "proPos": "14",
-   "gamesPlayed": "466",
-   "goals": "225",
-   "assists": "193",
+   "gamesPlayed": "467",
+   "goals": "226",
+   "assists": "194",
    "manOfTheMatch": "55",
    "ratingAve": "7.4",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "midfielder"
   }
  ],
@@ -2363,6 +2363,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-06T15:10:48.259Z"
+  "fetchedAt": "2026-12-06T15:20:38.247Z"
  }
 }
