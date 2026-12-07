@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-12-07T22:00:37.873Z",
+ "fetchedAt": "2026-12-07T22:10:40.715Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -415,12 +415,12 @@
   {
    "name": "DavidSwede",
    "proPos": "25",
-   "gamesPlayed": "207",
+   "gamesPlayed": "208",
    "goals": "14",
-   "assists": "24",
+   "assists": "25",
    "manOfTheMatch": "15",
    "ratingAve": "7.2",
-   "prevGoals": "2",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -459,10 +459,10 @@
   {
    "name": "Der_Synnlos",
    "proPos": "5",
-   "gamesPlayed": "157",
+   "gamesPlayed": "158",
    "goals": "11",
    "assists": "11",
-   "manOfTheMatch": "6",
+   "manOfTheMatch": "7",
    "ratingAve": "7.1",
    "prevGoals": "0",
    "favoritePosition": "defender"
