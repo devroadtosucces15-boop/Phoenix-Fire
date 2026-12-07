@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-07T23:20:49.105Z",
+ "fetchedAt": "2026-12-07T23:30:45.655Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2086,12 +2086,12 @@
   {
    "name": "Ana Montana8022",
    "proPos": "14",
-   "gamesPlayed": "114",
+   "gamesPlayed": "115",
    "goals": "58",
    "assists": "70",
    "manOfTheMatch": "6",
    "ratingAve": "7.2",
-   "prevGoals": "3",
+   "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-07T23:20:49.105Z"
+  "fetchedAt": "2026-12-07T23:30:45.655Z"
  }
 }
