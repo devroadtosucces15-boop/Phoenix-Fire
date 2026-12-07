@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-12-07T19:10:41.003Z",
+ "fetchedAt": "2026-12-07T19:35:36.793Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -115,42 +115,6 @@
    "prevGoals9": "0",
    "prevGoals10": "0",
    "favoritePosition": "midfielder"
-  },
-  {
-   "name": "rubNiyo",
-   "gamesPlayed": "5",
-   "winRate": "80",
-   "goals": "5",
-   "assists": "2",
-   "cleanSheetsDef": "1",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "45",
-   "passesMade": "64",
-   "passSuccessRate": "78",
-   "ratingAve": "7.4",
-   "tacklesMade": "4",
-   "tackleSuccessRate": "14",
-   "proName": "R de Grado",
-   "proPos": "25",
-   "proStyle": "0",
-   "proHeight": "176",
-   "proNationality": "45",
-   "proOverall": "83",
-   "proOverallStr": "83",
-   "manOfTheMatch": "1",
-   "redCards": "0",
-   "prevGoals": "3",
-   "prevGoals1": "3",
-   "prevGoals2": "0",
-   "prevGoals3": "1",
-   "prevGoals4": "1",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "forward"
   },
   {
    "name": "Milli0nkniv3s",
@@ -444,31 +408,20 @@
  "positionCount": {
   "midfielder": 4,
   "goalkeeper": 0,
-  "forward": 5,
+  "forward": 4,
   "defender": 1
  },
  "career": [
   {
    "name": "DavidSwede",
    "proPos": "25",
-   "gamesPlayed": "199",
+   "gamesPlayed": "200",
    "goals": "12",
    "assists": "19",
    "manOfTheMatch": "15",
    "ratingAve": "7.2",
    "prevGoals": "0",
    "favoritePosition": "forward"
-  },
-  {
-   "name": "rubNiyo",
-   "proPos": "5",
-   "gamesPlayed": "120",
-   "goals": "83",
-   "assists": "35",
-   "manOfTheMatch": "14",
-   "ratingAve": "7.7",
-   "prevGoals": "0",
-   "favoritePosition": "defender"
   },
   {
    "name": "Milli0nkniv3s",
