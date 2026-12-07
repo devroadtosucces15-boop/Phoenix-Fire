@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-07T21:00:42.186Z",
+ "fetchedAt": "2026-12-07T21:10:49.716Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1839,12 +1839,12 @@
   {
    "name": "Ghostz_x12",
    "proPos": "25",
-   "gamesPlayed": "56",
-   "goals": "67",
+   "gamesPlayed": "57",
+   "goals": "68",
    "assists": "30",
    "manOfTheMatch": "11",
    "ratingAve": "7.9",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {

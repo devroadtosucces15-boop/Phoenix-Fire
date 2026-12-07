@@ -24,17 +24,17 @@
   },
   {
    "kind": "clip",
-   "id": "AbstruseHardRavenYouDontSay-EfetNhenD7zVAF1l",
-   "title": "6",
-   "secs": 5,
-   "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/3ec87dbe-2c4f-43b6-8890-43e6852bc5a2/landscape/thumb/thumb-0000000000-1280x720.jpg"
-  },
-  {
-   "kind": "clip",
    "id": "AmericanFantasticClipzKAPOW-eXILhTXMPj-Cisxr",
    "title": "5",
    "secs": 5,
    "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b3173f17-c0bb-4312-bd3f-e00a90108d4b/landscape/thumb/thumb-0000000000-1280x720.jpg"
+  },
+  {
+   "kind": "clip",
+   "id": "AbstruseHardRavenYouDontSay-EfetNhenD7zVAF1l",
+   "title": "6",
+   "secs": 5,
+   "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/3ec87dbe-2c4f-43b6-8890-43e6852bc5a2/landscape/thumb/thumb-0000000000-1280x720.jpg"
   },
   {
    "kind": "clip",
@@ -49,6 +49,13 @@
    "title": "1",
    "secs": 5,
    "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8eb291ef-0b15-4269-9992-114fd644c7c9/landscape/thumb/thumb-0000000000-1280x720.jpg"
+  },
+  {
+   "kind": "video",
+   "id": "2952263615",
+   "title": "Phoenix Fire",
+   "secs": 2755,
+   "thumb": "https://vod-secure.twitch.tv/_404/404_processing_480x272.png"
   },
   {
    "kind": "video",
