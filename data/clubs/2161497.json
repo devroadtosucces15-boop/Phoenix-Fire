@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-12-08T10:30:45.108Z",
+ "fetchedAt": "2026-12-08T10:40:39.065Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -189,42 +189,6 @@
    "favoritePosition": "forward"
   },
   {
-   "name": "MV33xChris",
-   "gamesPlayed": "23",
-   "winRate": "43",
-   "goals": "17",
-   "assists": "9",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "1",
-   "shotSuccessRate": "40",
-   "passesMade": "387",
-   "passSuccessRate": "77",
-   "ratingAve": "7.3",
-   "tacklesMade": "23",
-   "tackleSuccessRate": "65",
-   "proName": "Raphinha",
-   "proPos": "14",
-   "proStyle": "0",
-   "proHeight": "162",
-   "proNationality": "54",
-   "proOverall": "82",
-   "proOverallStr": "82",
-   "manOfTheMatch": "3",
-   "redCards": "1",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "2",
-   "prevGoals6": "1",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "midfielder"
-  },
-  {
    "name": "Der_Synnlos",
    "gamesPlayed": "5",
    "winRate": "40",
@@ -406,7 +370,7 @@
   }
  ],
  "positionCount": {
-  "midfielder": 4,
+  "midfielder": 3,
   "goalkeeper": 0,
   "forward": 4,
   "defender": 1
@@ -444,17 +408,6 @@
    "ratingAve": "7.6",
    "prevGoals": "1",
    "favoritePosition": "forward"
-  },
-  {
-   "name": "MV33xChris",
-   "proPos": "5",
-   "gamesPlayed": "281",
-   "goals": "191",
-   "assists": "131",
-   "manOfTheMatch": "42",
-   "ratingAve": "7.6",
-   "prevGoals": "0",
-   "favoritePosition": "defender"
   },
   {
    "name": "Der_Synnlos",
