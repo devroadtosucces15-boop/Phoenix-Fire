@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-08T23:30:38.972Z",
+ "fetchedAt": "2026-12-08T23:40:43.467Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1910,12 +1910,12 @@
   {
    "name": "GOODIEx10",
    "proPos": "25",
-   "gamesPlayed": "49",
-   "goals": "79",
-   "assists": "43",
+   "gamesPlayed": "50",
+   "goals": "83",
+   "assists": "45",
    "manOfTheMatch": "6",
    "ratingAve": "8.3",
-   "prevGoals": "1",
+   "prevGoals": "4",
    "favoritePosition": "forward"
   },
   {
@@ -1987,12 +1987,12 @@
   {
    "name": "xEthxnH-_-",
    "proPos": "14",
-   "gamesPlayed": "82",
-   "goals": "44",
-   "assists": "80",
-   "manOfTheMatch": "14",
+   "gamesPlayed": "83",
+   "goals": "46",
+   "assists": "84",
+   "manOfTheMatch": "15",
    "ratingAve": "7.8",
-   "prevGoals": "0",
+   "prevGoals": "2",
    "favoritePosition": "midfielder"
   },
   {
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-08T23:30:38.972Z"
+  "fetchedAt": "2026-12-08T23:40:43.467Z"
  }
 }
