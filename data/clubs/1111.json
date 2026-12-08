@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-08T18:30:39.497Z",
+ "fetchedAt": "2026-12-08T18:40:41.703Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1885,9 +1885,9 @@
   {
    "name": "FakeMinato7",
    "proPos": "5",
-   "gamesPlayed": "414",
-   "goals": "192",
-   "assists": "207",
+   "gamesPlayed": "415",
+   "goals": "193",
+   "assists": "208",
    "manOfTheMatch": "44",
    "ratingAve": "7.1",
    "prevGoals": "1",
@@ -2061,12 +2061,12 @@
   {
    "name": "KolletRivera",
    "proPos": "0",
-   "gamesPlayed": "206",
-   "goals": "7",
+   "gamesPlayed": "207",
+   "goals": "8",
    "assists": "3",
    "manOfTheMatch": "15",
    "ratingAve": "6.1",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "goalkeeper"
   },
   {
@@ -2182,9 +2182,9 @@
   {
    "name": "Usman4518",
    "proPos": "14",
-   "gamesPlayed": "419",
+   "gamesPlayed": "420",
    "goals": "325",
-   "assists": "346",
+   "assists": "350",
    "manOfTheMatch": "81",
    "ratingAve": "7.5",
    "prevGoals": "0",
@@ -2214,14 +2214,14 @@
   },
   {
    "name": "SamESKO4",
-   "proPos": "14",
-   "gamesPlayed": "218",
-   "goals": "215",
-   "assists": "189",
-   "manOfTheMatch": "57",
+   "proPos": "25",
+   "gamesPlayed": "222",
+   "goals": "220",
+   "assists": "191",
+   "manOfTheMatch": "59",
    "ratingAve": "8.0",
    "prevGoals": "2",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "forward"
   },
   {
    "name": "oxMEMxo",
@@ -2363,6 +2363,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-08T18:30:39.497Z"
+  "fetchedAt": "2026-12-08T18:40:41.703Z"
  }
 }
