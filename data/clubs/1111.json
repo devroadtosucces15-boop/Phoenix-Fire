@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-08T10:50:39.445Z",
+ "fetchedAt": "2026-12-08T11:00:44.757Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1942,14 +1942,14 @@
   },
   {
    "name": "MV33xChris",
-   "proPos": "5",
-   "gamesPlayed": "281",
-   "goals": "191",
+   "proPos": "25",
+   "gamesPlayed": "282",
+   "goals": "194",
    "assists": "131",
    "manOfTheMatch": "42",
    "ratingAve": "7.6",
-   "prevGoals": "0",
-   "favoritePosition": "defender"
+   "prevGoals": "3",
+   "favoritePosition": "forward"
   },
   {
    "name": "Ibekayne",
@@ -2338,14 +2338,14 @@
   },
   {
    "name": "Glekke-93",
-   "proPos": "14",
-   "gamesPlayed": "166",
-   "goals": "116",
-   "assists": "63",
+   "proPos": "25",
+   "gamesPlayed": "167",
+   "goals": "117",
+   "assists": "66",
    "manOfTheMatch": "30",
    "ratingAve": "7.2",
-   "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "prevGoals": "1",
+   "favoritePosition": "forward"
   },
   {
    "name": "EL-FEN0MENO1",
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-08T10:50:39.445Z"
+  "fetchedAt": "2026-12-08T11:00:44.757Z"
  }
 }
