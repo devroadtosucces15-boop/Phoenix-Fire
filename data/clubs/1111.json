@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-08T18:10:42.160Z",
+ "fetchedAt": "2026-12-08T18:20:44.697Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -945,42 +945,6 @@
    "favoritePosition": "goalkeeper"
   },
   {
-   "name": "schivera",
-   "gamesPlayed": "12",
-   "winRate": "83",
-   "goals": "0",
-   "assists": "0",
-   "cleanSheetsDef": "3",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "0",
-   "passesMade": "136",
-   "passSuccessRate": "82",
-   "ratingAve": "7.7",
-   "tacklesMade": "19",
-   "tackleSuccessRate": "27",
-   "proName": "SCH",
-   "proPos": "14",
-   "proStyle": "0",
-   "proHeight": "170",
-   "proNationality": "66",
-   "proOverall": "78",
-   "proOverallStr": "78",
-   "manOfTheMatch": "0",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "midfielder"
-  },
-  {
    "name": "GUYR-1999",
    "gamesPlayed": "17",
    "winRate": "82",
@@ -1846,7 +1810,7 @@
   }
  ],
  "positionCount": {
-  "midfielder": 8,
+  "midfielder": 7,
   "goalkeeper": 3,
   "forward": 17,
   "defender": 8
@@ -1921,12 +1885,12 @@
   {
    "name": "FakeMinato7",
    "proPos": "5",
-   "gamesPlayed": "413",
-   "goals": "191",
-   "assists": "205",
+   "gamesPlayed": "414",
+   "goals": "192",
+   "assists": "207",
    "manOfTheMatch": "44",
    "ratingAve": "7.1",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "defender"
   },
   {
@@ -2097,7 +2061,7 @@
   {
    "name": "KolletRivera",
    "proPos": "0",
-   "gamesPlayed": "205",
+   "gamesPlayed": "206",
    "goals": "7",
    "assists": "3",
    "manOfTheMatch": "15",
@@ -2218,12 +2182,12 @@
   {
    "name": "Usman4518",
    "proPos": "14",
-   "gamesPlayed": "418",
+   "gamesPlayed": "419",
    "goals": "325",
-   "assists": "343",
+   "assists": "346",
    "manOfTheMatch": "81",
    "ratingAve": "7.5",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
@@ -2234,17 +2198,6 @@
    "assists": "260",
    "manOfTheMatch": "13",
    "ratingAve": "7.2",
-   "prevGoals": "0",
-   "favoritePosition": "defender"
-  },
-  {
-   "name": "schivera",
-   "proPos": "5",
-   "gamesPlayed": "284",
-   "goals": "64",
-   "assists": "55",
-   "manOfTheMatch": "26",
-   "ratingAve": "7.3",
    "prevGoals": "0",
    "favoritePosition": "defender"
   },
@@ -2262,10 +2215,10 @@
   {
    "name": "SamESKO4",
    "proPos": "25",
-   "gamesPlayed": "210",
-   "goals": "207",
-   "assists": "185",
-   "manOfTheMatch": "53",
+   "gamesPlayed": "214",
+   "goals": "211",
+   "assists": "187",
+   "manOfTheMatch": "55",
    "ratingAve": "8.0",
    "prevGoals": "2",
    "favoritePosition": "forward"
@@ -2410,6 +2363,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-08T18:10:42.160Z"
+  "fetchedAt": "2026-12-08T18:20:44.697Z"
  }
 }
