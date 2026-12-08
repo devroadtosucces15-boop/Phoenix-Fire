@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-08T22:50:40.621Z",
+ "fetchedAt": "2026-12-08T23:00:38.637Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2064,12 +2064,12 @@
   {
    "name": "GoldenFrize",
    "proPos": "25",
-   "gamesPlayed": "219",
-   "goals": "226",
-   "assists": "167",
-   "manOfTheMatch": "37",
+   "gamesPlayed": "220",
+   "goals": "228",
+   "assists": "169",
+   "manOfTheMatch": "38",
    "ratingAve": "7.8",
-   "prevGoals": "0",
+   "prevGoals": "2",
    "favoritePosition": "forward"
   },
   {
@@ -2086,12 +2086,12 @@
   {
    "name": "Ana Montana8022",
    "proPos": "25",
-   "gamesPlayed": "129",
-   "goals": "66",
+   "gamesPlayed": "130",
+   "goals": "67",
    "assists": "73",
    "manOfTheMatch": "6",
    "ratingAve": "7.3",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2240,21 +2240,21 @@
   {
    "name": "GUYR-1999",
    "proPos": "14",
-   "gamesPlayed": "69",
+   "gamesPlayed": "70",
    "goals": "10",
    "assists": "10",
    "manOfTheMatch": "5",
    "ratingAve": "7.8",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
    "name": "SamESKO4",
    "proPos": "25",
-   "gamesPlayed": "241",
-   "goals": "236",
+   "gamesPlayed": "243",
+   "goals": "239",
    "assists": "203",
-   "manOfTheMatch": "69",
+   "manOfTheMatch": "70",
    "ratingAve": "7.9",
    "prevGoals": "0",
    "favoritePosition": "forward"
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-08T22:50:40.621Z"
+  "fetchedAt": "2026-12-08T23:00:38.637Z"
  }
 }

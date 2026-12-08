@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-08T22:50:40.621Z",
+ "fetchedAt": "2026-12-08T23:00:38.637Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1665,12 +1665,12 @@
   {
    "name": "GUYR-1999",
    "proPos": "14",
-   "gamesPlayed": "69",
+   "gamesPlayed": "70",
    "goals": "10",
    "assists": "10",
    "manOfTheMatch": "5",
    "ratingAve": "7.8",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
@@ -1846,6 +1846,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-08T22:50:40.621Z"
+  "fetchedAt": "2026-12-08T23:00:38.637Z"
  }
 }
