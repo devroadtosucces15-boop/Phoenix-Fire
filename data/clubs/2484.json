@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-08T13:00:44.078Z",
+ "fetchedAt": "2026-12-08T13:10:53.872Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1709,9 +1709,9 @@
   {
    "name": "Bergkamp6317",
    "proPos": "5",
-   "gamesPlayed": "132",
-   "goals": "33",
-   "assists": "23",
+   "gamesPlayed": "133",
+   "goals": "35",
+   "assists": "24",
    "manOfTheMatch": "9",
    "ratingAve": "7.5",
    "prevGoals": "2",
@@ -1846,6 +1846,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-08T13:00:44.078Z"
+  "fetchedAt": "2026-12-08T13:10:53.872Z"
  }
 }
