@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-09T21:30:43.462Z",
+ "fetchedAt": "2026-12-09T21:40:42.626Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2383,12 +2383,12 @@
   {
    "name": "Morpho Vs All",
    "proPos": "14",
-   "gamesPlayed": "487",
+   "gamesPlayed": "488",
    "goals": "239",
    "assists": "214",
    "manOfTheMatch": "55",
    "ratingAve": "7.4",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "midfielder"
   }
  ],
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-09T21:30:43.462Z"
+  "fetchedAt": "2026-12-09T21:40:42.626Z"
  }
 }
