@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-12-09T21:40:42.626Z",
+ "fetchedAt": "2026-12-09T21:50:45.635Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -189,42 +189,6 @@
    "favoritePosition": "forward"
   },
   {
-   "name": "Der_Synnlos",
-   "gamesPlayed": "5",
-   "winRate": "40",
-   "goals": "0",
-   "assists": "0",
-   "cleanSheetsDef": "2",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "0",
-   "passesMade": "38",
-   "passSuccessRate": "86",
-   "ratingAve": "7.0",
-   "tacklesMade": "3",
-   "tackleSuccessRate": "13",
-   "proName": "V. Vidic",
-   "proPos": "5",
-   "proStyle": "0",
-   "proHeight": "190",
-   "proNationality": "21",
-   "proOverall": "85",
-   "proOverallStr": "85",
-   "manOfTheMatch": "1",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "defender"
-  },
-  {
    "name": "KOEN WIE",
    "gamesPlayed": "49",
    "winRate": "46",
@@ -373,7 +337,7 @@
   "midfielder": 3,
   "goalkeeper": 0,
   "forward": 4,
-  "defender": 1
+  "defender": 0
  },
  "career": [
   {
@@ -408,17 +372,6 @@
    "ratingAve": "7.6",
    "prevGoals": "1",
    "favoritePosition": "forward"
-  },
-  {
-   "name": "Der_Synnlos",
-   "proPos": "14",
-   "gamesPlayed": "161",
-   "goals": "11",
-   "assists": "12",
-   "manOfTheMatch": "8",
-   "ratingAve": "7.1",
-   "prevGoals": "0",
-   "favoritePosition": "midfielder"
   },
   {
    "name": "KOEN WIE",
