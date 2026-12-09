@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-09T16:40:41.027Z",
+ "fetchedAt": "2026-12-09T16:50:41.883Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2133,7 +2133,7 @@
   {
    "name": "KolletRivera",
    "proPos": "0",
-   "gamesPlayed": "216",
+   "gamesPlayed": "217",
    "goals": "8",
    "assists": "3",
    "manOfTheMatch": "16",
@@ -2287,12 +2287,12 @@
   {
    "name": "SamESKO4",
    "proPos": "14",
-   "gamesPlayed": "266",
+   "gamesPlayed": "268",
    "goals": "262",
    "assists": "221",
    "manOfTheMatch": "82",
    "ratingAve": "7.9",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
@@ -2320,7 +2320,7 @@
   {
    "name": "Jaliens45",
    "proPos": "5",
-   "gamesPlayed": "154",
+   "gamesPlayed": "155",
    "goals": "18",
    "assists": "30",
    "manOfTheMatch": "12",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-09T16:40:41.027Z"
+  "fetchedAt": "2026-12-09T16:50:41.883Z"
  }
 }
