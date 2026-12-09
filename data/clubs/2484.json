@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-09T22:00:40.521Z",
+ "fetchedAt": "2026-12-09T22:10:54.231Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1511,9 +1511,9 @@
   {
    "name": "Dimantu_",
    "proPos": "25",
-   "gamesPlayed": "225",
+   "gamesPlayed": "226",
    "goals": "148",
-   "assists": "102",
+   "assists": "104",
    "manOfTheMatch": "39",
    "ratingAve": "7.6",
    "prevGoals": "0",
@@ -1846,6 +1846,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-09T22:00:40.521Z"
+  "fetchedAt": "2026-12-09T22:10:54.231Z"
  }
 }
