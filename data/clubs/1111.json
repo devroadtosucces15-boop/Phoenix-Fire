@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-10T16:00:42.198Z",
+ "fetchedAt": "2026-12-10T16:10:40.084Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2044,14 +2044,14 @@
   },
   {
    "name": "Dimantu_",
-   "proPos": "25",
-   "gamesPlayed": "226",
+   "proPos": "14",
+   "gamesPlayed": "228",
    "goals": "148",
    "assists": "104",
    "manOfTheMatch": "39",
    "ratingAve": "7.6",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "Cash711Money",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-10T16:00:42.198Z"
+  "fetchedAt": "2026-12-10T16:10:40.084Z"
  }
 }
