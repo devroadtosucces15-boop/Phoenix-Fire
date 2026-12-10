@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-10T15:10:44.831Z",
+ "fetchedAt": "2026-12-10T15:20:40.543Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -366,42 +366,6 @@
    "prevGoals8": "1",
    "prevGoals9": "0",
    "prevGoals10": "2",
-   "favoritePosition": "forward"
-  },
-  {
-   "name": "Cash711Money",
-   "gamesPlayed": "6",
-   "winRate": "100",
-   "goals": "1",
-   "assists": "2",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "100",
-   "passesMade": "106",
-   "passSuccessRate": "84",
-   "ratingAve": "7.8",
-   "tacklesMade": "1",
-   "tackleSuccessRate": "50",
-   "proName": "Cash",
-   "proPos": "25",
-   "proStyle": "0",
-   "proHeight": "162",
-   "proNationality": "48",
-   "proOverall": "80",
-   "proOverallStr": "80",
-   "manOfTheMatch": "0",
-   "redCards": "0",
-   "prevGoals": "1",
-   "prevGoals1": "1",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
    "favoritePosition": "forward"
   },
   {
@@ -1416,7 +1380,7 @@
  "positionCount": {
   "midfielder": 6,
   "goalkeeper": 6,
-  "forward": 13,
+  "forward": 12,
   "defender": 11
  },
  "career": [
@@ -1517,17 +1481,6 @@
    "manOfTheMatch": "39",
    "ratingAve": "7.6",
    "prevGoals": "0",
-   "favoritePosition": "forward"
-  },
-  {
-   "name": "Cash711Money",
-   "proPos": "25",
-   "gamesPlayed": "10",
-   "goals": "1",
-   "assists": "2",
-   "manOfTheMatch": "0",
-   "ratingAve": "7.4",
-   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -1846,6 +1799,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-10T15:10:44.831Z"
+  "fetchedAt": "2026-12-10T15:20:40.543Z"
  }
 }
