@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-09T23:50:40.357Z",
+ "fetchedAt": "2026-12-10T00:00:43.456Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -28,7 +28,7 @@
    "kitThrdColor2": "7122142",
    "kitThrdColor3": "12762028",
    "kitThrdColor4": "12762028",
-   "dCustomKit": "1",
+   "dCustomKit": "3",
    "customKeeperKitId": "5026",
    "crestColor": "16495884",
    "crestAssetId": "99160802"
@@ -1979,12 +1979,12 @@
   {
    "name": "MV33xChris",
    "proPos": "25",
-   "gamesPlayed": "288",
-   "goals": "212",
-   "assists": "137",
-   "manOfTheMatch": "46",
+   "gamesPlayed": "289",
+   "goals": "215",
+   "assists": "138",
+   "manOfTheMatch": "47",
    "ratingAve": "7.7",
-   "prevGoals": "6",
+   "prevGoals": "3",
    "favoritePosition": "forward"
   },
   {
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-09T23:50:40.357Z"
+  "fetchedAt": "2026-12-10T00:00:43.456Z"
  }
 }
