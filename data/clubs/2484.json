@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-10T15:20:40.543Z",
+ "fetchedAt": "2026-12-10T15:30:53.412Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1442,9 +1442,9 @@
   {
    "name": "MV33xChris",
    "proPos": "25",
-   "gamesPlayed": "291",
-   "goals": "218",
-   "assists": "141",
+   "gamesPlayed": "292",
+   "goals": "219",
+   "assists": "142",
    "manOfTheMatch": "48",
    "ratingAve": "7.7",
    "prevGoals": "1",
@@ -1799,6 +1799,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-10T15:20:40.543Z"
+  "fetchedAt": "2026-12-10T15:30:53.412Z"
  }
 }
