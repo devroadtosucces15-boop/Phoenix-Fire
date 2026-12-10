@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-10T23:10:37.316Z",
+ "fetchedAt": "2026-12-10T23:20:40.387Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2254,12 +2254,12 @@
   {
    "name": "Usman4518",
    "proPos": "5",
-   "gamesPlayed": "425",
-   "goals": "333",
-   "assists": "365",
-   "manOfTheMatch": "84",
+   "gamesPlayed": "426",
+   "goals": "339",
+   "assists": "368",
+   "manOfTheMatch": "85",
    "ratingAve": "7.5",
-   "prevGoals": "1",
+   "prevGoals": "6",
    "favoritePosition": "defender"
   },
   {
@@ -2364,9 +2364,9 @@
   {
    "name": "Glekke-93",
    "proPos": "25",
-   "gamesPlayed": "173",
-   "goals": "128",
-   "assists": "71",
+   "gamesPlayed": "174",
+   "goals": "129",
+   "assists": "72",
    "manOfTheMatch": "33",
    "ratingAve": "7.3",
    "prevGoals": "1",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-10T23:10:37.316Z"
+  "fetchedAt": "2026-12-10T23:20:40.387Z"
  }
 }
