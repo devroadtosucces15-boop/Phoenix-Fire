@@ -31,17 +31,17 @@
   },
   {
    "kind": "clip",
-   "id": "AmericanFantasticClipzKAPOW-eXILhTXMPj-Cisxr",
-   "title": "5",
-   "secs": 5,
-   "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b3173f17-c0bb-4312-bd3f-e00a90108d4b/landscape/thumb/thumb-0000000000-1280x720.jpg"
-  },
-  {
-   "kind": "clip",
    "id": "AbstruseHardRavenYouDontSay-EfetNhenD7zVAF1l",
    "title": "6",
    "secs": 5,
    "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/3ec87dbe-2c4f-43b6-8890-43e6852bc5a2/landscape/thumb/thumb-0000000000-1280x720.jpg"
+  },
+  {
+   "kind": "clip",
+   "id": "AmericanFantasticClipzKAPOW-eXILhTXMPj-Cisxr",
+   "title": "5",
+   "secs": 5,
+   "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b3173f17-c0bb-4312-bd3f-e00a90108d4b/landscape/thumb/thumb-0000000000-1280x720.jpg"
   },
   {
    "kind": "clip",
@@ -56,41 +56,6 @@
    "title": "1",
    "secs": 5,
    "thumb": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8eb291ef-0b15-4269-9992-114fd644c7c9/landscape/thumb/thumb-0000000000-1280x720.jpg"
-  },
-  {
-   "kind": "video",
-   "id": "2953190154",
-   "title": "Phoenix Fire",
-   "secs": 4938,
-   "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3fi1amfgojobc/c8019364a080f4556abc_phoenixfirefc_319668345701_1796762758//thumb/thumb0-480x272.jpg"
-  },
-  {
-   "kind": "video",
-   "id": "2952263615",
-   "title": "Phoenix Fire",
-   "secs": 5372,
-   "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3fi1amfgojobc/a7beafebac9bddb0c700_phoenixfirefc_319527216359_1796675184//thumb/thumb0-480x272.jpg"
-  },
-  {
-   "kind": "video",
-   "id": "2950348099",
-   "title": "Phoenix Fire",
-   "secs": 6991,
-   "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3fi1amfgojobc/4c96c5cfd9e878e57e6d_phoenixfirefc_319628453861_1796503532//thumb/thumb0-480x272.jpg"
-  },
-  {
-   "kind": "video",
-   "id": "2949264440",
-   "title": "Phoenix Fire - Test",
-   "secs": 14180,
-   "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3fi1amfgojobc/2e530c67ab792a14f717_phoenixfirefc_319674901734_1796420652//thumb/thumb0-480x272.jpg"
-  },
-  {
-   "kind": "video",
-   "id": "2948240135",
-   "title": "Phoenix Fire - Test",
-   "secs": 5815,
-   "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3fi1amfgojobc/618355dc79f943da20b1_phoenixfirefc_319659970662_1796326920//thumb/thumb0-480x272.jpg"
   }
  ]
 }
