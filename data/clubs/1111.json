@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-10T20:40:55.666Z",
+ "fetchedAt": "2026-12-10T20:50:43.123Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1902,7 +1902,7 @@
   {
    "name": "rubNiyo",
    "proPos": "25",
-   "gamesPlayed": "123",
+   "gamesPlayed": "124",
    "goals": "85",
    "assists": "35",
    "manOfTheMatch": "14",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-10T20:40:55.666Z"
+  "fetchedAt": "2026-12-10T20:50:43.123Z"
  }
 }
