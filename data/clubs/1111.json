@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-10T16:10:40.084Z",
+ "fetchedAt": "2026-12-10T16:20:41.942Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1979,12 +1979,12 @@
   {
    "name": "MV33xChris",
    "proPos": "25",
-   "gamesPlayed": "293",
+   "gamesPlayed": "294",
    "goals": "220",
-   "assists": "142",
+   "assists": "143",
    "manOfTheMatch": "48",
    "ratingAve": "7.7",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -2056,7 +2056,7 @@
   {
    "name": "Cash711Money",
    "proPos": "5",
-   "gamesPlayed": "12",
+   "gamesPlayed": "13",
    "goals": "1",
    "assists": "2",
    "manOfTheMatch": "0",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-10T16:10:40.084Z"
+  "fetchedAt": "2026-12-10T16:20:41.942Z"
  }
 }
