@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-10T22:50:39.002Z",
+ "fetchedAt": "2026-12-10T23:00:41.122Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -691,42 +691,6 @@
    "prevGoals9": "0",
    "prevGoals10": "0",
    "favoritePosition": "forward"
-  },
-  {
-   "name": "Usman4518",
-   "gamesPlayed": "10",
-   "winRate": "100",
-   "goals": "0",
-   "assists": "0",
-   "cleanSheetsDef": "2",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "0",
-   "passesMade": "147",
-   "passSuccessRate": "90",
-   "ratingAve": "7.4",
-   "tacklesMade": "9",
-   "tackleSuccessRate": "56",
-   "proName": "Lil Uzi",
-   "proPos": "14",
-   "proStyle": "0",
-   "proHeight": "179",
-   "proNationality": "0",
-   "proOverall": "87",
-   "proOverallStr": "87",
-   "manOfTheMatch": "1",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "midfielder"
   },
   {
    "name": "Andywcx",
@@ -1450,7 +1414,7 @@
   }
  ],
  "positionCount": {
-  "midfielder": 7,
+  "midfielder": 6,
   "goalkeeper": 6,
   "forward": 13,
   "defender": 11
@@ -1546,14 +1510,14 @@
   },
   {
    "name": "Dimantu_",
-   "proPos": "14",
-   "gamesPlayed": "231",
-   "goals": "148",
-   "assists": "104",
-   "manOfTheMatch": "39",
+   "proPos": "25",
+   "gamesPlayed": "232",
+   "goals": "152",
+   "assists": "105",
+   "manOfTheMatch": "40",
    "ratingAve": "7.6",
-   "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "prevGoals": "4",
+   "favoritePosition": "forward"
   },
   {
    "name": "Hargravee123",
@@ -1653,17 +1617,6 @@
    "ratingAve": "7.6",
    "prevGoals": "0",
    "favoritePosition": "forward"
-  },
-  {
-   "name": "Usman4518",
-   "proPos": "5",
-   "gamesPlayed": "425",
-   "goals": "333",
-   "assists": "365",
-   "manOfTheMatch": "84",
-   "ratingAve": "7.5",
-   "prevGoals": "1",
-   "favoritePosition": "defender"
   },
   {
    "name": "Andywcx",
@@ -1800,9 +1753,9 @@
   {
    "name": "Glekke-93",
    "proPos": "25",
-   "gamesPlayed": "172",
-   "goals": "127",
-   "assists": "70",
+   "gamesPlayed": "173",
+   "goals": "128",
+   "assists": "71",
    "manOfTheMatch": "33",
    "ratingAve": "7.3",
    "prevGoals": "1",
@@ -1893,6 +1846,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-10T22:50:39.002Z"
+  "fetchedAt": "2026-12-10T23:00:41.122Z"
  }
 }
