@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-10T21:50:44.231Z",
+ "fetchedAt": "2026-12-10T22:00:42.693Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2111,12 +2111,12 @@
   {
    "name": "GoldenFrize",
    "proPos": "25",
-   "gamesPlayed": "228",
-   "goals": "238",
+   "gamesPlayed": "229",
+   "goals": "241",
    "assists": "173",
    "manOfTheMatch": "38",
    "ratingAve": "7.8",
-   "prevGoals": "0",
+   "prevGoals": "3",
    "favoritePosition": "forward"
   },
   {
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-10T21:50:44.231Z"
+  "fetchedAt": "2026-12-10T22:00:42.693Z"
  }
 }
