@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-11T21:40:39.869Z",
+ "fetchedAt": "2026-12-11T21:50:52.145Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2353,7 +2353,7 @@
   {
    "name": "Two_K_Two",
    "proPos": "5",
-   "gamesPlayed": "113",
+   "gamesPlayed": "114",
    "goals": "8",
    "assists": "12",
    "manOfTheMatch": "4",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-11T21:40:39.869Z"
+  "fetchedAt": "2026-12-11T21:50:52.145Z"
  }
 }
