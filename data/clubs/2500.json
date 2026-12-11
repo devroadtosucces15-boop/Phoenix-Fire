@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-11T23:40:40.416Z",
+ "fetchedAt": "2026-12-11T23:50:42.576Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1805,14 +1805,14 @@
   },
   {
    "name": "HristoNL",
-   "proPos": "5",
-   "gamesPlayed": "342",
-   "goals": "190",
-   "assists": "260",
+   "proPos": "14",
+   "gamesPlayed": "343",
+   "goals": "193",
+   "assists": "262",
    "manOfTheMatch": "13",
    "ratingAve": "7.2",
-   "prevGoals": "0",
-   "favoritePosition": "defender"
+   "prevGoals": "3",
+   "favoritePosition": "midfielder"
   },
   {
    "name": "schivera",

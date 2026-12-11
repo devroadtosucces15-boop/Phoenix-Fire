@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-11T23:40:40.416Z",
+ "fetchedAt": "2026-12-11T23:50:42.576Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1372,14 +1372,14 @@
   },
   {
    "name": "rubNiyo",
-   "proPos": "5",
-   "gamesPlayed": "126",
-   "goals": "85",
-   "assists": "35",
-   "manOfTheMatch": "14",
+   "proPos": "25",
+   "gamesPlayed": "127",
+   "goals": "86",
+   "assists": "37",
+   "manOfTheMatch": "15",
    "ratingAve": "7.7",
-   "prevGoals": "0",
-   "favoritePosition": "defender"
+   "prevGoals": "1",
+   "favoritePosition": "forward"
   },
   {
    "name": "OH-912",
@@ -1548,14 +1548,14 @@
   },
   {
    "name": "HristoNL",
-   "proPos": "5",
-   "gamesPlayed": "342",
-   "goals": "190",
-   "assists": "260",
+   "proPos": "14",
+   "gamesPlayed": "343",
+   "goals": "193",
+   "assists": "262",
    "manOfTheMatch": "13",
    "ratingAve": "7.2",
-   "prevGoals": "0",
-   "favoritePosition": "defender"
+   "prevGoals": "3",
+   "favoritePosition": "midfielder"
   },
   {
    "name": "schivera",
@@ -1752,6 +1752,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-11T23:40:40.416Z"
+  "fetchedAt": "2026-12-11T23:50:42.576Z"
  }
 }
