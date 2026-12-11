@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-11T22:00:41.024Z",
+ "fetchedAt": "2026-12-11T22:10:45.695Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1978,14 +1978,14 @@
   },
   {
    "name": "MV33xChris",
-   "proPos": "5",
-   "gamesPlayed": "310",
+   "proPos": "0",
+   "gamesPlayed": "311",
    "goals": "233",
    "assists": "154",
    "manOfTheMatch": "50",
    "ratingAve": "7.7",
    "prevGoals": "0",
-   "favoritePosition": "defender"
+   "favoritePosition": "goalkeeper"
   },
   {
    "name": "Ibekayne",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-11T22:00:41.024Z"
+  "fetchedAt": "2026-12-11T22:10:45.695Z"
  }
 }
