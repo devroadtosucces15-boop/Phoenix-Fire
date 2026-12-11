@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-11T13:00:45.378Z",
+ "fetchedAt": "2026-12-11T13:10:41.164Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1478,9 +1478,9 @@
   {
    "name": "MV33xChris",
    "proPos": "25",
-   "gamesPlayed": "297",
-   "goals": "225",
-   "assists": "147",
+   "gamesPlayed": "298",
+   "goals": "227",
+   "assists": "148",
    "manOfTheMatch": "49",
    "ratingAve": "7.7",
    "prevGoals": "2",
@@ -1687,10 +1687,10 @@
   {
    "name": "Traperosky",
    "proPos": "14",
-   "gamesPlayed": "69",
+   "gamesPlayed": "70",
    "goals": "6",
    "assists": "9",
-   "manOfTheMatch": "4",
+   "manOfTheMatch": "5",
    "ratingAve": "7.3",
    "prevGoals": "0",
    "favoritePosition": "midfielder"
@@ -1846,6 +1846,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-11T13:00:45.378Z"
+  "fetchedAt": "2026-12-11T13:10:41.164Z"
  }
 }
