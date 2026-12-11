@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-11T15:40:41.149Z",
+ "fetchedAt": "2026-12-11T15:50:47.695Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2045,12 +2045,12 @@
   {
    "name": "Dimantu_",
    "proPos": "14",
-   "gamesPlayed": "240",
-   "goals": "152",
+   "gamesPlayed": "241",
+   "goals": "153",
    "assists": "108",
    "manOfTheMatch": "40",
    "ratingAve": "7.6",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "midfielder"
   },
   {
@@ -2165,14 +2165,14 @@
   },
   {
    "name": "MejMech",
-   "proPos": "14",
-   "gamesPlayed": "992",
-   "goals": "800",
-   "assists": "821",
-   "manOfTheMatch": "170",
+   "proPos": "5",
+   "gamesPlayed": "995",
+   "goals": "801",
+   "assists": "823",
+   "manOfTheMatch": "171",
    "ratingAve": "7.3",
-   "prevGoals": "1",
-   "favoritePosition": "midfielder"
+   "prevGoals": "0",
+   "favoritePosition": "defender"
   },
   {
    "name": "Lucus1997",
@@ -2419,12 +2419,12 @@
   {
    "name": "Slug17-_-",
    "proPos": "25",
-   "gamesPlayed": "454",
-   "goals": "531",
-   "assists": "544",
-   "manOfTheMatch": "129",
+   "gamesPlayed": "455",
+   "goals": "533",
+   "assists": "545",
+   "manOfTheMatch": "130",
    "ratingAve": "8.5",
-   "prevGoals": "0",
+   "prevGoals": "2",
    "favoritePosition": "forward"
   },
   {
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-11T15:40:41.149Z"
+  "fetchedAt": "2026-12-11T15:50:47.695Z"
  }
 }
