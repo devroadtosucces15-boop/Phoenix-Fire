@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-11T17:50:45.819Z",
+ "fetchedAt": "2026-12-11T18:00:39.252Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1053,42 +1053,6 @@
    "favoritePosition": "midfielder"
   },
   {
-   "name": "Two_K_Two",
-   "gamesPlayed": "28",
-   "winRate": "92",
-   "goals": "0",
-   "assists": "0",
-   "cleanSheetsDef": "11",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "0",
-   "passesMade": "251",
-   "passSuccessRate": "86",
-   "ratingAve": "7.0",
-   "tacklesMade": "17",
-   "tackleSuccessRate": "51",
-   "proName": "S. Sansara",
-   "proPos": "5",
-   "proStyle": "0",
-   "proHeight": "196",
-   "proNationality": "40",
-   "proOverall": "86",
-   "proOverallStr": "86",
-   "manOfTheMatch": "0",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "defender"
-  },
-  {
    "name": "Glekke-93",
    "gamesPlayed": "20",
    "winRate": "100",
@@ -1381,7 +1345,7 @@
   "midfielder": 6,
   "goalkeeper": 6,
   "forward": 13,
-  "defender": 10
+  "defender": 9
  },
  "career": [
   {
@@ -1693,17 +1657,6 @@
    "favoritePosition": "midfielder"
   },
   {
-   "name": "Two_K_Two",
-   "proPos": "5",
-   "gamesPlayed": "107",
-   "goals": "8",
-   "assists": "12",
-   "manOfTheMatch": "3",
-   "ratingAve": "7.2",
-   "prevGoals": "0",
-   "favoritePosition": "defender"
-  },
-  {
    "name": "Glekke-93",
    "proPos": "25",
    "gamesPlayed": "176",
@@ -1799,6 +1752,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-11T17:50:45.819Z"
+  "fetchedAt": "2026-12-11T18:00:39.252Z"
  }
 }
