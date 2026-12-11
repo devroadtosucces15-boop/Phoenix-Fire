@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-11T13:20:42.337Z",
+ "fetchedAt": "2026-12-11T13:30:45.670Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1978,14 +1978,14 @@
   },
   {
    "name": "MV33xChris",
-   "proPos": "25",
-   "gamesPlayed": "298",
+   "proPos": "0",
+   "gamesPlayed": "299",
    "goals": "227",
    "assists": "148",
    "manOfTheMatch": "49",
    "ratingAve": "7.7",
-   "prevGoals": "2",
-   "favoritePosition": "forward"
+   "prevGoals": "0",
+   "favoritePosition": "goalkeeper"
   },
   {
    "name": "Ibekayne",
@@ -2121,14 +2121,14 @@
   },
   {
    "name": "Ana Montana8022",
-   "proPos": "25",
-   "gamesPlayed": "133",
+   "proPos": "14",
+   "gamesPlayed": "134",
    "goals": "67",
    "assists": "73",
    "manOfTheMatch": "6",
    "ratingAve": "7.3",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "JBaIIard",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-11T13:20:42.337Z"
+  "fetchedAt": "2026-12-11T13:30:45.670Z"
  }
 }
