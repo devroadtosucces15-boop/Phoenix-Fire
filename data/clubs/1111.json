@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-11T16:00:41.207Z",
+ "fetchedAt": "2026-12-11T16:10:45.735Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1979,9 +1979,9 @@
   {
    "name": "MV33xChris",
    "proPos": "25",
-   "gamesPlayed": "302",
-   "goals": "230",
-   "assists": "149",
+   "gamesPlayed": "303",
+   "goals": "232",
+   "assists": "151",
    "manOfTheMatch": "50",
    "ratingAve": "7.7",
    "prevGoals": "2",
@@ -1990,9 +1990,9 @@
   {
    "name": "Ibekayne",
    "proPos": "5",
-   "gamesPlayed": "108",
+   "gamesPlayed": "109",
    "goals": "1",
-   "assists": "0",
+   "assists": "2",
    "manOfTheMatch": "2",
    "ratingAve": "7.2",
    "prevGoals": "0",
@@ -2045,9 +2045,9 @@
   {
    "name": "Dimantu_",
    "proPos": "14",
-   "gamesPlayed": "242",
+   "gamesPlayed": "243",
    "goals": "153",
-   "assists": "109",
+   "assists": "111",
    "manOfTheMatch": "40",
    "ratingAve": "7.6",
    "prevGoals": "0",
@@ -2166,9 +2166,9 @@
   {
    "name": "MejMech",
    "proPos": "5",
-   "gamesPlayed": "997",
-   "goals": "802",
-   "assists": "825",
+   "gamesPlayed": "1001",
+   "goals": "806",
+   "assists": "827",
    "manOfTheMatch": "171",
    "ratingAve": "7.3",
    "prevGoals": "0",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-11T16:00:41.207Z"
+  "fetchedAt": "2026-12-11T16:10:45.735Z"
  }
 }
