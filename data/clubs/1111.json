@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-12T21:40:47.836Z",
+ "fetchedAt": "2026-12-12T21:50:39.481Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1978,14 +1978,14 @@
   },
   {
    "name": "zouz94230",
-   "proPos": "5",
-   "gamesPlayed": "333",
-   "goals": "203",
-   "assists": "158",
+   "proPos": "25",
+   "gamesPlayed": "334",
+   "goals": "205",
+   "assists": "159",
    "manOfTheMatch": "47",
    "ratingAve": "7.5",
-   "prevGoals": "0",
-   "favoritePosition": "defender"
+   "prevGoals": "2",
+   "favoritePosition": "forward"
   },
   {
    "name": "MV33xChris",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-12T21:40:47.836Z"
+  "fetchedAt": "2026-12-12T21:50:39.481Z"
  }
 }
