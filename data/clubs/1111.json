@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-12T13:30:47.936Z",
+ "fetchedAt": "2026-12-12T13:40:40.619Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -576,42 +576,6 @@
    "prevGoals2": "0",
    "prevGoals3": "0",
    "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "forward"
-  },
-  {
-   "name": "itsjay030",
-   "gamesPlayed": "5",
-   "winRate": "100",
-   "goals": "1",
-   "assists": "2",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "33",
-   "passesMade": "101",
-   "passSuccessRate": "82",
-   "ratingAve": "7.7",
-   "tacklesMade": "5",
-   "tackleSuccessRate": "20",
-   "proName": "JAY",
-   "proPos": "25",
-   "proStyle": "0",
-   "proHeight": "170",
-   "proNationality": "34",
-   "proOverall": "83",
-   "proOverallStr": "83",
-   "manOfTheMatch": "0",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "1",
    "prevGoals5": "0",
    "prevGoals6": "0",
    "prevGoals7": "0",
@@ -1773,6 +1737,42 @@
    "prevGoals10": "0"
   },
   {
+   "name": "YUN-_-817",
+   "gamesPlayed": "0",
+   "favoritePosition": "",
+   "winRate": "0",
+   "goals": "0",
+   "assists": "0",
+   "cleanSheetsDef": "0",
+   "cleanSheetsGK": "0",
+   "shotSuccessRate": "0",
+   "passesMade": "0",
+   "passSuccessRate": "0",
+   "ratingAve": "0.0",
+   "tacklesMade": "0",
+   "tackleSuccessRate": "0",
+   "proName": "",
+   "proPos": "",
+   "proStyle": "",
+   "proHeight": "",
+   "proNationality": "",
+   "proOverall": "0",
+   "proOverallStr": "",
+   "manOfTheMatch": "0",
+   "redCards": "0",
+   "prevGoals": "0",
+   "prevGoals1": "0",
+   "prevGoals2": "0",
+   "prevGoals3": "0",
+   "prevGoals4": "0",
+   "prevGoals5": "0",
+   "prevGoals6": "0",
+   "prevGoals7": "0",
+   "prevGoals8": "0",
+   "prevGoals9": "0",
+   "prevGoals10": "0"
+  },
+  {
    "name": "Axhelousz",
    "gamesPlayed": "0",
    "favoritePosition": "",
@@ -1884,7 +1884,7 @@
  "positionCount": {
   "midfielder": 7,
   "goalkeeper": 2,
-  "forward": 16,
+  "forward": 15,
   "defender": 8
  },
  "career": [
@@ -2153,17 +2153,6 @@
    "favoritePosition": "goalkeeper"
   },
   {
-   "name": "itsjay030",
-   "proPos": "25",
-   "gamesPlayed": "44",
-   "goals": "12",
-   "assists": "5",
-   "manOfTheMatch": "1",
-   "ratingAve": "7.3",
-   "prevGoals": "0",
-   "favoritePosition": "forward"
-  },
-  {
    "name": "MejMech",
    "proPos": "14",
    "gamesPlayed": "1027",
@@ -2362,6 +2351,17 @@
    "favoritePosition": "defender"
   },
   {
+   "name": "YUN-_-817",
+   "proPos": "5",
+   "gamesPlayed": "359",
+   "goals": "104",
+   "assists": "124",
+   "manOfTheMatch": "55",
+   "ratingAve": "7.9",
+   "prevGoals": "0",
+   "favoritePosition": "defender"
+  },
+  {
    "name": "Glekke-93",
    "proPos": "25",
    "gamesPlayed": "176",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-12T13:30:47.936Z"
+  "fetchedAt": "2026-12-12T13:40:40.619Z"
  }
 }
