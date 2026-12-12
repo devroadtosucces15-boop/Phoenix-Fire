@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-12T23:10:42.263Z",
+ "fetchedAt": "2026-12-12T23:20:39.065Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1891,20 +1891,20 @@
   {
    "name": "kingmitch93",
    "proPos": "25",
-   "gamesPlayed": "256",
+   "gamesPlayed": "257",
    "goals": "43",
    "assists": "98",
    "manOfTheMatch": "32",
-   "ratingAve": "7.8",
+   "ratingAve": "7.7",
    "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
    "name": "rubNiyo",
    "proPos": "5",
-   "gamesPlayed": "142",
+   "gamesPlayed": "143",
    "goals": "104",
-   "assists": "48",
+   "assists": "49",
    "manOfTheMatch": "19",
    "ratingAve": "7.8",
    "prevGoals": "0",
@@ -1967,14 +1967,14 @@
   },
   {
    "name": "Bantu Vikng",
-   "proPos": "0",
-   "gamesPlayed": "64",
+   "proPos": "5",
+   "gamesPlayed": "65",
    "goals": "2",
    "assists": "3",
    "manOfTheMatch": "0",
    "ratingAve": "6.9",
    "prevGoals": "0",
-   "favoritePosition": "goalkeeper"
+   "favoritePosition": "defender"
   },
   {
    "name": "zouz94230",
@@ -2056,7 +2056,7 @@
   {
    "name": "Dimantu_",
    "proPos": "14",
-   "gamesPlayed": "271",
+   "gamesPlayed": "272",
    "goals": "156",
    "assists": "119",
    "manOfTheMatch": "43",
@@ -2110,14 +2110,14 @@
   },
   {
    "name": "zZ_zid",
-   "proPos": "5",
-   "gamesPlayed": "375",
+   "proPos": "14",
+   "gamesPlayed": "376",
    "goals": "365",
-   "assists": "386",
+   "assists": "388",
    "manOfTheMatch": "44",
    "ratingAve": "7.2",
    "prevGoals": "0",
-   "favoritePosition": "defender"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "Ana Montana8022",
@@ -2154,24 +2154,24 @@
   },
   {
    "name": "MejMech",
-   "proPos": "25",
-   "gamesPlayed": "1032",
+   "proPos": "14",
+   "gamesPlayed": "1033",
    "goals": "826",
    "assists": "846",
    "manOfTheMatch": "178",
    "ratingAve": "7.3",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "Lucus1997",
    "proPos": "25",
-   "gamesPlayed": "242",
-   "goals": "276",
+   "gamesPlayed": "243",
+   "goals": "280",
    "assists": "131",
-   "manOfTheMatch": "14",
+   "manOfTheMatch": "15",
    "ratingAve": "7.4",
-   "prevGoals": "1",
+   "prevGoals": "4",
    "favoritePosition": "forward"
   },
   {
@@ -2253,14 +2253,14 @@
   },
   {
    "name": "GUYR-1999",
-   "proPos": "14",
-   "gamesPlayed": "70",
+   "proPos": "5",
+   "gamesPlayed": "71",
    "goals": "10",
    "assists": "10",
    "manOfTheMatch": "5",
    "ratingAve": "7.8",
    "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "defender"
   },
   {
    "name": "SamESKO4",
@@ -2375,7 +2375,7 @@
   {
    "name": "EL-FEN0MENO1",
    "proPos": "0",
-   "gamesPlayed": "91",
+   "gamesPlayed": "92",
    "goals": "17",
    "assists": "20",
    "manOfTheMatch": "3",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-12T23:10:42.263Z"
+  "fetchedAt": "2026-12-12T23:20:39.065Z"
  }
 }
