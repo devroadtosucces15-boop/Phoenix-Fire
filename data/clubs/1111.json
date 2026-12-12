@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-12T13:50:45.889Z",
+ "fetchedAt": "2026-12-12T14:00:42.373Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -225,6 +225,42 @@
    "favoritePosition": "forward"
   },
   {
+   "name": "Bantu Vikng",
+   "gamesPlayed": "10",
+   "winRate": "70",
+   "goals": "0",
+   "assists": "2",
+   "cleanSheetsDef": "1",
+   "cleanSheetsGK": "0",
+   "shotSuccessRate": "0",
+   "passesMade": "162",
+   "passSuccessRate": "88",
+   "ratingAve": "7.7",
+   "tacklesMade": "12",
+   "tackleSuccessRate": "52",
+   "proName": "Vikng",
+   "proPos": "5",
+   "proStyle": "0",
+   "proHeight": "193",
+   "proNationality": "14",
+   "proOverall": "84",
+   "proOverallStr": "84",
+   "manOfTheMatch": "0",
+   "redCards": "0",
+   "prevGoals": "0",
+   "prevGoals1": "0",
+   "prevGoals2": "0",
+   "prevGoals3": "0",
+   "prevGoals4": "0",
+   "prevGoals5": "0",
+   "prevGoals6": "0",
+   "prevGoals7": "0",
+   "prevGoals8": "0",
+   "prevGoals9": "0",
+   "prevGoals10": "0",
+   "favoritePosition": "defender"
+  },
+  {
    "name": "zouz94230",
    "gamesPlayed": "16",
    "winRate": "93",
@@ -439,42 +475,6 @@
    "prevGoals9": "0",
    "prevGoals10": "0",
    "favoritePosition": "forward"
-  },
-  {
-   "name": "Hargravee123",
-   "gamesPlayed": "13",
-   "winRate": "92",
-   "goals": "0",
-   "assists": "1",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "0",
-   "passesMade": "143",
-   "passSuccessRate": "84",
-   "ratingAve": "7.4",
-   "tacklesMade": "18",
-   "tackleSuccessRate": "66",
-   "proName": "Greaves",
-   "proPos": "5",
-   "proStyle": "0",
-   "proHeight": "185",
-   "proNationality": "14",
-   "proOverall": "83",
-   "proOverallStr": "83",
-   "manOfTheMatch": "1",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "defender"
   },
   {
    "name": "Clutch_byrner_",
@@ -1966,6 +1966,17 @@
    "favoritePosition": "forward"
   },
   {
+   "name": "Bantu Vikng",
+   "proPos": "14",
+   "gamesPlayed": "58",
+   "goals": "2",
+   "assists": "3",
+   "manOfTheMatch": "0",
+   "ratingAve": "7.0",
+   "prevGoals": "0",
+   "favoritePosition": "midfielder"
+  },
+  {
    "name": "zouz94230",
    "proPos": "25",
    "gamesPlayed": "328",
@@ -2074,17 +2085,6 @@
    "ratingAve": "3.0",
    "prevGoals": "0",
    "favoritePosition": ""
-  },
-  {
-   "name": "Hargravee123",
-   "proPos": "5",
-   "gamesPlayed": "64",
-   "goals": "1",
-   "assists": "4",
-   "manOfTheMatch": "4",
-   "ratingAve": "7.4",
-   "prevGoals": "0",
-   "favoritePosition": "defender"
   },
   {
    "name": "Clutch_byrner_",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-12T13:50:45.889Z"
+  "fetchedAt": "2026-12-12T14:00:42.373Z"
  }
 }
