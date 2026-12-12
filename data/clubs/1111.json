@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-12T05:50:57.199Z",
+ "fetchedAt": "2026-12-12T06:00:39.757Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2320,7 +2320,7 @@
   {
    "name": "x_MrMike_x",
    "proPos": "25",
-   "gamesPlayed": "118",
+   "gamesPlayed": "119",
    "goals": "63",
    "assists": "45",
    "manOfTheMatch": "14",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-12T05:50:57.199Z"
+  "fetchedAt": "2026-12-12T06:00:39.757Z"
  }
 }
