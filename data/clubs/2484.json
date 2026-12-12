@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-12T01:00:46.850Z",
+ "fetchedAt": "2026-12-12T01:10:39.466Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -801,42 +801,6 @@
    "favoritePosition": "defender"
   },
   {
-   "name": "SamESKO4",
-   "gamesPlayed": "43",
-   "winRate": "88",
-   "goals": "35",
-   "assists": "34",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "3",
-   "shotSuccessRate": "47",
-   "passesMade": "496",
-   "passSuccessRate": "79",
-   "ratingAve": "7.6",
-   "tacklesMade": "29",
-   "tackleSuccessRate": "15",
-   "proName": "",
-   "proPos": "25",
-   "proStyle": "0",
-   "proHeight": "162",
-   "proNationality": "163",
-   "proOverall": "84",
-   "proOverallStr": "84",
-   "manOfTheMatch": "8",
-   "redCards": "3",
-   "prevGoals": "4",
-   "prevGoals1": "4",
-   "prevGoals2": "4",
-   "prevGoals3": "3",
-   "prevGoals4": "4",
-   "prevGoals5": "2",
-   "prevGoals6": "1",
-   "prevGoals7": "1",
-   "prevGoals8": "3",
-   "prevGoals9": "1",
-   "prevGoals10": "1",
-   "favoritePosition": "forward"
-  },
-  {
    "name": "Luna9500",
    "gamesPlayed": "3",
    "winRate": "100",
@@ -1344,7 +1308,7 @@
  "positionCount": {
   "midfielder": 6,
   "goalkeeper": 6,
-  "forward": 13,
+  "forward": 12,
   "defender": 9
  },
  "career": [
@@ -1580,17 +1544,6 @@
    "favoritePosition": "midfielder"
   },
   {
-   "name": "SamESKO4",
-   "proPos": "25",
-   "gamesPlayed": "288",
-   "goals": "280",
-   "assists": "236",
-   "manOfTheMatch": "91",
-   "ratingAve": "7.9",
-   "prevGoals": "0",
-   "favoritePosition": "forward"
-  },
-  {
    "name": "Luna9500",
    "proPos": "0",
    "gamesPlayed": "14",
@@ -1752,6 +1705,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-12T01:00:46.850Z"
+  "fetchedAt": "2026-12-12T01:10:39.466Z"
  }
 }
