@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-12T01:20:39.409Z",
+ "fetchedAt": "2026-12-12T01:30:39.674Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1902,9 +1902,9 @@
   {
    "name": "rubNiyo",
    "proPos": "25",
-   "gamesPlayed": "131",
-   "goals": "98",
-   "assists": "44",
+   "gamesPlayed": "132",
+   "goals": "99",
+   "assists": "45",
    "manOfTheMatch": "18",
    "ratingAve": "7.8",
    "prevGoals": "1",
@@ -1979,12 +1979,12 @@
   {
    "name": "MV33xChris",
    "proPos": "25",
-   "gamesPlayed": "316",
-   "goals": "242",
-   "assists": "157",
+   "gamesPlayed": "317",
+   "goals": "243",
+   "assists": "159",
    "manOfTheMatch": "51",
    "ratingAve": "7.7",
-   "prevGoals": "5",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2276,12 +2276,12 @@
   {
    "name": "SamESKO4",
    "proPos": "25",
-   "gamesPlayed": "288",
-   "goals": "280",
-   "assists": "236",
-   "manOfTheMatch": "91",
+   "gamesPlayed": "289",
+   "goals": "283",
+   "assists": "237",
+   "manOfTheMatch": "92",
    "ratingAve": "7.9",
-   "prevGoals": "0",
+   "prevGoals": "3",
    "favoritePosition": "forward"
   },
   {
@@ -2309,7 +2309,7 @@
   {
    "name": "Jaliens45",
    "proPos": "5",
-   "gamesPlayed": "170",
+   "gamesPlayed": "171",
    "goals": "19",
    "assists": "30",
    "manOfTheMatch": "14",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-12T01:20:39.409Z"
+  "fetchedAt": "2026-12-12T01:30:39.674Z"
  }
 }
