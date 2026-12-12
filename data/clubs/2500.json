@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-12T21:00:38.939Z",
+ "fetchedAt": "2026-12-12T21:10:38.630Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1495,12 +1495,12 @@
   {
    "name": "kingmitch93",
    "proPos": "25",
-   "gamesPlayed": "251",
+   "gamesPlayed": "252",
    "goals": "41",
-   "assists": "89",
+   "assists": "90",
    "manOfTheMatch": "30",
    "ratingAve": "7.7",
-   "prevGoals": "3",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -1693,7 +1693,7 @@
   {
    "name": "iTry_Clutxh",
    "proPos": "25",
-   "gamesPlayed": "112",
+   "gamesPlayed": "113",
    "goals": "65",
    "assists": "37",
    "manOfTheMatch": "13",
@@ -1759,9 +1759,9 @@
   {
    "name": "HristoNL",
    "proPos": "14",
-   "gamesPlayed": "353",
+   "gamesPlayed": "354",
    "goals": "201",
-   "assists": "281",
+   "assists": "282",
    "manOfTheMatch": "14",
    "ratingAve": "7.2",
    "prevGoals": "0",
@@ -1770,7 +1770,7 @@
   {
    "name": "schivera",
    "proPos": "5",
-   "gamesPlayed": "285",
+   "gamesPlayed": "286",
    "goals": "64",
    "assists": "55",
    "manOfTheMatch": "26",

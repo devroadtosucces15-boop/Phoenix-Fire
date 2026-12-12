@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-12T21:00:38.939Z",
+ "fetchedAt": "2026-12-12T21:10:38.630Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1891,18 +1891,18 @@
   {
    "name": "kingmitch93",
    "proPos": "25",
-   "gamesPlayed": "251",
+   "gamesPlayed": "252",
    "goals": "41",
-   "assists": "89",
+   "assists": "90",
    "manOfTheMatch": "30",
    "ratingAve": "7.7",
-   "prevGoals": "3",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
    "name": "rubNiyo",
    "proPos": "5",
-   "gamesPlayed": "137",
+   "gamesPlayed": "138",
    "goals": "103",
    "assists": "48",
    "manOfTheMatch": "19",
@@ -1968,11 +1968,11 @@
   {
    "name": "Bantu Vikng",
    "proPos": "0",
-   "gamesPlayed": "59",
+   "gamesPlayed": "60",
    "goals": "2",
    "assists": "3",
    "manOfTheMatch": "0",
-   "ratingAve": "7.0",
+   "ratingAve": "6.9",
    "prevGoals": "0",
    "favoritePosition": "goalkeeper"
   },
@@ -2056,7 +2056,7 @@
   {
    "name": "Dimantu_",
    "proPos": "14",
-   "gamesPlayed": "266",
+   "gamesPlayed": "267",
    "goals": "155",
    "assists": "119",
    "manOfTheMatch": "43",
@@ -2111,7 +2111,7 @@
   {
    "name": "zZ_zid",
    "proPos": "5",
-   "gamesPlayed": "370",
+   "gamesPlayed": "371",
    "goals": "364",
    "assists": "386",
    "manOfTheMatch": "44",
@@ -2166,8 +2166,8 @@
   {
    "name": "Lucus1997",
    "proPos": "25",
-   "gamesPlayed": "237",
-   "goals": "267",
+   "gamesPlayed": "238",
+   "goals": "269",
    "assists": "128",
    "manOfTheMatch": "14",
    "ratingAve": "7.3",
@@ -2342,7 +2342,7 @@
   {
    "name": "Two_K_Two",
    "proPos": "5",
-   "gamesPlayed": "115",
+   "gamesPlayed": "116",
    "goals": "8",
    "assists": "12",
    "manOfTheMatch": "4",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-12T21:00:38.939Z"
+  "fetchedAt": "2026-12-12T21:10:38.630Z"
  }
 }
