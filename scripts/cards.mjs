@@ -991,9 +991,9 @@ async function main() {
   let drawn = 0;
   try {
     for (const j of jobs) {
-      const html = j.html();
-      if (process.argv.includes('--html')) fs.writeFileSync(path.join(outDir, j.file.replace(/\.png$/, '.html')), html);
       try {
+        const html = j.html();
+        if (process.argv.includes('--html')) fs.writeFileSync(path.join(outDir, j.file.replace(/\.png$/, '.html')), html);
         const png = await chrome.shot(html, /^picture-/.test(j.file) ? POST.BOARD_W : W);
         if (/^(pitch|review)-/.test(j.file) && png.readUInt32BE(20) !== POST.H) console.log(`::warning title=Post picture size::${j.file} is ${png.readUInt32BE(16)}x${png.readUInt32BE(20)}, not ${/^picture-/.test(j.file) ? POST.BOARD_W : POST.W}x${POST.H}: content too long for the shared canvas`);
         fs.writeFileSync(path.join(outDir, j.file), png);

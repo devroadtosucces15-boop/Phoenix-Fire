@@ -8,6 +8,7 @@ import os from 'node:os';
 import path from 'node:path';
 
 const CANDIDATES = ['google-chrome', 'google-chrome-stable', 'chromium', 'chromium-browser', '/opt/pw-browsers/chromium-1194/chrome-linux/chrome'];
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 export function findChrome() {
   if (process.env.CHROME_BIN) return process.env.CHROME_BIN;
@@ -18,25 +19,53 @@ export function findChrome() {
   return null;
 }
 
-export async function launchChrome({ bin = findChrome(), timeout = 20000 } = {}) {
-  if (!bin) throw new Error('No Chrome or Chromium found (set CHROME_BIN)');
+async function pageTarget(port, timeout) {
+  const end = Date.now() + timeout;
+  while (Date.now() < end) {
+    try {
+      const list = await (await fetch(`http://127.0.0.1:${port}/json/list`, { signal: AbortSignal.timeout(3000) })).json();
+      const page = list.find((t) => t.type === 'page' && t.webSocketDebuggerUrl);
+      if (page) return page;
+    } catch { }
+    await sleep(250);
+  }
+  const page = await (await fetch(`http://127.0.0.1:${port}/json/new?about:blank`, { method: 'PUT', signal: AbortSignal.timeout(3000) })).json();
+  if (!page?.webSocketDebuggerUrl) throw new Error('Chrome opened no page to draw in');
+  return page;
+}
+
+async function launchOnce(bin, timeout) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'norex-cards-'));
-  const proc = spawn(bin, ['--headless=new', '--no-sandbox', '--disable-gpu', '--hide-scrollbars', '--mute-audio', '--no-first-run',
+  const proc = spawn(bin, ['--headless=new', '--no-sandbox', '--disable-gpu', '--disable-dev-shm-usage', '--hide-scrollbars', '--mute-audio', '--no-first-run',
     '--font-render-hinting=none', '--remote-debugging-port=0', `--user-data-dir=${dir}`, 'about:blank'], { stdio: ['ignore', 'ignore', 'pipe'] });
-  const wsUrl = await new Promise((resolve, reject) => {
-    let buf = '';
-    const t = setTimeout(() => reject(new Error('Chrome did not start')), timeout);
-    proc.stderr.on('data', (d) => {
-      buf += d;
-      const m = buf.match(/DevTools listening on (ws:\/\/\S+)/);
-      if (m) { clearTimeout(t); resolve(m[1]); }
+  const kill = async () => {
+    const exited = new Promise((r) => proc.once('exit', r));
+    proc.kill('SIGKILL');
+    await Promise.race([exited, sleep(3000)]);
+    try { fs.rmSync(dir, { recursive: true, force: true, maxRetries: 3 }); } catch { /* temp dir – the OS cleans it */ }
+  };
+  let ws;
+  const fail = async (e) => { try { ws?.close(); } catch { } await kill(); throw e; };
+  try {
+    const wsUrl = await new Promise((resolve, reject) => {
+      let buf = '';
+      const t = setTimeout(() => reject(new Error('Chrome did not start')), timeout);
+      proc.stderr.on('data', (d) => {
+        buf += d;
+        const m = buf.match(/DevTools listening on (ws:\/\/\S+)/);
+        if (m) { clearTimeout(t); resolve(m[1]); }
+      });
+      proc.on('error', (e) => { clearTimeout(t); reject(e); });
+      proc.on('exit', (code) => { clearTimeout(t); reject(new Error(`Chrome exited (${code})`)); });
     });
-    proc.on('exit', (code) => { clearTimeout(t); reject(new Error(`Chrome exited (${code})`)); });
-  });
-  const port = new URL(wsUrl).port;
-  const page = (await (await fetch(`http://127.0.0.1:${port}/json/list`)).json()).find((t) => t.type === 'page');
-  const ws = new WebSocket(page.webSocketDebuggerUrl);
-  await new Promise((resolve, reject) => { ws.onopen = resolve; ws.onerror = () => reject(new Error('DevTools connection failed')); });
+    const page = await pageTarget(new URL(wsUrl).port, 10000);
+    ws = new WebSocket(page.webSocketDebuggerUrl);
+    await new Promise((resolve, reject) => {
+      const t = setTimeout(() => reject(new Error('DevTools connection timed out')), 10000);
+      ws.onopen = () => { clearTimeout(t); resolve(); };
+      ws.onerror = () => { clearTimeout(t); reject(new Error('DevTools connection failed')); };
+    });
+  } catch (e) { await fail(e); }
   let seq = 0;
   const waiting = new Map();
   ws.onmessage = (e) => {
@@ -46,14 +75,18 @@ export async function launchChrome({ bin = findChrome(), timeout = 20000 } = {})
     waiting.delete(msg.id);
     if (msg.error) w.reject(new Error(msg.error.message)); else w.resolve(msg.result);
   };
-  const send = (method, params = {}) => new Promise((resolve, reject) => {
+  ws.onclose = () => { for (const w of waiting.values()) w.reject(new Error('DevTools connection closed')); waiting.clear(); };
+  const send = (method, params = {}, ms = 30000) => new Promise((resolve, reject) => {
     const id = ++seq;
-    waiting.set(id, { resolve, reject });
-    ws.send(JSON.stringify({ id, method, params }));
+    const t = setTimeout(() => { waiting.delete(id); reject(new Error(`${method} timed out`)); }, ms);
+    waiting.set(id, { resolve: (v) => { clearTimeout(t); resolve(v); }, reject: (e) => { clearTimeout(t); reject(e); } });
+    try { ws.send(JSON.stringify({ id, method, params })); } catch (e) { waiting.delete(id); clearTimeout(t); reject(e); }
   });
-  await send('Page.enable');
-  const { frameTree } = await send('Page.getFrameTree');
-  const frameId = frameTree.frame.id;
+  let frameId;
+  try {
+    await send('Page.enable');
+    frameId = (await send('Page.getFrameTree')).frameTree.frame.id;
+  } catch (e) { await fail(e); }
 
   // Renders `html` at `width` px wide and returns the PNG (height = the page's content height, or `height` if given).
   async function shot(html, width, height = null) {
@@ -71,10 +104,20 @@ export async function launchChrome({ bin = findChrome(), timeout = 20000 } = {})
 
   async function close() {
     try { ws.close(); } catch { /* already closed */ }
-    const exited = new Promise((r) => proc.once('exit', r));
-    proc.kill('SIGKILL');
-    await Promise.race([exited, new Promise((r) => setTimeout(r, 3000))]);
-    try { fs.rmSync(dir, { recursive: true, force: true, maxRetries: 3 }); } catch { /* temp dir – the OS cleans it */ }
+    await kill();
   }
   return { shot, close };
+}
+
+export async function launchChrome({ bin = findChrome(), timeout = 20000, attempts = 3 } = {}) {
+  if (!bin) throw new Error('No Chrome or Chromium found (set CHROME_BIN)');
+  let last;
+  for (let i = 1; i <= attempts; i++) {
+    try { return await launchOnce(bin, timeout); } catch (e) {
+      last = e;
+      console.log(`::warning title=Chrome start::attempt ${i}/${attempts} failed: ${e.message}`);
+      if (i < attempts) await sleep(2000 * i);
+    }
+  }
+  throw last;
 }
