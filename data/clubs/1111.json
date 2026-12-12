@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-12T22:40:40.684Z",
+ "fetchedAt": "2026-12-12T22:50:38.742Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1891,18 +1891,18 @@
   {
    "name": "kingmitch93",
    "proPos": "25",
-   "gamesPlayed": "255",
+   "gamesPlayed": "256",
    "goals": "43",
-   "assists": "97",
+   "assists": "98",
    "manOfTheMatch": "32",
    "ratingAve": "7.8",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
    "name": "rubNiyo",
    "proPos": "5",
-   "gamesPlayed": "141",
+   "gamesPlayed": "142",
    "goals": "104",
    "assists": "48",
    "manOfTheMatch": "19",
@@ -1968,7 +1968,7 @@
   {
    "name": "Bantu Vikng",
    "proPos": "0",
-   "gamesPlayed": "63",
+   "gamesPlayed": "64",
    "goals": "2",
    "assists": "3",
    "manOfTheMatch": "0",
@@ -2056,12 +2056,12 @@
   {
    "name": "Dimantu_",
    "proPos": "14",
-   "gamesPlayed": "270",
+   "gamesPlayed": "271",
    "goals": "156",
    "assists": "119",
    "manOfTheMatch": "43",
    "ratingAve": "7.6",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
@@ -2111,7 +2111,7 @@
   {
    "name": "zZ_zid",
    "proPos": "5",
-   "gamesPlayed": "374",
+   "gamesPlayed": "375",
    "goals": "365",
    "assists": "386",
    "manOfTheMatch": "44",
@@ -2166,12 +2166,12 @@
   {
    "name": "Lucus1997",
    "proPos": "25",
-   "gamesPlayed": "241",
-   "goals": "275",
+   "gamesPlayed": "242",
+   "goals": "276",
    "assists": "131",
    "manOfTheMatch": "14",
    "ratingAve": "7.4",
-   "prevGoals": "3",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2342,7 +2342,7 @@
   {
    "name": "Two_K_Two",
    "proPos": "5",
-   "gamesPlayed": "119",
+   "gamesPlayed": "120",
    "goals": "8",
    "assists": "12",
    "manOfTheMatch": "4",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-12T22:40:40.684Z"
+  "fetchedAt": "2026-12-12T22:50:38.742Z"
  }
 }
