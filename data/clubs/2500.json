@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-12T01:50:39.148Z",
+ "fetchedAt": "2026-12-12T02:00:39.824Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1806,8 +1806,8 @@
   {
    "name": "HristoNL",
    "proPos": "14",
-   "gamesPlayed": "349",
-   "goals": "199",
+   "gamesPlayed": "351",
+   "goals": "200",
    "assists": "279",
    "manOfTheMatch": "13",
    "ratingAve": "7.2",
