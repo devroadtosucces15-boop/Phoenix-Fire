@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-12T00:50:40.439Z",
+ "fetchedAt": "2026-12-12T01:00:46.850Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1902,12 +1902,12 @@
   {
    "name": "rubNiyo",
    "proPos": "25",
-   "gamesPlayed": "130",
-   "goals": "97",
-   "assists": "43",
+   "gamesPlayed": "131",
+   "goals": "98",
+   "assists": "44",
    "manOfTheMatch": "18",
    "ratingAve": "7.8",
-   "prevGoals": "2",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -1979,12 +1979,12 @@
   {
    "name": "MV33xChris",
    "proPos": "25",
-   "gamesPlayed": "315",
-   "goals": "237",
-   "assists": "156",
-   "manOfTheMatch": "50",
+   "gamesPlayed": "316",
+   "goals": "242",
+   "assists": "157",
+   "manOfTheMatch": "51",
    "ratingAve": "7.7",
-   "prevGoals": "2",
+   "prevGoals": "5",
    "favoritePosition": "forward"
   },
   {
@@ -2044,14 +2044,14 @@
   },
   {
    "name": "Dimantu_",
-   "proPos": "14",
-   "gamesPlayed": "254",
+   "proPos": "25",
+   "gamesPlayed": "255",
    "goals": "154",
    "assists": "119",
    "manOfTheMatch": "41",
    "ratingAve": "7.6",
    "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "forward"
   },
   {
    "name": "Cash711Money",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-12T00:50:40.439Z"
+  "fetchedAt": "2026-12-12T01:00:46.850Z"
  }
 }
