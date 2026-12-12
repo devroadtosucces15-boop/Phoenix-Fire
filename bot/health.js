@@ -56,7 +56,7 @@ async function crawlProgress(env) {
     const q = (sql, ...a) => env.DB.prepare(sql).bind(...a).first();
     const [cur, tot, day, last] = await Promise.all([
       q("SELECT value FROM meta WHERE key = 'crawl_cursor'"),
-      q('SELECT COUNT(*) AS n FROM club_index'),
+      q('SELECT MAX(rowid) AS n FROM club_index'),
       q('SELECT COUNT(*) AS n FROM club_index WHERE checked_at > ?', Date.now() - 864e5),
       q('SELECT MAX(checked_at) AS at FROM club_index'),
     ]);

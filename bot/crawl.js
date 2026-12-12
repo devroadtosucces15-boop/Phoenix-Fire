@@ -19,7 +19,7 @@ export async function crawlRoute(request, env) {
   if (request.method === 'GET') {
     const [cursor, total] = await Promise.all([
       one(env, "SELECT value FROM meta WHERE key = 'crawl_cursor'"),
-      one(env, 'SELECT COUNT(*) AS n FROM club_index'),
+      one(env, 'SELECT MAX(rowid) AS n FROM club_index'),
     ]);
     return json({ cursor: Number(cursor?.value) || 1, indexed: total?.n ?? 0 });
   }
