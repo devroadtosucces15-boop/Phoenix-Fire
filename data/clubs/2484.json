@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-12T01:40:41.418Z",
+ "fetchedAt": "2026-12-12T01:50:39.148Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1337,9 +1337,9 @@
   {
    "name": "rubNiyo",
    "proPos": "25",
-   "gamesPlayed": "132",
-   "goals": "99",
-   "assists": "45",
+   "gamesPlayed": "133",
+   "goals": "100",
+   "assists": "46",
    "manOfTheMatch": "18",
    "ratingAve": "7.8",
    "prevGoals": "1",
@@ -1370,12 +1370,12 @@
   {
    "name": "MV33xChris",
    "proPos": "25",
-   "gamesPlayed": "317",
+   "gamesPlayed": "318",
    "goals": "243",
-   "assists": "159",
+   "assists": "160",
    "manOfTheMatch": "51",
    "ratingAve": "7.7",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -1513,12 +1513,12 @@
   {
    "name": "HristoNL",
    "proPos": "14",
-   "gamesPlayed": "348",
+   "gamesPlayed": "349",
    "goals": "199",
-   "assists": "277",
+   "assists": "279",
    "manOfTheMatch": "13",
    "ratingAve": "7.2",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
@@ -1705,6 +1705,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-12T01:40:41.418Z"
+  "fetchedAt": "2026-12-12T01:50:39.148Z"
  }
 }
