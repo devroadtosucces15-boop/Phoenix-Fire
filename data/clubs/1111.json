@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-12T22:20:38.249Z",
+ "fetchedAt": "2026-12-12T22:30:43.137Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1891,23 +1891,23 @@
   {
    "name": "kingmitch93",
    "proPos": "25",
-   "gamesPlayed": "254",
-   "goals": "42",
-   "assists": "94",
-   "manOfTheMatch": "31",
-   "ratingAve": "7.7",
+   "gamesPlayed": "255",
+   "goals": "43",
+   "assists": "97",
+   "manOfTheMatch": "32",
+   "ratingAve": "7.8",
    "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
    "name": "rubNiyo",
    "proPos": "5",
-   "gamesPlayed": "140",
+   "gamesPlayed": "141",
    "goals": "104",
    "assists": "48",
    "manOfTheMatch": "19",
    "ratingAve": "7.8",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "defender"
   },
   {
@@ -1968,7 +1968,7 @@
   {
    "name": "Bantu Vikng",
    "proPos": "0",
-   "gamesPlayed": "62",
+   "gamesPlayed": "63",
    "goals": "2",
    "assists": "3",
    "manOfTheMatch": "0",
@@ -1979,12 +1979,12 @@
   {
    "name": "zouz94230",
    "proPos": "25",
-   "gamesPlayed": "335",
-   "goals": "205",
+   "gamesPlayed": "336",
+   "goals": "207",
    "assists": "160",
    "manOfTheMatch": "47",
    "ratingAve": "7.5",
-   "prevGoals": "0",
+   "prevGoals": "2",
    "favoritePosition": "forward"
   },
   {
@@ -2056,12 +2056,12 @@
   {
    "name": "Dimantu_",
    "proPos": "14",
-   "gamesPlayed": "269",
-   "goals": "155",
+   "gamesPlayed": "270",
+   "goals": "156",
    "assists": "119",
    "manOfTheMatch": "43",
    "ratingAve": "7.6",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "midfielder"
   },
   {
@@ -2111,7 +2111,7 @@
   {
    "name": "zZ_zid",
    "proPos": "5",
-   "gamesPlayed": "373",
+   "gamesPlayed": "374",
    "goals": "365",
    "assists": "386",
    "manOfTheMatch": "44",
@@ -2166,9 +2166,9 @@
   {
    "name": "Lucus1997",
    "proPos": "25",
-   "gamesPlayed": "240",
-   "goals": "272",
-   "assists": "130",
+   "gamesPlayed": "241",
+   "goals": "275",
+   "assists": "131",
    "manOfTheMatch": "14",
    "ratingAve": "7.4",
    "prevGoals": "3",
@@ -2342,7 +2342,7 @@
   {
    "name": "Two_K_Two",
    "proPos": "5",
-   "gamesPlayed": "118",
+   "gamesPlayed": "119",
    "goals": "8",
    "assists": "12",
    "manOfTheMatch": "4",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-12T22:20:38.249Z"
+  "fetchedAt": "2026-12-12T22:30:43.137Z"
  }
 }
