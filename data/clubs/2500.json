@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-12T11:30:39.079Z",
+ "fetchedAt": "2026-12-12T11:40:42.624Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1751,9 +1751,9 @@
   {
    "name": "Zorg7",
    "proPos": "25",
-   "gamesPlayed": "263",
-   "goals": "66",
-   "assists": "69",
+   "gamesPlayed": "264",
+   "goals": "68",
+   "assists": "72",
    "manOfTheMatch": "26",
    "ratingAve": "7.6",
    "prevGoals": "2",
