@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-12T20:10:41.576Z",
+ "fetchedAt": "2026-12-12T20:20:37.661Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -547,6 +547,42 @@
    "prevGoals9": "3",
    "prevGoals10": "2",
    "favoritePosition": "forward"
+  },
+  {
+   "name": "iTry_Clutxh",
+   "gamesPlayed": "14",
+   "winRate": "78",
+   "goals": "0",
+   "assists": "0",
+   "cleanSheetsDef": "3",
+   "cleanSheetsGK": "0",
+   "shotSuccessRate": "0",
+   "passesMade": "109",
+   "passSuccessRate": "83",
+   "ratingAve": "6.8",
+   "tacklesMade": "11",
+   "tackleSuccessRate": "31",
+   "proName": "c. nqa",
+   "proPos": "5",
+   "proStyle": "0",
+   "proHeight": "188",
+   "proNationality": "14",
+   "proOverall": "79",
+   "proOverallStr": "79",
+   "manOfTheMatch": "1",
+   "redCards": "0",
+   "prevGoals": "0",
+   "prevGoals1": "0",
+   "prevGoals2": "0",
+   "prevGoals3": "0",
+   "prevGoals4": "0",
+   "prevGoals5": "0",
+   "prevGoals6": "0",
+   "prevGoals7": "0",
+   "prevGoals8": "0",
+   "prevGoals9": "0",
+   "prevGoals10": "0",
+   "favoritePosition": "defender"
   },
   {
    "name": "CapoGroot",
@@ -1381,7 +1417,7 @@
   "midfielder": 6,
   "goalkeeper": 6,
   "forward": 12,
-  "defender": 11
+  "defender": 12
  },
  "career": [
   {
@@ -1535,6 +1571,17 @@
    "assists": "127",
    "manOfTheMatch": "14",
    "ratingAve": "7.3",
+   "prevGoals": "0",
+   "favoritePosition": "forward"
+  },
+  {
+   "name": "iTry_Clutxh",
+   "proPos": "25",
+   "gamesPlayed": "111",
+   "goals": "65",
+   "assists": "36",
+   "manOfTheMatch": "13",
+   "ratingAve": "7.4",
    "prevGoals": "0",
    "favoritePosition": "forward"
   },
@@ -1799,6 +1846,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-12T20:10:41.576Z"
+  "fetchedAt": "2026-12-12T20:20:37.661Z"
  }
 }
