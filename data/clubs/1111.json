@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-13T14:50:46.351Z",
+ "fetchedAt": "2026-12-13T15:00:40.392Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1957,12 +1957,12 @@
   {
    "name": "FakeMinato7",
    "proPos": "25",
-   "gamesPlayed": "446",
+   "gamesPlayed": "447",
    "goals": "223",
    "assists": "230",
    "manOfTheMatch": "50",
    "ratingAve": "7.1",
-   "prevGoals": "2",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -2166,10 +2166,10 @@
   {
    "name": "MejMech",
    "proPos": "14",
-   "gamesPlayed": "1044",
+   "gamesPlayed": "1045",
    "goals": "828",
-   "assists": "854",
-   "manOfTheMatch": "182",
+   "assists": "855",
+   "manOfTheMatch": "183",
    "ratingAve": "7.3",
    "prevGoals": "0",
    "favoritePosition": "midfielder"
@@ -2187,14 +2187,14 @@
   },
   {
    "name": "AliasX47",
-   "proPos": "25",
-   "gamesPlayed": "454",
+   "proPos": "14",
+   "gamesPlayed": "455",
    "goals": "547",
    "assists": "311",
    "manOfTheMatch": "55",
    "ratingAve": "7.7",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "CapoGroot",
@@ -2276,12 +2276,12 @@
   {
    "name": "SamESKO4",
    "proPos": "25",
-   "gamesPlayed": "345",
+   "gamesPlayed": "346",
    "goals": "331",
    "assists": "261",
    "manOfTheMatch": "99",
    "ratingAve": "7.7",
-   "prevGoals": "2",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-13T14:50:46.351Z"
+  "fetchedAt": "2026-12-13T15:00:40.392Z"
  }
 }
