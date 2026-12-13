@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-13T13:30:38.950Z",
+ "fetchedAt": "2026-12-13T13:40:42.965Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1957,11 +1957,11 @@
   {
    "name": "FakeMinato7",
    "proPos": "25",
-   "gamesPlayed": "423",
-   "goals": "198",
-   "assists": "214",
-   "manOfTheMatch": "44",
-   "ratingAve": "7.1",
+   "gamesPlayed": "427",
+   "goals": "202",
+   "assists": "217",
+   "manOfTheMatch": "46",
+   "ratingAve": "7.2",
    "prevGoals": "0",
    "favoritePosition": "forward"
   },
@@ -1979,12 +1979,12 @@
   {
    "name": "zouz94230",
    "proPos": "25",
-   "gamesPlayed": "344",
+   "gamesPlayed": "345",
    "goals": "219",
    "assists": "162",
    "manOfTheMatch": "49",
    "ratingAve": "7.5",
-   "prevGoals": "3",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -2111,7 +2111,7 @@
   {
    "name": "GoldenFrize",
    "proPos": "14",
-   "gamesPlayed": "235",
+   "gamesPlayed": "236",
    "goals": "243",
    "assists": "178",
    "manOfTheMatch": "39",
@@ -2276,9 +2276,9 @@
   {
    "name": "SamESKO4",
    "proPos": "25",
-   "gamesPlayed": "322",
-   "goals": "310",
-   "assists": "244",
+   "gamesPlayed": "326",
+   "goals": "314",
+   "assists": "246",
    "manOfTheMatch": "93",
    "ratingAve": "7.7",
    "prevGoals": "0",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-13T13:30:38.950Z"
+  "fetchedAt": "2026-12-13T13:40:42.965Z"
  }
 }
