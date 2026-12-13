@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-13T00:00:42.269Z",
+ "fetchedAt": "2026-12-13T00:10:41.702Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1341,6 +1341,42 @@
    "prevGoals10": "0"
   },
   {
+   "name": "Th3BadGones_USC_",
+   "gamesPlayed": "0",
+   "favoritePosition": "",
+   "winRate": "0",
+   "goals": "0",
+   "assists": "0",
+   "cleanSheetsDef": "0",
+   "cleanSheetsGK": "0",
+   "shotSuccessRate": "0",
+   "passesMade": "0",
+   "passSuccessRate": "0",
+   "ratingAve": "0.0",
+   "tacklesMade": "0",
+   "tackleSuccessRate": "0",
+   "proName": "",
+   "proPos": "",
+   "proStyle": "",
+   "proHeight": "",
+   "proNationality": "",
+   "proOverall": "0",
+   "proOverallStr": "",
+   "manOfTheMatch": "0",
+   "redCards": "0",
+   "prevGoals": "0",
+   "prevGoals1": "0",
+   "prevGoals2": "0",
+   "prevGoals3": "0",
+   "prevGoals4": "0",
+   "prevGoals5": "0",
+   "prevGoals6": "0",
+   "prevGoals7": "0",
+   "prevGoals8": "0",
+   "prevGoals9": "0",
+   "prevGoals10": "0"
+  },
+  {
    "name": "ImWizardJr",
    "gamesPlayed": "0",
    "favoritePosition": "",
@@ -1855,18 +1891,18 @@
   {
    "name": "kingmitch93",
    "proPos": "25",
-   "gamesPlayed": "258",
-   "goals": "43",
-   "assists": "99",
-   "manOfTheMatch": "32",
-   "ratingAve": "7.7",
-   "prevGoals": "0",
+   "gamesPlayed": "259",
+   "goals": "45",
+   "assists": "101",
+   "manOfTheMatch": "33",
+   "ratingAve": "7.8",
+   "prevGoals": "2",
    "favoritePosition": "forward"
   },
   {
    "name": "rubNiyo",
    "proPos": "14",
-   "gamesPlayed": "144",
+   "gamesPlayed": "145",
    "goals": "104",
    "assists": "49",
    "manOfTheMatch": "19",
@@ -1932,12 +1968,12 @@
   {
    "name": "Bantu Vikng",
    "proPos": "5",
-   "gamesPlayed": "66",
+   "gamesPlayed": "67",
    "goals": "3",
    "assists": "3",
    "manOfTheMatch": "0",
    "ratingAve": "6.9",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "defender"
   },
   {
@@ -1970,6 +2006,17 @@
    "assists": "2",
    "manOfTheMatch": "2",
    "ratingAve": "7.3",
+   "prevGoals": "0",
+   "favoritePosition": "defender"
+  },
+  {
+   "name": "Th3BadGones_USC_",
+   "proPos": "5",
+   "gamesPlayed": "228",
+   "goals": "84",
+   "assists": "62",
+   "manOfTheMatch": "29",
+   "ratingAve": "7.6",
    "prevGoals": "0",
    "favoritePosition": "defender"
   },
@@ -2020,9 +2067,9 @@
   {
    "name": "Dimantu_",
    "proPos": "14",
-   "gamesPlayed": "273",
+   "gamesPlayed": "274",
    "goals": "156",
-   "assists": "120",
+   "assists": "121",
    "manOfTheMatch": "43",
    "ratingAve": "7.6",
    "prevGoals": "0",
@@ -2130,8 +2177,8 @@
   {
    "name": "Lucus1997",
    "proPos": "25",
-   "gamesPlayed": "244",
-   "goals": "282",
+   "gamesPlayed": "245",
+   "goals": "284",
    "assists": "131",
    "manOfTheMatch": "16",
    "ratingAve": "7.4",
@@ -2218,12 +2265,12 @@
   {
    "name": "GUYR-1999",
    "proPos": "5",
-   "gamesPlayed": "72",
+   "gamesPlayed": "73",
    "goals": "11",
    "assists": "10",
    "manOfTheMatch": "5",
    "ratingAve": "7.8",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "defender"
   },
   {
@@ -2339,7 +2386,7 @@
   {
    "name": "EL-FEN0MENO1",
    "proPos": "0",
-   "gamesPlayed": "93",
+   "gamesPlayed": "94",
    "goals": "17",
    "assists": "20",
    "manOfTheMatch": "3",
@@ -2410,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-13T00:00:42.269Z"
+  "fetchedAt": "2026-12-13T00:10:41.702Z"
  }
 }
