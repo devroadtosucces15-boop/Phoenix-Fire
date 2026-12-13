@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-13T16:40:52.010Z",
+ "fetchedAt": "2026-12-13T16:50:41.847Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1957,9 +1957,9 @@
   {
    "name": "FakeMinato7",
    "proPos": "25",
-   "gamesPlayed": "452",
+   "gamesPlayed": "453",
    "goals": "228",
-   "assists": "235",
+   "assists": "236",
    "manOfTheMatch": "50",
    "ratingAve": "7.1",
    "prevGoals": "0",
@@ -2276,10 +2276,10 @@
   {
    "name": "SamESKO4",
    "proPos": "25",
-   "gamesPlayed": "357",
-   "goals": "342",
-   "assists": "272",
-   "manOfTheMatch": "105",
+   "gamesPlayed": "359",
+   "goals": "344",
+   "assists": "274",
+   "manOfTheMatch": "106",
    "ratingAve": "7.7",
    "prevGoals": "2",
    "favoritePosition": "forward"
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-13T16:40:52.010Z"
+  "fetchedAt": "2026-12-13T16:50:41.847Z"
  }
 }
