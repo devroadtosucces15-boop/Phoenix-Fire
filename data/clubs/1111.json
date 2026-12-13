@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-13T00:30:42.283Z",
+ "fetchedAt": "2026-12-13T00:40:41.682Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -28,7 +28,7 @@
    "kitThrdColor2": "7122142",
    "kitThrdColor3": "12762028",
    "kitThrdColor4": "12762028",
-   "dCustomKit": "3",
+   "dCustomKit": "0",
    "customKeeperKitId": "5026",
    "crestColor": "16495884",
    "crestAssetId": "99160802"
@@ -2122,12 +2122,12 @@
   {
    "name": "zZ_zid",
    "proPos": "14",
-   "gamesPlayed": "380",
+   "gamesPlayed": "381",
    "goals": "367",
-   "assists": "388",
+   "assists": "389",
    "manOfTheMatch": "44",
    "ratingAve": "7.2",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
@@ -2166,9 +2166,9 @@
   {
    "name": "MejMech",
    "proPos": "14",
-   "gamesPlayed": "1037",
+   "gamesPlayed": "1038",
    "goals": "826",
-   "assists": "849",
+   "assists": "850",
    "manOfTheMatch": "179",
    "ratingAve": "7.3",
    "prevGoals": "0",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-13T00:30:42.283Z"
+  "fetchedAt": "2026-12-13T00:40:41.682Z"
  }
 }
