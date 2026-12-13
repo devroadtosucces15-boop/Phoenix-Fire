@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-13T23:10:48.765Z",
+ "fetchedAt": "2026-12-13T23:20:45.635Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1089,42 +1089,6 @@
    "favoritePosition": "defender"
   },
   {
-   "name": "Glekke-93",
-   "gamesPlayed": "12",
-   "winRate": "91",
-   "goals": "0",
-   "assists": "0",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "7",
-   "shotSuccessRate": "0",
-   "passesMade": "38",
-   "passSuccessRate": "90",
-   "ratingAve": "6.3",
-   "tacklesMade": "0",
-   "tackleSuccessRate": "0",
-   "proName": "G. WantButCant",
-   "proPos": "0",
-   "proStyle": "0",
-   "proHeight": "194",
-   "proNationality": "7",
-   "proOverall": "95",
-   "proOverallStr": "95",
-   "manOfTheMatch": "0",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "goalkeeper"
-  },
-  {
    "name": "EL-FEN0MENO1",
    "gamesPlayed": "1",
    "winRate": "100",
@@ -1629,6 +1593,42 @@
    "prevGoals10": "0"
   },
   {
+   "name": "L o l i yey",
+   "gamesPlayed": "0",
+   "favoritePosition": "",
+   "winRate": "0",
+   "goals": "0",
+   "assists": "0",
+   "cleanSheetsDef": "0",
+   "cleanSheetsGK": "0",
+   "shotSuccessRate": "0",
+   "passesMade": "0",
+   "passSuccessRate": "0",
+   "ratingAve": "0.0",
+   "tacklesMade": "0",
+   "tackleSuccessRate": "0",
+   "proName": "",
+   "proPos": "",
+   "proStyle": "",
+   "proHeight": "",
+   "proNationality": "",
+   "proOverall": "0",
+   "proOverallStr": "",
+   "manOfTheMatch": "0",
+   "redCards": "0",
+   "prevGoals": "0",
+   "prevGoals1": "0",
+   "prevGoals2": "0",
+   "prevGoals3": "0",
+   "prevGoals4": "0",
+   "prevGoals5": "0",
+   "prevGoals6": "0",
+   "prevGoals7": "0",
+   "prevGoals8": "0",
+   "prevGoals9": "0",
+   "prevGoals10": "0"
+  },
+  {
    "name": "CapoGroot",
    "gamesPlayed": "0",
    "favoritePosition": "",
@@ -1883,7 +1883,7 @@
  ],
  "positionCount": {
   "midfielder": 7,
-  "goalkeeper": 2,
+  "goalkeeper": 1,
   "forward": 15,
   "defender": 8
  },
@@ -2175,6 +2175,17 @@
    "favoritePosition": "midfielder"
   },
   {
+   "name": "L o l i yey",
+   "proPos": "5",
+   "gamesPlayed": "117",
+   "goals": "63",
+   "assists": "33",
+   "manOfTheMatch": "27",
+   "ratingAve": "7.3",
+   "prevGoals": "3",
+   "favoritePosition": "defender"
+  },
+  {
    "name": "Lucus1997",
    "proPos": "25",
    "gamesPlayed": "246",
@@ -2373,17 +2384,6 @@
    "favoritePosition": "defender"
   },
   {
-   "name": "Glekke-93",
-   "proPos": "25",
-   "gamesPlayed": "176",
-   "goals": "132",
-   "assists": "75",
-   "manOfTheMatch": "34",
-   "ratingAve": "7.3",
-   "prevGoals": "1",
-   "favoritePosition": "forward"
-  },
-  {
    "name": "EL-FEN0MENO1",
    "proPos": "0",
    "gamesPlayed": "95",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-13T23:10:48.765Z"
+  "fetchedAt": "2026-12-13T23:20:45.635Z"
  }
 }
