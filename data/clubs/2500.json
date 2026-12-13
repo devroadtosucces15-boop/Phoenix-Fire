@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-13T22:00:48.234Z",
+ "fetchedAt": "2026-12-13T22:10:38.625Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1613,7 +1613,7 @@
   {
    "name": "lucheuts24",
    "proPos": "5",
-   "gamesPlayed": "95",
+   "gamesPlayed": "96",
    "goals": "34",
    "assists": "25",
    "manOfTheMatch": "10",
