@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-13T02:00:39.626Z",
+ "fetchedAt": "2026-12-13T02:10:36.993Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1577,12 +1577,12 @@
   {
    "name": "iTry_Clutxh",
    "proPos": "25",
-   "gamesPlayed": "117",
-   "goals": "65",
-   "assists": "37",
+   "gamesPlayed": "118",
+   "goals": "66",
+   "assists": "38",
    "manOfTheMatch": "13",
    "ratingAve": "7.4",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -1846,6 +1846,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-13T02:00:39.626Z"
+  "fetchedAt": "2026-12-13T02:10:36.993Z"
  }
 }
