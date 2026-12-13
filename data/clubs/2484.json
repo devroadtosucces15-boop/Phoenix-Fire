@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-13T23:40:50.476Z",
+ "fetchedAt": "2026-12-13T23:50:44.799Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1453,12 +1453,12 @@
   {
    "name": "MV33xChris",
    "proPos": "25",
-   "gamesPlayed": "327",
+   "gamesPlayed": "328",
    "goals": "247",
    "assists": "167",
    "manOfTheMatch": "53",
    "ratingAve": "7.7",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -1486,7 +1486,7 @@
   {
    "name": "Hargravee123",
    "proPos": "5",
-   "gamesPlayed": "69",
+   "gamesPlayed": "70",
    "goals": "1",
    "assists": "4",
    "manOfTheMatch": "4",
@@ -1651,7 +1651,7 @@
   {
    "name": "Traperosky",
    "proPos": "14",
-   "gamesPlayed": "103",
+   "gamesPlayed": "104",
    "goals": "8",
    "assists": "11",
    "manOfTheMatch": "7",
@@ -1799,6 +1799,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-13T23:40:50.476Z"
+  "fetchedAt": "2026-12-13T23:50:44.799Z"
  }
 }
