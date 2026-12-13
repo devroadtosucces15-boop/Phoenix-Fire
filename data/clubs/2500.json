@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-13T00:20:46.364Z",
+ "fetchedAt": "2026-12-13T00:30:42.283Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1495,12 +1495,12 @@
   {
    "name": "kingmitch93",
    "proPos": "25",
-   "gamesPlayed": "259",
+   "gamesPlayed": "260",
    "goals": "45",
    "assists": "101",
    "manOfTheMatch": "33",
-   "ratingAve": "7.8",
-   "prevGoals": "2",
+   "ratingAve": "7.7",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -1605,7 +1605,7 @@
   {
    "name": "Hargravee123",
    "proPos": "5",
-   "gamesPlayed": "66",
+   "gamesPlayed": "67",
    "goals": "1",
    "assists": "4",
    "manOfTheMatch": "4",
@@ -1759,7 +1759,7 @@
   {
    "name": "HristoNL",
    "proPos": "5",
-   "gamesPlayed": "361",
+   "gamesPlayed": "362",
    "goals": "202",
    "assists": "283",
    "manOfTheMatch": "14",
@@ -1770,7 +1770,7 @@
   {
    "name": "schivera",
    "proPos": "5",
-   "gamesPlayed": "293",
+   "gamesPlayed": "294",
    "goals": "64",
    "assists": "55",
    "manOfTheMatch": "26",
@@ -1858,7 +1858,7 @@
   {
    "name": "EL-FEN0MENO1",
    "proPos": "0",
-   "gamesPlayed": "94",
+   "gamesPlayed": "95",
    "goals": "17",
    "assists": "20",
    "manOfTheMatch": "3",
