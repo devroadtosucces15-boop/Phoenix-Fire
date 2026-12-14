@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-14T16:30:41.741Z",
+ "fetchedAt": "2026-12-14T16:40:41.676Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -619,6 +619,42 @@
    "prevGoals9": "0",
    "prevGoals10": "0",
    "favoritePosition": "goalkeeper"
+  },
+  {
+   "name": "Morpho Vs All",
+   "gamesPlayed": "3",
+   "winRate": "100",
+   "goals": "2",
+   "assists": "0",
+   "cleanSheetsDef": "0",
+   "cleanSheetsGK": "0",
+   "shotSuccessRate": "66",
+   "passesMade": "10",
+   "passSuccessRate": "66",
+   "ratingAve": "5.9",
+   "tacklesMade": "0",
+   "tackleSuccessRate": "0",
+   "proName": "Hamodyyy",
+   "proPos": "25",
+   "proStyle": "0",
+   "proHeight": "162",
+   "proNationality": "162",
+   "proOverall": "82",
+   "proOverallStr": "82",
+   "manOfTheMatch": "0",
+   "redCards": "0",
+   "prevGoals": "1",
+   "prevGoals1": "1",
+   "prevGoals2": "0",
+   "prevGoals3": "1",
+   "prevGoals4": "0",
+   "prevGoals5": "0",
+   "prevGoals6": "0",
+   "prevGoals7": "0",
+   "prevGoals8": "0",
+   "prevGoals9": "0",
+   "prevGoals10": "0",
+   "favoritePosition": "forward"
   },
   {
    "name": "c_solanu",
@@ -1488,7 +1524,7 @@
  "positionCount": {
   "midfielder": 6,
   "goalkeeper": 4,
-  "forward": 6,
+  "forward": 7,
   "defender": 0
  },
  "career": [
@@ -1909,6 +1945,17 @@
    "ratingAve": "6.2",
    "prevGoals": "0",
    "favoritePosition": "goalkeeper"
+  },
+  {
+   "name": "Morpho Vs All",
+   "proPos": "25",
+   "gamesPlayed": "509",
+   "goals": "254",
+   "assists": "224",
+   "manOfTheMatch": "58",
+   "ratingAve": "7.4",
+   "prevGoals": "0",
+   "favoritePosition": "forward"
   },
   {
    "name": "c_solanu",
