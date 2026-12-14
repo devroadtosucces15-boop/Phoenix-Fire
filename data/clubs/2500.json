@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-14T19:30:40.578Z",
+ "fetchedAt": "2026-12-14T19:40:49.842Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1948,14 +1948,14 @@
   },
   {
    "name": "Morpho Vs All",
-   "proPos": "25",
-   "gamesPlayed": "509",
+   "proPos": "14",
+   "gamesPlayed": "510",
    "goals": "254",
    "assists": "224",
    "manOfTheMatch": "58",
    "ratingAve": "7.4",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "c_solanu",
