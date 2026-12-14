@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-14T22:50:46.903Z",
+ "fetchedAt": "2026-12-14T23:00:39.725Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2232,7 +2232,7 @@
   {
    "name": "leo77romano",
    "proPos": "14",
-   "gamesPlayed": "196",
+   "gamesPlayed": "197",
    "goals": "42",
    "assists": "28",
    "manOfTheMatch": "8",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-14T22:50:46.903Z"
+  "fetchedAt": "2026-12-14T23:00:39.725Z"
  }
 }
