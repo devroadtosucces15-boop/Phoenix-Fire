@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-14T12:50:40.663Z",
+ "fetchedAt": "2026-12-14T13:00:44.789Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1703,14 +1703,14 @@
   },
   {
    "name": "Zorg7",
-   "proPos": "25",
-   "gamesPlayed": "266",
+   "proPos": "5",
+   "gamesPlayed": "267",
    "goals": "71",
    "assists": "73",
    "manOfTheMatch": "26",
    "ratingAve": "7.6",
-   "prevGoals": "2",
-   "favoritePosition": "forward"
+   "prevGoals": "0",
+   "favoritePosition": "defender"
   },
   {
    "name": "leo77romano",
@@ -1847,8 +1847,8 @@
   {
    "name": "Glekke-93",
    "proPos": "25",
-   "gamesPlayed": "176",
-   "goals": "132",
+   "gamesPlayed": "177",
+   "goals": "133",
    "assists": "75",
    "manOfTheMatch": "34",
    "ratingAve": "7.3",
