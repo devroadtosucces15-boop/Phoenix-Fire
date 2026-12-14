@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-14T23:10:41.961Z",
+ "fetchedAt": "2026-12-14T23:20:42.958Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1646,7 +1646,7 @@
   {
    "name": "leo77romano",
    "proPos": "14",
-   "gamesPlayed": "197",
+   "gamesPlayed": "198",
    "goals": "42",
    "assists": "28",
    "manOfTheMatch": "8",
@@ -1745,12 +1745,12 @@
   {
    "name": "Traperosky",
    "proPos": "25",
-   "gamesPlayed": "114",
+   "gamesPlayed": "115",
    "goals": "9",
    "assists": "12",
    "manOfTheMatch": "7",
    "ratingAve": "7.3",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -1893,6 +1893,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-14T23:10:41.961Z"
+  "fetchedAt": "2026-12-14T23:20:42.958Z"
  }
 }
