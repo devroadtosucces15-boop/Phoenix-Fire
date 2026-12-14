@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-14T22:40:51.443Z",
+ "fetchedAt": "2026-12-14T22:50:46.903Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2110,14 +2110,14 @@
   },
   {
    "name": "GoldenFrize",
-   "proPos": "14",
-   "gamesPlayed": "236",
-   "goals": "243",
+   "proPos": "25",
+   "gamesPlayed": "237",
+   "goals": "246",
    "assists": "178",
-   "manOfTheMatch": "39",
+   "manOfTheMatch": "40",
    "ratingAve": "7.8",
-   "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "prevGoals": "3",
+   "favoritePosition": "forward"
   },
   {
    "name": "zZ_zid",
@@ -2133,7 +2133,7 @@
   {
    "name": "Ana Montana8022",
    "proPos": "25",
-   "gamesPlayed": "149",
+   "gamesPlayed": "150",
    "goals": "71",
    "assists": "84",
    "manOfTheMatch": "7",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-14T22:40:51.443Z"
+  "fetchedAt": "2026-12-14T22:50:46.903Z"
  }
 }
