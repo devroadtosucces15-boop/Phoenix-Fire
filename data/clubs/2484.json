@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-14T20:50:40.401Z",
+ "fetchedAt": "2026-12-14T21:00:42.231Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1634,14 +1634,14 @@
   },
   {
    "name": "CapoGroot",
-   "proPos": "14",
-   "gamesPlayed": "56",
-   "goals": "5",
-   "assists": "8",
-   "manOfTheMatch": "4",
-   "ratingAve": "6.8",
-   "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "proPos": "25",
+   "gamesPlayed": "57",
+   "goals": "7",
+   "assists": "9",
+   "manOfTheMatch": "5",
+   "ratingAve": "6.9",
+   "prevGoals": "2",
+   "favoritePosition": "forward"
   },
   {
    "name": "leo77romano",
@@ -1657,12 +1657,12 @@
   {
    "name": "Voro2rt",
    "proPos": "25",
-   "gamesPlayed": "431",
-   "goals": "602",
+   "gamesPlayed": "432",
+   "goals": "605",
    "assists": "226",
-   "manOfTheMatch": "123",
+   "manOfTheMatch": "124",
    "ratingAve": "8.0",
-   "prevGoals": "2",
+   "prevGoals": "3",
    "favoritePosition": "forward"
   },
   {
@@ -1893,6 +1893,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-14T20:50:40.401Z"
+  "fetchedAt": "2026-12-14T21:00:42.231Z"
  }
 }
