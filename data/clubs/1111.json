@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-14T00:30:40.868Z",
+ "fetchedAt": "2026-12-14T00:40:40.092Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2320,10 +2320,10 @@
   {
    "name": "Jaliens45",
    "proPos": "5",
-   "gamesPlayed": "189",
+   "gamesPlayed": "190",
    "goals": "19",
-   "assists": "30",
-   "manOfTheMatch": "16",
+   "assists": "31",
+   "manOfTheMatch": "17",
    "ratingAve": "7.2",
    "prevGoals": "0",
    "favoritePosition": "defender"
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-14T00:30:40.868Z"
+  "fetchedAt": "2026-12-14T00:40:40.092Z"
  }
 }
