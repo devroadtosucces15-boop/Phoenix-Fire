@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-14T08:40:39.158Z",
+ "fetchedAt": "2026-12-14T08:50:44.683Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -547,6 +547,42 @@
    "prevGoals9": "0",
    "prevGoals10": "0",
    "favoritePosition": "midfielder"
+  },
+  {
+   "name": "Glekke-93",
+   "gamesPlayed": "1",
+   "winRate": "0",
+   "goals": "0",
+   "assists": "0",
+   "cleanSheetsDef": "0",
+   "cleanSheetsGK": "0",
+   "shotSuccessRate": "0",
+   "passesMade": "5",
+   "passSuccessRate": "83",
+   "ratingAve": "5.8",
+   "tacklesMade": "0",
+   "tackleSuccessRate": "0",
+   "proName": "G. WantButCant",
+   "proPos": "0",
+   "proStyle": "0",
+   "proHeight": "194",
+   "proNationality": "7",
+   "proOverall": "94",
+   "proOverallStr": "94",
+   "manOfTheMatch": "0",
+   "redCards": "0",
+   "prevGoals": "0",
+   "prevGoals1": "0",
+   "prevGoals2": "0",
+   "prevGoals3": "0",
+   "prevGoals4": "0",
+   "prevGoals5": "0",
+   "prevGoals6": "0",
+   "prevGoals7": "0",
+   "prevGoals8": "0",
+   "prevGoals9": "0",
+   "prevGoals10": "0",
+   "favoritePosition": "goalkeeper"
   },
   {
    "name": "-KRS-Tesoro-",
@@ -1451,7 +1487,7 @@
  ],
  "positionCount": {
   "midfielder": 6,
-  "goalkeeper": 3,
+  "goalkeeper": 4,
   "forward": 6,
   "defender": 0
  },
@@ -1807,6 +1843,17 @@
    "ratingAve": "0.0",
    "prevGoals": "0",
    "favoritePosition": ""
+  },
+  {
+   "name": "Glekke-93",
+   "proPos": "25",
+   "gamesPlayed": "176",
+   "goals": "132",
+   "assists": "75",
+   "manOfTheMatch": "34",
+   "ratingAve": "7.3",
+   "prevGoals": "1",
+   "favoritePosition": "forward"
   },
   {
    "name": "EL-FEN0MENO1",
