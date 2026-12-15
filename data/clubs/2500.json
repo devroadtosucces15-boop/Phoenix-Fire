@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-15T21:10:49.262Z",
+ "fetchedAt": "2026-12-15T21:20:42.622Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1773,11 +1773,11 @@
   {
    "name": "ImVietSoWhat",
    "proPos": "14",
-   "gamesPlayed": "6",
+   "gamesPlayed": "7",
    "goals": "0",
    "assists": "0",
    "manOfTheMatch": "0",
-   "ratingAve": "7.2",
+   "ratingAve": "7.3",
    "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
