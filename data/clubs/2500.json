@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-15T01:20:41.368Z",
+ "fetchedAt": "2026-12-15T01:30:40.575Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1594,11 +1594,11 @@
   {
    "name": "claudio__1996",
    "proPos": "25",
-   "gamesPlayed": "7",
+   "gamesPlayed": "8",
    "goals": "4",
    "assists": "11",
    "manOfTheMatch": "3",
-   "ratingAve": "8.2",
+   "ratingAve": "8.1",
    "prevGoals": "0",
    "favoritePosition": "forward"
   },
