@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-15T22:20:45.576Z",
+ "fetchedAt": "2026-12-15T22:30:52.099Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2012,11 +2012,11 @@
   {
    "name": "Th3BadGones_USC_",
    "proPos": "5",
-   "gamesPlayed": "230",
+   "gamesPlayed": "231",
    "goals": "84",
    "assists": "62",
    "manOfTheMatch": "29",
-   "ratingAve": "7.6",
+   "ratingAve": "7.5",
    "prevGoals": "0",
    "favoritePosition": "defender"
   },
@@ -2232,7 +2232,7 @@
   {
    "name": "leo77romano",
    "proPos": "25",
-   "gamesPlayed": "207",
+   "gamesPlayed": "208",
    "goals": "44",
    "assists": "29",
    "manOfTheMatch": "10",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-15T22:20:45.576Z"
+  "fetchedAt": "2026-12-15T22:30:52.099Z"
  }
 }
