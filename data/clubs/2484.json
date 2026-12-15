@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-15T17:40:53.870Z",
+ "fetchedAt": "2026-12-15T17:50:40.400Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -115,42 +115,6 @@
    "prevGoals9": "2",
    "prevGoals10": "4",
    "favoritePosition": "forward"
-  },
-  {
-   "name": "rubNiyo",
-   "gamesPlayed": "75",
-   "winRate": "77",
-   "goals": "28",
-   "assists": "14",
-   "cleanSheetsDef": "4",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "41",
-   "passesMade": "1009",
-   "passSuccessRate": "80",
-   "ratingAve": "7.7",
-   "tacklesMade": "96",
-   "tackleSuccessRate": "35",
-   "proName": "R de Grado",
-   "proPos": "14",
-   "proStyle": "0",
-   "proHeight": "183",
-   "proNationality": "45",
-   "proOverall": "81",
-   "proOverallStr": "81",
-   "manOfTheMatch": "4",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "0",
-   "prevGoals3": "1",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "2",
-   "prevGoals8": "1",
-   "prevGoals9": "1",
-   "prevGoals10": "1",
-   "favoritePosition": "midfielder"
   },
   {
    "name": "OH-912",
@@ -1414,7 +1378,7 @@
   }
  ],
  "positionCount": {
-  "midfielder": 7,
+  "midfielder": 6,
   "goalkeeper": 6,
   "forward": 12,
   "defender": 10
@@ -1441,17 +1405,6 @@
    "ratingAve": "4.5",
    "prevGoals": "0",
    "favoritePosition": "forward"
-  },
-  {
-   "name": "rubNiyo",
-   "proPos": "14",
-   "gamesPlayed": "150",
-   "goals": "104",
-   "assists": "49",
-   "manOfTheMatch": "19",
-   "ratingAve": "7.8",
-   "prevGoals": "0",
-   "favoritePosition": "midfielder"
   },
   {
    "name": "OH-912",
@@ -1846,6 +1799,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-15T17:40:53.870Z"
+  "fetchedAt": "2026-12-15T17:50:40.400Z"
  }
 }
