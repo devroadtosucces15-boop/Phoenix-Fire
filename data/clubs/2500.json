@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-15T02:00:49.123Z",
+ "fetchedAt": "2026-12-15T02:10:38.669Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1693,12 +1693,12 @@
   {
    "name": "iTry_Clutxh",
    "proPos": "25",
-   "gamesPlayed": "121",
+   "gamesPlayed": "122",
    "goals": "70",
-   "assists": "40",
+   "assists": "41",
    "manOfTheMatch": "13",
    "ratingAve": "7.4",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
