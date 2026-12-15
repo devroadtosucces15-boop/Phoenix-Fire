@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-15T17:50:40.400Z",
+ "fetchedAt": "2026-12-15T18:00:46.476Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1651,7 +1651,7 @@
   {
    "name": "Traperosky",
    "proPos": "25",
-   "gamesPlayed": "120",
+   "gamesPlayed": "121",
    "goals": "10",
    "assists": "14",
    "manOfTheMatch": "7",
@@ -1799,6 +1799,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-15T17:50:40.400Z"
+  "fetchedAt": "2026-12-15T18:00:46.476Z"
  }
 }
