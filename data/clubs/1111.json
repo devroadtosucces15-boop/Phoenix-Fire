@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-16T19:50:42.885Z",
+ "fetchedAt": "2026-12-16T20:00:45.862Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1866,7 +1866,7 @@
   {
    "name": "rubNiyo",
    "proPos": "14",
-   "gamesPlayed": "156",
+   "gamesPlayed": "157",
    "goals": "104",
    "assists": "50",
    "manOfTheMatch": "19",
@@ -2195,14 +2195,14 @@
   },
   {
    "name": "leo77romano",
-   "proPos": "25",
-   "gamesPlayed": "209",
+   "proPos": "14",
+   "gamesPlayed": "210",
    "goals": "45",
    "assists": "29",
    "manOfTheMatch": "10",
    "ratingAve": "7.2",
-   "prevGoals": "1",
-   "favoritePosition": "forward"
+   "prevGoals": "0",
+   "favoritePosition": "midfielder"
   },
   {
    "name": "LaPassionnn",
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-16T19:50:42.885Z"
+  "fetchedAt": "2026-12-16T20:00:45.862Z"
  }
 }
