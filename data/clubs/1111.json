@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-16T22:00:41.047Z",
+ "fetchedAt": "2026-12-16T22:10:45.073Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2242,14 +2242,14 @@
   },
   {
    "name": "leo77romano",
-   "proPos": "14",
-   "gamesPlayed": "215",
+   "proPos": "25",
+   "gamesPlayed": "216",
    "goals": "45",
    "assists": "29",
    "manOfTheMatch": "10",
    "ratingAve": "7.2",
    "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "forward"
   },
   {
    "name": "LaPassionnn",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-16T22:00:41.047Z"
+  "fetchedAt": "2026-12-16T22:10:45.073Z"
  }
 }
