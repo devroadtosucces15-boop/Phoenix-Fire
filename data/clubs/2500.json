@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-16T12:50:39.436Z",
+ "fetchedAt": "2026-12-16T13:00:51.194Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1883,12 +1883,12 @@
   {
    "name": "Glekke-93",
    "proPos": "25",
-   "gamesPlayed": "180",
+   "gamesPlayed": "181",
    "goals": "139",
    "assists": "78",
    "manOfTheMatch": "36",
    "ratingAve": "7.3",
-   "prevGoals": "3",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
