@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-16T21:10:39.208Z",
+ "fetchedAt": "2026-12-16T21:20:49.643Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1712,12 +1712,12 @@
   {
    "name": "HristoNL",
    "proPos": "14",
-   "gamesPlayed": "365",
+   "gamesPlayed": "366",
    "goals": "204",
-   "assists": "291",
+   "assists": "294",
    "manOfTheMatch": "14",
    "ratingAve": "7.2",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
@@ -1767,12 +1767,12 @@
   {
    "name": "ManiManolo88",
    "proPos": "14",
-   "gamesPlayed": "65",
+   "gamesPlayed": "66",
    "goals": "7",
    "assists": "5",
    "manOfTheMatch": "6",
    "ratingAve": "7.4",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {

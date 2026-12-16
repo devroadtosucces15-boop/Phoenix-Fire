@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-16T21:10:39.208Z",
+ "fetchedAt": "2026-12-16T21:20:49.643Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1843,6 +1843,42 @@
    "prevGoals8": "0",
    "prevGoals9": "0",
    "prevGoals10": "0"
+  },
+  {
+   "name": "SchwarzerStern1",
+   "gamesPlayed": "0",
+   "favoritePosition": "",
+   "winRate": "0",
+   "goals": "0",
+   "assists": "0",
+   "cleanSheetsDef": "0",
+   "cleanSheetsGK": "0",
+   "shotSuccessRate": "0",
+   "passesMade": "0",
+   "passSuccessRate": "0",
+   "ratingAve": "0.0",
+   "tacklesMade": "0",
+   "tackleSuccessRate": "0",
+   "proName": "",
+   "proPos": "",
+   "proStyle": "",
+   "proHeight": "",
+   "proNationality": "",
+   "proOverall": "0",
+   "proOverallStr": "",
+   "manOfTheMatch": "0",
+   "redCards": "0",
+   "prevGoals": "0",
+   "prevGoals1": "0",
+   "prevGoals2": "0",
+   "prevGoals3": "0",
+   "prevGoals4": "0",
+   "prevGoals5": "0",
+   "prevGoals6": "0",
+   "prevGoals7": "0",
+   "prevGoals8": "0",
+   "prevGoals9": "0",
+   "prevGoals10": "0"
   }
  ],
  "positionCount": {
@@ -1866,7 +1902,7 @@
   {
    "name": "rubNiyo",
    "proPos": "14",
-   "gamesPlayed": "160",
+   "gamesPlayed": "161",
    "goals": "104",
    "assists": "50",
    "manOfTheMatch": "21",
@@ -1954,12 +1990,12 @@
   {
    "name": "MV33xChris",
    "proPos": "25",
-   "gamesPlayed": "345",
-   "goals": "268",
+   "gamesPlayed": "346",
+   "goals": "269",
    "assists": "189",
    "manOfTheMatch": "59",
    "ratingAve": "7.7",
-   "prevGoals": "3",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2196,7 +2232,7 @@
   {
    "name": "leo77romano",
    "proPos": "14",
-   "gamesPlayed": "213",
+   "gamesPlayed": "214",
    "goals": "45",
    "assists": "29",
    "manOfTheMatch": "10",
@@ -2390,6 +2426,17 @@
    "ratingAve": "7.3",
    "prevGoals": "0",
    "favoritePosition": "midfielder"
+  },
+  {
+   "name": "SchwarzerStern1",
+   "proPos": "",
+   "gamesPlayed": "0",
+   "goals": "0",
+   "assists": "0",
+   "manOfTheMatch": "0",
+   "ratingAve": "0.0",
+   "prevGoals": "0",
+   "favoritePosition": ""
   }
  ],
  "leaderboard": {
@@ -2410,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-16T21:10:39.208Z"
+  "fetchedAt": "2026-12-16T21:20:49.643Z"
  }
 }

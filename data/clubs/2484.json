@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-16T21:10:39.208Z",
+ "fetchedAt": "2026-12-16T21:20:49.643Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1442,12 +1442,12 @@
   {
    "name": "MV33xChris",
    "proPos": "25",
-   "gamesPlayed": "345",
-   "goals": "268",
+   "gamesPlayed": "346",
+   "goals": "269",
    "assists": "189",
    "manOfTheMatch": "59",
    "ratingAve": "7.7",
-   "prevGoals": "3",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -1607,23 +1607,23 @@
   {
    "name": "HristoNL",
    "proPos": "14",
-   "gamesPlayed": "365",
+   "gamesPlayed": "366",
    "goals": "204",
-   "assists": "291",
+   "assists": "294",
    "manOfTheMatch": "14",
    "ratingAve": "7.2",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
    "name": "schivera",
    "proPos": "25",
-   "gamesPlayed": "297",
-   "goals": "68",
+   "gamesPlayed": "298",
+   "goals": "70",
    "assists": "57",
-   "manOfTheMatch": "26",
+   "manOfTheMatch": "27",
    "ratingAve": "7.3",
-   "prevGoals": "3",
+   "prevGoals": "2",
    "favoritePosition": "forward"
   },
   {
@@ -1651,7 +1651,7 @@
   {
    "name": "Traperosky",
    "proPos": "5",
-   "gamesPlayed": "138",
+   "gamesPlayed": "139",
    "goals": "10",
    "assists": "14",
    "manOfTheMatch": "8",
@@ -1673,7 +1673,7 @@
   {
    "name": "Bergkamp6317",
    "proPos": "5",
-   "gamesPlayed": "138",
+   "gamesPlayed": "139",
    "goals": "35",
    "assists": "26",
    "manOfTheMatch": "9",
@@ -1684,12 +1684,12 @@
   {
    "name": "ManiManolo88",
    "proPos": "14",
-   "gamesPlayed": "65",
+   "gamesPlayed": "66",
    "goals": "7",
    "assists": "5",
    "manOfTheMatch": "6",
    "ratingAve": "7.4",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
@@ -1799,6 +1799,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-16T21:10:39.208Z"
+  "fetchedAt": "2026-12-16T21:20:49.643Z"
  }
 }
