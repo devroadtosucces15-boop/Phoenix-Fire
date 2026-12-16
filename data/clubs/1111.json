@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-16T21:30:41.198Z",
+ "fetchedAt": "2026-12-16T21:40:49.751Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -981,42 +981,6 @@
    "favoritePosition": "defender"
   },
   {
-   "name": "Marlo7bk",
-   "gamesPlayed": "5",
-   "winRate": "80",
-   "goals": "1",
-   "assists": "4",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "50",
-   "passesMade": "80",
-   "passSuccessRate": "82",
-   "ratingAve": "7.9",
-   "tacklesMade": "6",
-   "tackleSuccessRate": "40",
-   "proName": "Marlo",
-   "proPos": "25",
-   "proStyle": "0",
-   "proHeight": "173",
-   "proNationality": "18",
-   "proOverall": "76",
-   "proOverallStr": "76",
-   "manOfTheMatch": "0",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "1",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "forward"
-  },
-  {
    "name": "EL-FEN0MENO1",
    "gamesPlayed": "1",
    "winRate": "100",
@@ -1414,6 +1378,42 @@
   },
   {
    "name": "GoldenFrize",
+   "gamesPlayed": "0",
+   "favoritePosition": "",
+   "winRate": "0",
+   "goals": "0",
+   "assists": "0",
+   "cleanSheetsDef": "0",
+   "cleanSheetsGK": "0",
+   "shotSuccessRate": "0",
+   "passesMade": "0",
+   "passSuccessRate": "0",
+   "ratingAve": "0.0",
+   "tacklesMade": "0",
+   "tackleSuccessRate": "0",
+   "proName": "",
+   "proPos": "",
+   "proStyle": "",
+   "proHeight": "",
+   "proNationality": "",
+   "proOverall": "0",
+   "proOverallStr": "",
+   "manOfTheMatch": "0",
+   "redCards": "0",
+   "prevGoals": "0",
+   "prevGoals1": "0",
+   "prevGoals2": "0",
+   "prevGoals3": "0",
+   "prevGoals4": "0",
+   "prevGoals5": "0",
+   "prevGoals6": "0",
+   "prevGoals7": "0",
+   "prevGoals8": "0",
+   "prevGoals9": "0",
+   "prevGoals10": "0"
+  },
+  {
+   "name": "I-RJM-96-",
    "gamesPlayed": "0",
    "favoritePosition": "",
    "winRate": "0",
@@ -1884,7 +1884,7 @@
  "positionCount": {
   "midfielder": 7,
   "goalkeeper": 1,
-  "forward": 14,
+  "forward": 13,
   "defender": 7
  },
  "career": [
@@ -1990,8 +1990,8 @@
   {
    "name": "MV33xChris",
    "proPos": "25",
-   "gamesPlayed": "346",
-   "goals": "269",
+   "gamesPlayed": "347",
+   "goals": "270",
    "assists": "189",
    "manOfTheMatch": "59",
    "ratingAve": "7.7",
@@ -2140,6 +2140,17 @@
    "ratingAve": "7.3",
    "prevGoals": "2",
    "favoritePosition": "forward"
+  },
+  {
+   "name": "I-RJM-96-",
+   "proPos": "5",
+   "gamesPlayed": "71",
+   "goals": "23",
+   "assists": "24",
+   "manOfTheMatch": "5",
+   "ratingAve": "7.4",
+   "prevGoals": "0",
+   "favoritePosition": "defender"
   },
   {
    "name": "JBaIIard",
@@ -2329,17 +2340,6 @@
    "favoritePosition": "defender"
   },
   {
-   "name": "Marlo7bk",
-   "proPos": "14",
-   "gamesPlayed": "107",
-   "goals": "62",
-   "assists": "53",
-   "manOfTheMatch": "11",
-   "ratingAve": "8.0",
-   "prevGoals": "1",
-   "favoritePosition": "midfielder"
-  },
-  {
    "name": "iSwZz13",
    "proPos": "25",
    "gamesPlayed": "8",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-16T21:30:41.198Z"
+  "fetchedAt": "2026-12-16T21:40:49.751Z"
  }
 }
