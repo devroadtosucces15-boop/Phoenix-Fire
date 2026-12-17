@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-17T20:20:39.610Z",
+ "fetchedAt": "2026-12-17T20:30:41.009Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1589,7 +1589,7 @@
   {
    "name": "OH-912",
    "proPos": "25",
-   "gamesPlayed": "48",
+   "gamesPlayed": "49",
    "goals": "18",
    "assists": "20",
    "manOfTheMatch": "1",
@@ -1787,9 +1787,9 @@
   {
    "name": "Zorg7",
    "proPos": "5",
-   "gamesPlayed": "277",
+   "gamesPlayed": "278",
    "goals": "72",
-   "assists": "73",
+   "assists": "74",
    "manOfTheMatch": "27",
    "ratingAve": "7.6",
    "prevGoals": "0",
@@ -1820,20 +1820,20 @@
   {
    "name": "ImVietSoWhat",
    "proPos": "14",
-   "gamesPlayed": "11",
+   "gamesPlayed": "12",
    "goals": "0",
    "assists": "0",
    "manOfTheMatch": "0",
-   "ratingAve": "7.2",
+   "ratingAve": "7.3",
    "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
    "name": "HristoNL",
    "proPos": "14",
-   "gamesPlayed": "371",
+   "gamesPlayed": "372",
    "goals": "206",
-   "assists": "305",
+   "assists": "307",
    "manOfTheMatch": "14",
    "ratingAve": "7.2",
    "prevGoals": "0",
@@ -1842,12 +1842,12 @@
   {
    "name": "schivera",
    "proPos": "25",
-   "gamesPlayed": "304",
+   "gamesPlayed": "305",
    "goals": "80",
    "assists": "61",
    "manOfTheMatch": "29",
    "ratingAve": "7.4",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -1908,7 +1908,7 @@
   {
    "name": "ManiManolo88",
    "proPos": "14",
-   "gamesPlayed": "71",
+   "gamesPlayed": "72",
    "goals": "7",
    "assists": "7",
    "manOfTheMatch": "7",
@@ -1940,14 +1940,14 @@
   },
   {
    "name": "Glekke-93",
-   "proPos": "25",
-   "gamesPlayed": "188",
+   "proPos": "0",
+   "gamesPlayed": "189",
    "goals": "143",
    "assists": "82",
    "manOfTheMatch": "37",
    "ratingAve": "7.3",
-   "prevGoals": "1",
-   "favoritePosition": "forward"
+   "prevGoals": "0",
+   "favoritePosition": "goalkeeper"
   },
   {
    "name": "-KRS-Tesoro-",
@@ -1985,7 +1985,7 @@
   {
    "name": "Kittie1486",
    "proPos": "0",
-   "gamesPlayed": "3",
+   "gamesPlayed": "4",
    "goals": "0",
    "assists": "0",
    "manOfTheMatch": "0",

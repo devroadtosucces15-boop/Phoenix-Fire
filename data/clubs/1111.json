@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-17T20:20:39.610Z",
+ "fetchedAt": "2026-12-17T20:30:41.009Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1913,7 +1913,7 @@
   {
    "name": "OH-912",
    "proPos": "25",
-   "gamesPlayed": "48",
+   "gamesPlayed": "49",
    "goals": "18",
    "assists": "20",
    "manOfTheMatch": "1",
@@ -1990,12 +1990,12 @@
   {
    "name": "MV33xChris",
    "proPos": "25",
-   "gamesPlayed": "352",
-   "goals": "278",
+   "gamesPlayed": "353",
+   "goals": "282",
    "assists": "193",
    "manOfTheMatch": "60",
    "ratingAve": "7.8",
-   "prevGoals": "0",
+   "prevGoals": "4",
    "favoritePosition": "forward"
   },
   {
@@ -2066,14 +2066,14 @@
   },
   {
    "name": "Dimantu_",
-   "proPos": "14",
-   "gamesPlayed": "280",
-   "goals": "159",
-   "assists": "127",
-   "manOfTheMatch": "45",
+   "proPos": "25",
+   "gamesPlayed": "281",
+   "goals": "160",
+   "assists": "130",
+   "manOfTheMatch": "46",
    "ratingAve": "7.6",
-   "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "prevGoals": "1",
+   "favoritePosition": "forward"
   },
   {
    "name": "Cash711Money",
@@ -2231,14 +2231,14 @@
   },
   {
    "name": "leo77romano",
-   "proPos": "25",
-   "gamesPlayed": "219",
+   "proPos": "14",
+   "gamesPlayed": "220",
    "goals": "47",
    "assists": "29",
    "manOfTheMatch": "10",
    "ratingAve": "7.2",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "LaPassionnn",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-17T20:20:39.610Z"
+  "fetchedAt": "2026-12-17T20:30:41.009Z"
  }
 }
