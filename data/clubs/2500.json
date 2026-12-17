@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-17T21:30:41.728Z",
+ "fetchedAt": "2026-12-17T21:40:41.263Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1589,12 +1589,12 @@
   {
    "name": "OH-912",
    "proPos": "25",
-   "gamesPlayed": "51",
+   "gamesPlayed": "52",
    "goals": "19",
    "assists": "20",
    "manOfTheMatch": "1",
    "ratingAve": "7.4",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -1787,7 +1787,7 @@
   {
    "name": "Zorg7",
    "proPos": "5",
-   "gamesPlayed": "281",
+   "gamesPlayed": "282",
    "goals": "72",
    "assists": "74",
    "manOfTheMatch": "27",
@@ -1820,20 +1820,20 @@
   {
    "name": "ImVietSoWhat",
    "proPos": "14",
-   "gamesPlayed": "15",
+   "gamesPlayed": "16",
    "goals": "0",
    "assists": "0",
    "manOfTheMatch": "1",
-   "ratingAve": "7.3",
+   "ratingAve": "7.2",
    "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
    "name": "HristoNL",
    "proPos": "14",
-   "gamesPlayed": "374",
+   "gamesPlayed": "375",
    "goals": "206",
-   "assists": "309",
+   "assists": "310",
    "manOfTheMatch": "14",
    "ratingAve": "7.2",
    "prevGoals": "0",
@@ -1842,9 +1842,9 @@
   {
    "name": "schivera",
    "proPos": "25",
-   "gamesPlayed": "307",
+   "gamesPlayed": "308",
    "goals": "80",
-   "assists": "61",
+   "assists": "64",
    "manOfTheMatch": "29",
    "ratingAve": "7.4",
    "prevGoals": "0",
@@ -1908,7 +1908,7 @@
   {
    "name": "ManiManolo88",
    "proPos": "14",
-   "gamesPlayed": "74",
+   "gamesPlayed": "75",
    "goals": "7",
    "assists": "7",
    "manOfTheMatch": "7",
@@ -1941,7 +1941,7 @@
   {
    "name": "Glekke-93",
    "proPos": "0",
-   "gamesPlayed": "191",
+   "gamesPlayed": "192",
    "goals": "143",
    "assists": "82",
    "manOfTheMatch": "37",
