@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-17T21:10:44.941Z",
+ "fetchedAt": "2026-12-17T21:20:50.376Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1604,7 +1604,7 @@
   {
    "name": "Traperosky",
    "proPos": "14",
-   "gamesPlayed": "145",
+   "gamesPlayed": "146",
    "goals": "10",
    "assists": "14",
    "manOfTheMatch": "8",
@@ -1659,7 +1659,7 @@
   {
    "name": "Glekke-93",
    "proPos": "0",
-   "gamesPlayed": "190",
+   "gamesPlayed": "191",
    "goals": "143",
    "assists": "82",
    "manOfTheMatch": "37",
@@ -1752,6 +1752,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-17T21:10:44.941Z"
+  "fetchedAt": "2026-12-17T21:20:50.376Z"
  }
 }
