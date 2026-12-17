@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-17T21:50:42.601Z",
+ "fetchedAt": "2026-12-17T22:00:49.029Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1589,11 +1589,11 @@
   {
    "name": "OH-912",
    "proPos": "25",
-   "gamesPlayed": "52",
+   "gamesPlayed": "53",
    "goals": "19",
    "assists": "20",
    "manOfTheMatch": "1",
-   "ratingAve": "7.4",
+   "ratingAve": "7.3",
    "prevGoals": "0",
    "favoritePosition": "forward"
   },
@@ -1831,9 +1831,9 @@
   {
    "name": "HristoNL",
    "proPos": "14",
-   "gamesPlayed": "375",
+   "gamesPlayed": "376",
    "goals": "206",
-   "assists": "310",
+   "assists": "312",
    "manOfTheMatch": "14",
    "ratingAve": "7.2",
    "prevGoals": "0",
@@ -1842,12 +1842,12 @@
   {
    "name": "schivera",
    "proPos": "25",
-   "gamesPlayed": "308",
-   "goals": "80",
-   "assists": "64",
+   "gamesPlayed": "309",
+   "goals": "81",
+   "assists": "65",
    "manOfTheMatch": "29",
    "ratingAve": "7.4",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -1908,7 +1908,7 @@
   {
    "name": "ManiManolo88",
    "proPos": "14",
-   "gamesPlayed": "75",
+   "gamesPlayed": "76",
    "goals": "7",
    "assists": "7",
    "manOfTheMatch": "7",
