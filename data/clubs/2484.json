@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-17T22:20:44.251Z",
+ "fetchedAt": "2026-12-17T22:30:46.243Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1358,14 +1358,14 @@
   },
   {
    "name": "MV33xChris",
-   "proPos": "25",
-   "gamesPlayed": "357",
-   "goals": "288",
-   "assists": "193",
-   "manOfTheMatch": "62",
+   "proPos": "14",
+   "gamesPlayed": "358",
+   "goals": "289",
+   "assists": "194",
+   "manOfTheMatch": "63",
    "ratingAve": "7.8",
-   "prevGoals": "2",
-   "favoritePosition": "forward"
+   "prevGoals": "1",
+   "favoritePosition": "midfielder"
   },
   {
    "name": "Ibekayne",
@@ -1535,12 +1535,12 @@
   {
    "name": "schivera",
    "proPos": "25",
-   "gamesPlayed": "309",
+   "gamesPlayed": "310",
    "goals": "81",
-   "assists": "65",
+   "assists": "66",
    "manOfTheMatch": "29",
    "ratingAve": "7.4",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -1556,14 +1556,14 @@
   },
   {
    "name": "Traperosky",
-   "proPos": "14",
-   "gamesPlayed": "148",
+   "proPos": "5",
+   "gamesPlayed": "149",
    "goals": "10",
    "assists": "14",
    "manOfTheMatch": "8",
    "ratingAve": "7.4",
    "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "defender"
   },
   {
    "name": "MS-05-05",
@@ -1590,7 +1590,7 @@
   {
    "name": "ManiManolo88",
    "proPos": "14",
-   "gamesPlayed": "76",
+   "gamesPlayed": "77",
    "goals": "7",
    "assists": "7",
    "manOfTheMatch": "7",
@@ -1612,7 +1612,7 @@
   {
    "name": "Glekke-93",
    "proPos": "0",
-   "gamesPlayed": "194",
+   "gamesPlayed": "195",
    "goals": "143",
    "assists": "82",
    "manOfTheMatch": "38",
@@ -1705,6 +1705,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-17T22:20:44.251Z"
+  "fetchedAt": "2026-12-17T22:30:46.243Z"
  }
 }
