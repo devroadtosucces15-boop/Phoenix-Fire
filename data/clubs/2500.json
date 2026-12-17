@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-17T21:00:43.731Z",
+ "fetchedAt": "2026-12-17T21:10:44.941Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1589,12 +1589,12 @@
   {
    "name": "OH-912",
    "proPos": "25",
-   "gamesPlayed": "50",
-   "goals": "18",
+   "gamesPlayed": "51",
+   "goals": "19",
    "assists": "20",
    "manOfTheMatch": "1",
    "ratingAve": "7.4",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -1721,7 +1721,7 @@
   {
    "name": "lucheuts24",
    "proPos": "5",
-   "gamesPlayed": "96",
+   "gamesPlayed": "97",
    "goals": "34",
    "assists": "25",
    "manOfTheMatch": "10",
@@ -1787,7 +1787,7 @@
   {
    "name": "Zorg7",
    "proPos": "5",
-   "gamesPlayed": "279",
+   "gamesPlayed": "280",
    "goals": "72",
    "assists": "74",
    "manOfTheMatch": "27",
@@ -1820,20 +1820,20 @@
   {
    "name": "ImVietSoWhat",
    "proPos": "14",
-   "gamesPlayed": "13",
+   "gamesPlayed": "14",
    "goals": "0",
    "assists": "0",
    "manOfTheMatch": "1",
-   "ratingAve": "7.4",
+   "ratingAve": "7.3",
    "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
    "name": "HristoNL",
    "proPos": "14",
-   "gamesPlayed": "373",
+   "gamesPlayed": "374",
    "goals": "206",
-   "assists": "308",
+   "assists": "309",
    "manOfTheMatch": "14",
    "ratingAve": "7.2",
    "prevGoals": "0",
@@ -1842,7 +1842,7 @@
   {
    "name": "schivera",
    "proPos": "25",
-   "gamesPlayed": "306",
+   "gamesPlayed": "307",
    "goals": "80",
    "assists": "61",
    "manOfTheMatch": "29",
@@ -1908,7 +1908,7 @@
   {
    "name": "ManiManolo88",
    "proPos": "14",
-   "gamesPlayed": "73",
+   "gamesPlayed": "74",
    "goals": "7",
    "assists": "7",
    "manOfTheMatch": "7",
@@ -1985,11 +1985,11 @@
   {
    "name": "Kittie1486",
    "proPos": "0",
-   "gamesPlayed": "5",
+   "gamesPlayed": "6",
    "goals": "0",
    "assists": "0",
    "manOfTheMatch": "0",
-   "ratingAve": "6.2",
+   "ratingAve": "6.1",
    "prevGoals": "0",
    "favoritePosition": "goalkeeper"
   },
