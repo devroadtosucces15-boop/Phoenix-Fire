@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-17T20:01:09.365Z",
+ "fetchedAt": "2026-12-17T20:10:43.865Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -114,42 +114,6 @@
    "prevGoals8": "1",
    "prevGoals9": "2",
    "prevGoals10": "4",
-   "favoritePosition": "forward"
-  },
-  {
-   "name": "OH-912",
-   "gamesPlayed": "19",
-   "winRate": "89",
-   "goals": "6",
-   "assists": "1",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "35",
-   "passesMade": "260",
-   "passSuccessRate": "78",
-   "ratingAve": "7.2",
-   "tacklesMade": "13",
-   "tackleSuccessRate": "21",
-   "proName": "O H",
-   "proPos": "25",
-   "proStyle": "0",
-   "proHeight": "170",
-   "proNationality": "179",
-   "proOverall": "82",
-   "proOverallStr": "82",
-   "manOfTheMatch": "0",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "0",
-   "prevGoals3": "1",
-   "prevGoals4": "2",
-   "prevGoals5": "1",
-   "prevGoals6": "1",
-   "prevGoals7": "1",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
    "favoritePosition": "forward"
   },
   {
@@ -1380,7 +1344,7 @@
  "positionCount": {
   "midfielder": 6,
   "goalkeeper": 6,
-  "forward": 12,
+  "forward": 11,
   "defender": 10
  },
  "career": [
@@ -1403,17 +1367,6 @@
    "assists": "0",
    "manOfTheMatch": "0",
    "ratingAve": "4.5",
-   "prevGoals": "0",
-   "favoritePosition": "forward"
-  },
-  {
-   "name": "OH-912",
-   "proPos": "25",
-   "gamesPlayed": "48",
-   "goals": "18",
-   "assists": "20",
-   "manOfTheMatch": "1",
-   "ratingAve": "7.4",
    "prevGoals": "0",
    "favoritePosition": "forward"
   },
@@ -1799,6 +1752,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-17T20:01:09.365Z"
+  "fetchedAt": "2026-12-17T20:10:43.865Z"
  }
 }
