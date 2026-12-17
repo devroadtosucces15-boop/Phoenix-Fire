@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-17T22:00:49.029Z",
+ "fetchedAt": "2026-12-17T22:10:39.941Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1721,7 +1721,7 @@
   {
    "name": "lucheuts24",
    "proPos": "0",
-   "gamesPlayed": "99",
+   "gamesPlayed": "100",
    "goals": "34",
    "assists": "26",
    "manOfTheMatch": "10",
@@ -1820,11 +1820,11 @@
   {
    "name": "ImVietSoWhat",
    "proPos": "14",
-   "gamesPlayed": "16",
+   "gamesPlayed": "17",
    "goals": "0",
    "assists": "0",
    "manOfTheMatch": "1",
-   "ratingAve": "7.2",
+   "ratingAve": "7.1",
    "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
@@ -1941,10 +1941,10 @@
   {
    "name": "Glekke-93",
    "proPos": "0",
-   "gamesPlayed": "193",
+   "gamesPlayed": "194",
    "goals": "143",
    "assists": "82",
-   "manOfTheMatch": "37",
+   "manOfTheMatch": "38",
    "ratingAve": "7.3",
    "prevGoals": "0",
    "favoritePosition": "goalkeeper"
