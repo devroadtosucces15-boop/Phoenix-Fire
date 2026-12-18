@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-18T22:30:43.563Z",
+ "fetchedAt": "2026-12-18T22:40:45.486Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2234,11 +2234,11 @@
   {
    "name": "Superdaddysi",
    "proPos": "5",
-   "gamesPlayed": "93",
+   "gamesPlayed": "94",
    "goals": "52",
    "assists": "45",
    "manOfTheMatch": "20",
-   "ratingAve": "7.8",
+   "ratingAve": "7.7",
    "prevGoals": "0",
    "favoritePosition": "defender"
   },
@@ -2316,6 +2316,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-18T22:30:43.563Z"
+  "fetchedAt": "2026-12-18T22:40:45.486Z"
  }
 }
