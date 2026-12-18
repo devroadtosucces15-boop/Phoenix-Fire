@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-18T12:10:50.101Z",
+ "fetchedAt": "2026-12-18T12:20:45.551Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1611,14 +1611,14 @@
   },
   {
    "name": "Glekke-93",
-   "proPos": "0",
-   "gamesPlayed": "199",
+   "proPos": "14",
+   "gamesPlayed": "200",
    "goals": "143",
    "assists": "82",
    "manOfTheMatch": "38",
    "ratingAve": "7.3",
    "prevGoals": "0",
-   "favoritePosition": "goalkeeper"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "EL-FEN0MENO1",
@@ -1705,6 +1705,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-18T12:10:50.101Z"
+  "fetchedAt": "2026-12-18T12:20:45.551Z"
  }
 }

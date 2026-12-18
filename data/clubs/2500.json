@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-18T12:10:50.101Z",
+ "fetchedAt": "2026-12-18T12:20:45.551Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -2070,14 +2070,14 @@
   },
   {
    "name": "Glekke-93",
-   "proPos": "0",
-   "gamesPlayed": "199",
+   "proPos": "14",
+   "gamesPlayed": "200",
    "goals": "143",
    "assists": "82",
    "manOfTheMatch": "38",
    "ratingAve": "7.3",
    "prevGoals": "0",
-   "favoritePosition": "goalkeeper"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "-KRS-Tesoro-",
