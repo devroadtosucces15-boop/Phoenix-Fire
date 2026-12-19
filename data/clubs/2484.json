@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-19T23:10:47.407Z",
+ "fetchedAt": "2026-12-19T23:20:43.990Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1315,7 +1315,7 @@
   {
    "name": "kingmitch93",
    "proPos": "14",
-   "gamesPlayed": "265",
+   "gamesPlayed": "266",
    "goals": "45",
    "assists": "102",
    "manOfTheMatch": "34",
@@ -1359,7 +1359,7 @@
   {
    "name": "MV33xChris",
    "proPos": "5",
-   "gamesPlayed": "366",
+   "gamesPlayed": "367",
    "goals": "290",
    "assists": "197",
    "manOfTheMatch": "63",
@@ -1392,12 +1392,12 @@
   {
    "name": "Dimantu_",
    "proPos": "25",
-   "gamesPlayed": "288",
-   "goals": "161",
+   "gamesPlayed": "289",
+   "goals": "162",
    "assists": "134",
    "manOfTheMatch": "46",
    "ratingAve": "7.6",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -1414,7 +1414,7 @@
   {
    "name": "KOEN WIE",
    "proPos": "14",
-   "gamesPlayed": "174",
+   "gamesPlayed": "175",
    "goals": "13",
    "assists": "10",
    "manOfTheMatch": "5",
@@ -1447,12 +1447,12 @@
   {
    "name": "Lucus1997",
    "proPos": "25",
-   "gamesPlayed": "251",
-   "goals": "287",
+   "gamesPlayed": "252",
+   "goals": "288",
    "assists": "131",
    "manOfTheMatch": "16",
    "ratingAve": "7.4",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -1491,7 +1491,7 @@
   {
    "name": "D__Zoff",
    "proPos": "0",
-   "gamesPlayed": "563",
+   "gamesPlayed": "564",
    "goals": "162",
    "assists": "113",
    "manOfTheMatch": "30",
@@ -1524,7 +1524,7 @@
   {
    "name": "HristoNL",
    "proPos": "5",
-   "gamesPlayed": "381",
+   "gamesPlayed": "382",
    "goals": "207",
    "assists": "313",
    "manOfTheMatch": "14",
@@ -1535,7 +1535,7 @@
   {
    "name": "schivera",
    "proPos": "5",
-   "gamesPlayed": "318",
+   "gamesPlayed": "319",
    "goals": "85",
    "assists": "67",
    "manOfTheMatch": "30",
@@ -1656,7 +1656,7 @@
   {
    "name": "Kittie1486",
    "proPos": "5",
-   "gamesPlayed": "11",
+   "gamesPlayed": "12",
    "goals": "0",
    "assists": "0",
    "manOfTheMatch": "0",
@@ -1705,6 +1705,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-19T23:10:47.407Z"
+  "fetchedAt": "2026-12-19T23:20:43.990Z"
  }
 }

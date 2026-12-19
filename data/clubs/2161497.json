@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-12-19T23:10:47.407Z",
+ "fetchedAt": "2026-12-19T23:20:43.990Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -592,7 +592,7 @@
   {
    "name": "KOEN WIE",
    "proPos": "14",
-   "gamesPlayed": "174",
+   "gamesPlayed": "175",
    "goals": "13",
    "assists": "10",
    "manOfTheMatch": "5",
@@ -625,7 +625,7 @@
   {
    "name": "HristoNL",
    "proPos": "5",
-   "gamesPlayed": "381",
+   "gamesPlayed": "382",
    "goals": "207",
    "assists": "313",
    "manOfTheMatch": "14",
@@ -636,7 +636,7 @@
   {
    "name": "schivera",
    "proPos": "5",
-   "gamesPlayed": "318",
+   "gamesPlayed": "319",
    "goals": "85",
    "assists": "67",
    "manOfTheMatch": "30",
@@ -691,7 +691,7 @@
   {
    "name": "Kittie1486",
    "proPos": "5",
-   "gamesPlayed": "11",
+   "gamesPlayed": "12",
    "goals": "0",
    "assists": "0",
    "manOfTheMatch": "0",
@@ -718,6 +718,6 @@
   "promotions": 2,
   "relegations": 0,
   "rep": 0,
-  "fetchedAt": "2026-12-19T23:10:47.407Z"
+  "fetchedAt": "2026-12-19T23:20:43.990Z"
  }
 }
