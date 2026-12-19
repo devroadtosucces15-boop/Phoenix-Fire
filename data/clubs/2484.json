@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-19T21:14:44.028Z",
+ "fetchedAt": "2026-12-19T21:20:45.529Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1314,14 +1314,14 @@
  "career": [
   {
    "name": "kingmitch93",
-   "proPos": "25",
-   "gamesPlayed": "260",
+   "proPos": "14",
+   "gamesPlayed": "261",
    "goals": "45",
    "assists": "101",
-   "manOfTheMatch": "33",
-   "ratingAve": "7.7",
+   "manOfTheMatch": "34",
+   "ratingAve": "7.8",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "lll_Jay_lll",
@@ -1358,14 +1358,14 @@
   },
   {
    "name": "MV33xChris",
-   "proPos": "14",
-   "gamesPlayed": "361",
+   "proPos": "5",
+   "gamesPlayed": "362",
    "goals": "290",
    "assists": "197",
    "manOfTheMatch": "63",
    "ratingAve": "7.8",
-   "prevGoals": "1",
-   "favoritePosition": "midfielder"
+   "prevGoals": "0",
+   "favoritePosition": "defender"
   },
   {
    "name": "Ibekayne",
@@ -1392,9 +1392,9 @@
   {
    "name": "Dimantu_",
    "proPos": "25",
-   "gamesPlayed": "283",
+   "gamesPlayed": "284",
    "goals": "161",
-   "assists": "130",
+   "assists": "131",
    "manOfTheMatch": "46",
    "ratingAve": "7.6",
    "prevGoals": "0",
@@ -1413,14 +1413,14 @@
   },
   {
    "name": "KOEN WIE",
-   "proPos": "25",
-   "gamesPlayed": "169",
+   "proPos": "14",
+   "gamesPlayed": "170",
    "goals": "13",
    "assists": "10",
    "manOfTheMatch": "5",
    "ratingAve": "7.1",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "itsjay030",
@@ -1447,12 +1447,12 @@
   {
    "name": "Lucus1997",
    "proPos": "25",
-   "gamesPlayed": "246",
-   "goals": "284",
+   "gamesPlayed": "247",
+   "goals": "285",
    "assists": "131",
    "manOfTheMatch": "16",
    "ratingAve": "7.4",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -1491,11 +1491,11 @@
   {
    "name": "D__Zoff",
    "proPos": "0",
-   "gamesPlayed": "558",
+   "gamesPlayed": "559",
    "goals": "162",
    "assists": "113",
    "manOfTheMatch": "30",
-   "ratingAve": "6.8",
+   "ratingAve": "6.7",
    "prevGoals": "0",
    "favoritePosition": "goalkeeper"
   },
@@ -1523,25 +1523,25 @@
   },
   {
    "name": "HristoNL",
-   "proPos": "14",
-   "gamesPlayed": "376",
+   "proPos": "5",
+   "gamesPlayed": "377",
    "goals": "206",
    "assists": "312",
    "manOfTheMatch": "14",
    "ratingAve": "7.2",
    "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "defender"
   },
   {
    "name": "schivera",
-   "proPos": "25",
-   "gamesPlayed": "313",
+   "proPos": "5",
+   "gamesPlayed": "314",
    "goals": "85",
    "assists": "67",
    "manOfTheMatch": "30",
    "ratingAve": "7.4",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "defender"
   },
   {
    "name": "Traperosky",
@@ -1655,14 +1655,14 @@
   },
   {
    "name": "Kittie1486",
-   "proPos": "0",
-   "gamesPlayed": "6",
+   "proPos": "5",
+   "gamesPlayed": "7",
    "goals": "0",
    "assists": "0",
    "manOfTheMatch": "0",
-   "ratingAve": "6.1",
+   "ratingAve": "6.2",
    "prevGoals": "0",
-   "favoritePosition": "goalkeeper"
+   "favoritePosition": "defender"
   },
   {
    "name": "Haverigg",
@@ -1705,6 +1705,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-19T21:14:44.028Z"
+  "fetchedAt": "2026-12-19T21:20:45.529Z"
  }
 }
