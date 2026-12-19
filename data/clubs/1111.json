@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-19T22:00:59.660Z",
+ "fetchedAt": "2026-12-19T22:10:44.701Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1891,9 +1891,9 @@
   {
    "name": "kingmitch93",
    "proPos": "14",
-   "gamesPlayed": "262",
+   "gamesPlayed": "263",
    "goals": "45",
-   "assists": "101",
+   "assists": "102",
    "manOfTheMatch": "34",
    "ratingAve": "7.8",
    "prevGoals": "0",
@@ -1990,7 +1990,7 @@
   {
    "name": "MV33xChris",
    "proPos": "5",
-   "gamesPlayed": "363",
+   "gamesPlayed": "364",
    "goals": "290",
    "assists": "197",
    "manOfTheMatch": "63",
@@ -2077,14 +2077,14 @@
   },
   {
    "name": "Dimantu_",
-   "proPos": "25",
-   "gamesPlayed": "285",
+   "proPos": "14",
+   "gamesPlayed": "286",
    "goals": "161",
-   "assists": "131",
+   "assists": "132",
    "manOfTheMatch": "46",
    "ratingAve": "7.6",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "Cash711Money",
@@ -2188,21 +2188,21 @@
   {
    "name": "Lucus1997",
    "proPos": "25",
-   "gamesPlayed": "248",
-   "goals": "285",
+   "gamesPlayed": "249",
+   "goals": "286",
    "assists": "131",
    "manOfTheMatch": "16",
    "ratingAve": "7.4",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
    "name": "Lucky2bb",
    "proPos": "14",
-   "gamesPlayed": "214",
+   "gamesPlayed": "215",
    "goals": "46",
-   "assists": "102",
-   "manOfTheMatch": "33",
+   "assists": "103",
+   "manOfTheMatch": "34",
    "ratingAve": "7.9",
    "prevGoals": "0",
    "favoritePosition": "midfielder"
@@ -2286,14 +2286,14 @@
   },
   {
    "name": "SamESKO4",
-   "proPos": "14",
-   "gamesPlayed": "391",
-   "goals": "366",
-   "assists": "304",
+   "proPos": "25",
+   "gamesPlayed": "392",
+   "goals": "369",
+   "assists": "305",
    "manOfTheMatch": "121",
    "ratingAve": "7.7",
-   "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "prevGoals": "3",
+   "favoritePosition": "forward"
   },
   {
    "name": "oxMEMxo",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-19T22:00:59.660Z"
+  "fetchedAt": "2026-12-19T22:10:44.701Z"
  }
 }
