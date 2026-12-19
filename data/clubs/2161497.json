@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-12-19T00:25:07.798Z",
+ "fetchedAt": "2026-12-19T00:36:06.745Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -697,9 +697,9 @@
   {
    "name": "leo77romano",
    "proPos": "25",
-   "gamesPlayed": "229",
+   "gamesPlayed": "230",
    "goals": "47",
-   "assists": "29",
+   "assists": "30",
    "manOfTheMatch": "10",
    "ratingAve": "7.2",
    "prevGoals": "0",
@@ -812,6 +812,6 @@
   "promotions": 2,
   "relegations": 0,
   "rep": 0,
-  "fetchedAt": "2026-12-19T00:25:07.798Z"
+  "fetchedAt": "2026-12-19T00:36:06.745Z"
  }
 }
