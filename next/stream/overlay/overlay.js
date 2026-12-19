@@ -5,6 +5,7 @@
   'use strict';
   var O = window.PFOverlay, B = O.brand, Q = new URLSearchParams(location.search);
   var cfg = O.decode(Q.get('cfg') || ''), W = (Q.get('widget') || 'all').split(',');
+  if (!cfg.source.channel && Q.get('channel')) cfg.source.channel = String(Q.get('channel')).toLowerCase().replace(/[^a-z0-9_]/g, '').slice(0, 25); // the watch Activity passes the club channel
   var on = function (w) { return W.indexOf('all') > -1 || W.indexOf(w) > -1; };
   var STUDIO = Q.get('studio') === '1', $ = function (id) { return document.getElementById(id); };
   var store = (function () { try { localStorage.setItem('_t', '1'); localStorage.removeItem('_t'); return localStorage; } catch (e) { return { getItem: function () { return null; }, setItem: function () {} }; } })();
@@ -146,10 +147,12 @@
   /* ---------- sources ---------- */
   var chip = null, DEBUG = Q.get('debug') === '1', stat = { chat: '', feed: '' };
   function status(k, msg, ok) { if (!DEBUG) return; stat[k] = (ok ? '● ' : '○ ') + msg; if (!chip) { chip = el('div', 'dbg'); document.body.appendChild(chip); } chip.textContent = [stat.chat, stat.feed].filter(Boolean).join('   '); }
+  // Inside a Discord Activity every address must go through the Activity's own mappings: /.proxy/chat -> irc-ws.chat.twitch.tv, /.proxy/feed -> the Worker (LIBRARY/STREAM-WATCH.md).
+  var IN_DISCORD = /\.discordsays\.com$/.test(location.hostname);
   var ircClient = new O.Irc(), ws, backoff = 1000;
   function connectIrc() {
     if (!cfg.source.irc || !cfg.source.channel) return;
-    try { ws = new WebSocket('wss://irc-ws.chat.twitch.tv:443'); } catch (e) { return; }
+    try { ws = new WebSocket(IN_DISCORD ? 'wss://' + location.host + '/.proxy/chat' : 'wss://irc-ws.chat.twitch.tv:443'); } catch (e) { return; }
     ws.onopen = function () { backoff = 1000; status('chat', 'Chat: joining #' + cfg.source.channel, false); ws.send('CAP REQ :twitch.tv/tags twitch.tv/commands'); ws.send('PASS SCHMOOPIIE'); ws.send('NICK justinfan' + (10000 + Math.floor(Math.random() * 80000))); ws.send('JOIN #' + cfg.source.channel); };
     ws.onmessage = function (m) {
       String(m.data).split('\r\n').forEach(function (line) {
@@ -164,7 +167,7 @@
   async function poll() {
     var s = cfg.source;
     try {
-      var u = new URL(s.feedUrl); u.searchParams.set('since', String(since)); if (s.feedKey) u.searchParams.set('k', s.feedKey);
+      var u = new URL(s.feedUrl); if (IN_DISCORD) u = new URL('/.proxy/feed' + u.pathname + u.search, location.origin); u.searchParams.set('since', String(since)); if (s.feedKey) u.searchParams.set('k', s.feedKey);
       var r = await fetch(u.toString(), { cache: 'no-store' }); status('feed', r.ok ? 'Feed: ok' : 'Feed: error ' + r.status, r.ok); if (r.ok) {
         var d = await r.json();
         if (!primed) { primed = true; since = d.last || 0; } // the first poll only learns where the feed is: old follows are not replayed on a restart
