@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-19T22:20:47.377Z",
+ "fetchedAt": "2026-12-19T22:31:04.843Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1891,7 +1891,7 @@
   {
    "name": "kingmitch93",
    "proPos": "14",
-   "gamesPlayed": "263",
+   "gamesPlayed": "264",
    "goals": "45",
    "assists": "102",
    "manOfTheMatch": "34",
@@ -1990,7 +1990,7 @@
   {
    "name": "MV33xChris",
    "proPos": "5",
-   "gamesPlayed": "364",
+   "gamesPlayed": "365",
    "goals": "290",
    "assists": "197",
    "manOfTheMatch": "63",
@@ -2077,14 +2077,14 @@
   },
   {
    "name": "Dimantu_",
-   "proPos": "14",
-   "gamesPlayed": "286",
+   "proPos": "25",
+   "gamesPlayed": "287",
    "goals": "161",
-   "assists": "132",
+   "assists": "133",
    "manOfTheMatch": "46",
    "ratingAve": "7.6",
    "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "forward"
   },
   {
    "name": "Cash711Money",
@@ -2188,8 +2188,8 @@
   {
    "name": "Lucus1997",
    "proPos": "25",
-   "gamesPlayed": "249",
-   "goals": "286",
+   "gamesPlayed": "250",
+   "goals": "287",
    "assists": "131",
    "manOfTheMatch": "16",
    "ratingAve": "7.4",
@@ -2210,9 +2210,9 @@
   {
    "name": "AliasX47",
    "proPos": "14",
-   "gamesPlayed": "455",
+   "gamesPlayed": "456",
    "goals": "547",
-   "assists": "311",
+   "assists": "313",
    "manOfTheMatch": "55",
    "ratingAve": "7.7",
    "prevGoals": "0",
@@ -2287,12 +2287,12 @@
   {
    "name": "SamESKO4",
    "proPos": "25",
-   "gamesPlayed": "392",
-   "goals": "369",
-   "assists": "305",
-   "manOfTheMatch": "121",
+   "gamesPlayed": "393",
+   "goals": "371",
+   "assists": "306",
+   "manOfTheMatch": "122",
    "ratingAve": "7.7",
-   "prevGoals": "3",
+   "prevGoals": "2",
    "favoritePosition": "forward"
   },
   {
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-19T22:20:47.377Z"
+  "fetchedAt": "2026-12-19T22:31:04.843Z"
  }
 }
