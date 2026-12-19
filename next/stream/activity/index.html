@@ -2,11 +2,11 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Watch live</title>
 <link rel="stylesheet" href="activity.css"></head>
 <body>
-<!-- The Discord Activity opened by the "Watch in Discord" button (bot/streamwatch.js). Discord's Developer Portal maps this page as the Activity root and /twitch to player.twitch.tv (LIBRARY/STREAM-WATCH.md). -->
+<!-- The Discord Activity opened by the "Watch in Discord" button (bot/streamwatch.js). Discord's Developer Portal maps this folder as the Activity root, /relay to the watch relay and /preview to Twitch's preview images (LIBRARY/STREAM-WATCH.md). -->
 <main class="shell">
   <header class="bar"><img id="crest" src="crest-sm.png" alt="" width="40" height="40"><div><div id="name" class="name">LIVE</div><div id="motto" class="motto"></div></div><span class="pill">● Live</span></header>
-  <section class="stage" aria-label="Live stream"><iframe id="player" title="Live stream" allow="autoplay; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><img id="shot" class="shot" alt="Live preview of the stream" hidden><div id="none" class="none" hidden>No stream channel is set up yet.</div></section>
-  <footer class="foot"><span class="hint" id="hint">Video not showing, or stuck loading?</span><span class="hint" id="blocked"></span><button id="open" type="button">Open on Twitch</button><button id="chat" type="button">Open chat</button></footer>
+  <section class="stage" aria-label="Live stream"><div class="frame" id="frame"><iframe id="player" title="Live stream" allow="autoplay; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><img id="shot" class="shot" alt="Live preview of the stream" hidden><video id="video" class="shot" playsinline muted autoplay hidden></video><iframe id="layer" class="layer" title="Stream alerts" tabindex="-1" aria-hidden="true" hidden></iframe></div><div id="none" class="none" hidden>No stream channel is set up yet.</div></section>
+  <footer class="foot"><span class="hint" id="hint">Video not showing, or stuck loading?</span><span class="hint" id="blocked"></span><button id="sound" type="button" hidden>Sound on</button><button id="open" type="button">Open on Twitch</button><button id="chat" type="button">Open chat</button></footer>
 </main>
-<script src="overlay-brand.js"></script><script src="activity-config.js"></script><script src="vendor-discord-sdk.min.js"></script><script src="activity.js"></script>
+<script src="overlay-brand.js"></script><script src="activity-config.js"></script><script src="vendor-discord-sdk.min.js"></script><script src="vendor-hls.light.min.js"></script><script src="activity.js"></script>
 </body></html>

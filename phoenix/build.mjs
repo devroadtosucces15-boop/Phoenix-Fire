@@ -67,7 +67,11 @@ try {
     fs.writeFileSync(path.join(sd, 'activity/overlay-brand.js'), brand('crest-sm.png'));
     fs.copyFileSync(path.join(here, 'overlay/crest-sm.png'), path.join(sd, 'activity/crest-sm.png')); // the Activity is mapped to its own folder, so it carries its crest
     const ch = /twitch\.tv\/(?:popout\/)?([A-Za-z0-9_]{3,25})/i.exec(rc.streams?.twitch ?? '')?.[1]?.toLowerCase() ?? '';
-    fs.writeFileSync(path.join(sd, 'activity/activity-config.js'), `/* written by phoenix/build.mjs from config.json */\nwindow.PF_ACTIVITY = ${JSON.stringify({ channel: ch })};\n`); }
+    const st = rc.streams || {}, ov = typeof st.overlay === 'string' && /^[\w-]{0,4000}$/.test(st.overlay) ? st.overlay : st.overlay === false ? false : ''; // streams.overlay: the Overlay Studio link's cfg value (optional), false = no alert layer
+    fs.writeFileSync(path.join(sd, 'activity/activity-config.js'), `/* written by phoenix/build.mjs from config.json */\nwindow.PF_ACTIVITY = ${JSON.stringify({ channel: ch, overlay: ov, relay: st.relay !== false })};\n`);
+    // the Activity is mapped to its own folder, so it carries a copy of the overlay page (alerts and goal bars drawn over the video)
+    fs.mkdirSync(path.join(sd, 'activity/overlay'), { recursive: true });
+    for (const f of ['index.html', 'overlay.css', 'overlay.js', 'overlay-core.js', 'overlay-brand.js']) fs.copyFileSync(path.join(sd, 'overlay', f), path.join(sd, 'activity/overlay', f)); }
   const mock = path.join(stage, 'next/static/phoenix-api.json');
   if (fs.existsSync(mock)) { let s = fs.readFileSync(mock, 'utf8'); const o = s; for (const [re, to] of names) s = s.replace(re, to); if (s !== o) fs.writeFileSync(mock, s); }
   const appjs = path.join(stage, 'next/static/app.js'), as = fs.readFileSync(appjs, 'utf8');

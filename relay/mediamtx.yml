@@ -1,0 +1,32 @@
+# Watch relay: MediaMTX settings (how to run it: LIBRARY/STREAM-WATCH.md, section "Relay").
+# One path, "live". Nothing runs until somebody asks for it: the first viewer starts relay/pull.mjs (the club's Twitch feed, copied, never re-encoded),
+# and it stops 30 seconds after the last viewer leaves. Every listener is bound to this PC only (127.0.0.1); reaching it from outside takes a tunnel
+# the owner starts on purpose. No channel, club name or address lives in this file.
+logLevel: info
+
+# only what the relay needs: RTMP in from the pull script, HLS out to the page
+rtmp: true
+rtmpAddress: 127.0.0.1:1935
+hls: true
+hlsAddress: 127.0.0.1:8888
+hlsAllowOrigins: ["*"]
+hlsVariant: fmp4          # plain HLS: a few seconds more delay than low-latency, but it survives two proxies (the tunnel and Discord's)
+hlsSegmentCount: 7
+hlsSegmentDuration: 2s
+hlsMuxerCloseAfter: 30s
+rtsp: false
+webrtc: false
+srt: false
+moq: false
+api: false
+metrics: false
+pprof: false
+playback: false
+
+paths:
+  live:
+    source: publisher
+    runOnDemand: node ./pull.mjs rtmp://127.0.0.1:1935/live
+    runOnDemandRestart: true
+    runOnDemandStartTimeout: 30s
+    runOnDemandCloseAfter: 30s

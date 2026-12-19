@@ -15,9 +15,11 @@ import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const here = path.dirname(fileURLToPath(import.meta.url)), repo = path.resolve(here, '../..');
-const ACTIVITY = path.join(repo, 'next/stream/activity');
+const ACTIVITY = path.join(repo, 'next/stream/activity'), OVERLAY = path.join(repo, 'next/stream/overlay');
 const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.png': 'image/png', '.json': 'application/json', '.svg': 'image/svg+xml' };
-const STRICT = "default-src 'self' blob: data:; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; frame-src 'self'; font-src 'self' data:";
+// Discord's real policy, read from a live Activity address on 2026-12-19 (curl -I https://<app id>.discordsays.com/), with 'self' standing for that address and Discord's own CDN hosts left out.
+// Scripts need Discord's nonce or the Activity's own address; frames, workers and connections only reach the Activity's own address.
+const STRICT = "default-src 'self'; script-src 'self' 'unsafe-eval' blob:; style-src 'self' 'unsafe-inline' blob:; img-src 'self' blob: data:; font-src 'self' data:; connect-src 'self' ws: data: blob:; media-src 'self' blob: data:; frame-src 'self'; child-src 'self' blob:; worker-src 'self' blob:";
 const DROP = new Set(['content-encoding', 'content-length', 'transfer-encoding', 'connection', 'set-cookie', 'strict-transport-security', 'keep-alive']);
 
 /** The Phoenix brand and channel the real build writes into the Activity (phoenix/build.mjs), read from config.json the same way. */
@@ -37,7 +39,7 @@ const SDK_STUB = "window.DiscordSDK = function (id) { this.clientId = id; this.c
 function allowHttp(csp, port) { return csp.replace(/frame-ancestors([^;]*)/i, (m, hosts) => 'frame-ancestors' + hosts + hosts.replace(/https:\/\/([^\s;]+)/g, `http://$1${port ? ':' + port : ''}`)); }
 
 export function startSim(opts = {}) {
-  const o = { port: 5173, csp: 'strict', stripFrame: false, appId: '1234567890123456789', upstreamScheme: 'https', maps: { twitch: 'player.twitch.tv', preview: 'static-cdn.jtvnw.net' }, ...opts };
+  const o = { port: 5173, csp: 'strict', stripFrame: false, appId: '1234567890123456789', upstreamScheme: 'https', maps: { twitch: 'player.twitch.tv', preview: 'static-cdn.jtvnw.net', relay: 'http://127.0.0.1:8888' }, ...opts };
   const { channel, brandJs } = brandAndChannel(o.channel), log = [];
   const policy = o.csp === 'off' ? null : STRICT;
   const note = (e) => { e.t = new Date().toISOString().slice(11, 23); log.push(e); if (log.length > 2000) log.shift(); if (!o.quiet) console.log(`${e.t} ${String(e.status).padEnd(3)} ${e.kind.padEnd(7)} ${e.method} ${e.url}${e.note ? '  ← ' + e.note : ''}`); };
@@ -52,7 +54,7 @@ export function startSim(opts = {}) {
     if (m) { // a URL mapping: /.proxy/<name>/... -> https://<host>/...
       const host = o.maps[m[1].toLowerCase()];
       if (!host) { note({ ...base, kind: 'proxy', status: 404, note: `no mapping named "${m[1]}"` }); return send(res, 404, 'text/plain', 'No URL mapping for /' + m[1]); }
-      const target = `${o.upstreamScheme}://${host}${m[2] || '/'}${url.search}`;
+      const target = `${/^https?:\/\//.test(host) ? host : o.upstreamScheme + '://' + host}${m[2] || '/'}${url.search}`; // a mapping may name its scheme (the local relay is http)
       try {
         const up = await fetch(target, { redirect: 'manual', headers: { 'user-agent': req.headers['user-agent'] || 'Mozilla/5.0', accept: req.headers.accept || '*/*', 'accept-language': req.headers['accept-language'] || 'en-US,en;q=0.9' } });
         const h = {}; up.headers.forEach((v, k) => { if (!DROP.has(k)) h[k] = v; });
@@ -74,13 +76,15 @@ export function startSim(opts = {}) {
     // "/" is the Activity folder; the files the real build writes are made here the same way
     const name = p === '/' ? 'index.html' : p.slice(1);
     if (name === 'activity-config.js') { note({ ...base, kind: 'root', status: 200 }); return send(res, 200, MIME['.js'], `window.PF_ACTIVITY = ${JSON.stringify({ channel })};\n`); }
+    if (name === 'overlay/overlay-brand.js') { note({ ...base, kind: 'root', status: 200 }); return send(res, 200, MIME['.js'], brandJs.replace('crest-sm.png', '../crest-sm.png')); }
     if (name === 'overlay-brand.js') { note({ ...base, kind: 'root', status: 200 }); return send(res, 200, MIME['.js'], brandJs); }
     if (name === 'vendor-discord-sdk.min.js') { note({ ...base, kind: 'root', status: 200, note: 'SDK stub' }); return send(res, 200, MIME['.js'], SDK_STUB); }
     if (name === 'crest-sm.png') { note({ ...base, kind: 'root', status: 200 }); return send(res, 200, 'image/png', fs.readFileSync(path.join(repo, 'phoenix/overlay/crest-sm.png'))); }
-    const file = path.join(ACTIVITY, name);
-    if (!file.startsWith(ACTIVITY + path.sep) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) { note({ ...base, kind: 'root', status: 404, note: 'not in the Activity folder (the root mapping) — a root-path file from the player lands here' }); return send(res, 404, 'text/plain', 'Not found'); }
+    const ov = /^overlay\/(.*)$/.exec(name), dir = ov ? OVERLAY : ACTIVITY; // the build copies the overlay page into the Activity folder (activity/overlay/)
+    const file = path.join(dir, ov ? ov[1] || 'index.html' : name);
+    if (!file.startsWith(dir + path.sep) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) { note({ ...base, kind: 'root', status: 404, note: 'not in the Activity folder (the root mapping) — a root-path file from the player lands here' }); return send(res, 404, 'text/plain', 'Not found'); }
     let body = fs.readFileSync(file);
-    if (name === 'activity.js') body = body.toString('utf8').replace('discordsays\\.com', 'discordsays\\.localhost'); // the page tests its host name; the simulator's is *.discordsays.localhost
+    if (name === 'activity.js' || name === 'overlay/overlay.js') body = body.toString('utf8').replace('discordsays\\.com', 'discordsays\\.localhost'); // the page tests its host name; the simulator's is *.discordsays.localhost
     note({ ...base, kind: 'root', status: 200 });
     send(res, 200, MIME[path.extname(file)] || 'application/octet-stream', body);
   });
