@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-19T20:00:46.157Z",
+ "fetchedAt": "2026-12-19T20:10:44.013Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -585,6 +585,42 @@
    "favoritePosition": "forward"
   },
   {
+   "name": "D__Zoff",
+   "gamesPlayed": "23",
+   "winRate": "82",
+   "goals": "14",
+   "assists": "9",
+   "cleanSheetsDef": "0",
+   "cleanSheetsGK": "3",
+   "shotSuccessRate": "66",
+   "passesMade": "188",
+   "passSuccessRate": "90",
+   "ratingAve": "7.4",
+   "tacklesMade": "8",
+   "tackleSuccessRate": "30",
+   "proName": "M. Maldini",
+   "proPos": "0",
+   "proStyle": "0",
+   "proHeight": "200",
+   "proNationality": "27",
+   "proOverall": "89",
+   "proOverallStr": "89",
+   "manOfTheMatch": "4",
+   "redCards": "0",
+   "prevGoals": "2",
+   "prevGoals1": "2",
+   "prevGoals2": "1",
+   "prevGoals3": "1",
+   "prevGoals4": "1",
+   "prevGoals5": "0",
+   "prevGoals6": "2",
+   "prevGoals7": "2",
+   "prevGoals8": "2",
+   "prevGoals9": "1",
+   "prevGoals10": "0",
+   "favoritePosition": "goalkeeper"
+  },
+  {
    "name": "Usman4518",
    "gamesPlayed": "10",
    "winRate": "100",
@@ -1161,6 +1197,42 @@
    "favoritePosition": "midfielder"
   },
   {
+   "name": "Morpho Vs All",
+   "gamesPlayed": "3",
+   "winRate": "100",
+   "goals": "1",
+   "assists": "2",
+   "cleanSheetsDef": "0",
+   "cleanSheetsGK": "0",
+   "shotSuccessRate": "100",
+   "passesMade": "22",
+   "passSuccessRate": "75",
+   "ratingAve": "6.0",
+   "tacklesMade": "1",
+   "tackleSuccessRate": "100",
+   "proName": "Hamodyyy",
+   "proPos": "14",
+   "proStyle": "0",
+   "proHeight": "170",
+   "proNationality": "162",
+   "proOverall": "85",
+   "proOverallStr": "85",
+   "manOfTheMatch": "0",
+   "redCards": "0",
+   "prevGoals": "0",
+   "prevGoals1": "0",
+   "prevGoals2": "1",
+   "prevGoals3": "0",
+   "prevGoals4": "0",
+   "prevGoals5": "0",
+   "prevGoals6": "0",
+   "prevGoals7": "0",
+   "prevGoals8": "0",
+   "prevGoals9": "0",
+   "prevGoals10": "0",
+   "favoritePosition": "midfielder"
+  },
+  {
    "name": "lll_Jay_lll",
    "gamesPlayed": "0",
    "favoritePosition": "",
@@ -1231,11 +1303,47 @@
    "prevGoals8": "0",
    "prevGoals9": "0",
    "prevGoals10": "0"
+  },
+  {
+   "name": "Kittie1486",
+   "gamesPlayed": "0",
+   "favoritePosition": "",
+   "winRate": "0",
+   "goals": "0",
+   "assists": "0",
+   "cleanSheetsDef": "0",
+   "cleanSheetsGK": "0",
+   "shotSuccessRate": "0",
+   "passesMade": "0",
+   "passSuccessRate": "0",
+   "ratingAve": "0.0",
+   "tacklesMade": "0",
+   "tackleSuccessRate": "0",
+   "proName": "",
+   "proPos": "",
+   "proStyle": "",
+   "proHeight": "",
+   "proNationality": "",
+   "proOverall": "0",
+   "proOverallStr": "",
+   "manOfTheMatch": "0",
+   "redCards": "0",
+   "prevGoals": "0",
+   "prevGoals1": "0",
+   "prevGoals2": "0",
+   "prevGoals3": "0",
+   "prevGoals4": "0",
+   "prevGoals5": "0",
+   "prevGoals6": "0",
+   "prevGoals7": "0",
+   "prevGoals8": "0",
+   "prevGoals9": "0",
+   "prevGoals10": "0"
   }
  ],
  "positionCount": {
-  "midfielder": 6,
-  "goalkeeper": 5,
+  "midfielder": 7,
+  "goalkeeper": 6,
   "forward": 11,
   "defender": 8
  },
@@ -1417,6 +1525,17 @@
    "favoritePosition": "forward"
   },
   {
+   "name": "D__Zoff",
+   "proPos": "0",
+   "gamesPlayed": "558",
+   "goals": "162",
+   "assists": "113",
+   "manOfTheMatch": "30",
+   "ratingAve": "6.8",
+   "prevGoals": "0",
+   "favoritePosition": "goalkeeper"
+  },
+  {
    "name": "Usman4518",
    "proPos": "5",
    "gamesPlayed": "426",
@@ -1571,6 +1690,17 @@
    "favoritePosition": "forward"
   },
   {
+   "name": "Kittie1486",
+   "proPos": "0",
+   "gamesPlayed": "6",
+   "goals": "0",
+   "assists": "0",
+   "manOfTheMatch": "0",
+   "ratingAve": "6.1",
+   "prevGoals": "0",
+   "favoritePosition": "goalkeeper"
+  },
+  {
    "name": "Haverigg",
    "proPos": "5",
    "gamesPlayed": "35",
@@ -1591,6 +1721,17 @@
    "ratingAve": "8.3",
    "prevGoals": "0",
    "favoritePosition": "forward"
+  },
+  {
+   "name": "Morpho Vs All",
+   "proPos": "14",
+   "gamesPlayed": "510",
+   "goals": "254",
+   "assists": "224",
+   "manOfTheMatch": "58",
+   "ratingAve": "7.4",
+   "prevGoals": "0",
+   "favoritePosition": "midfielder"
   }
  ],
  "leaderboard": {
@@ -1611,6 +1752,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-19T20:00:46.157Z"
+  "fetchedAt": "2026-12-19T20:10:44.013Z"
  }
 }
