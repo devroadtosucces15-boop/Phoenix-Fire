@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-19T21:30:42.658Z",
+ "fetchedAt": "2026-12-19T21:40:45.495Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1891,7 +1891,7 @@
   {
    "name": "kingmitch93",
    "proPos": "14",
-   "gamesPlayed": "261",
+   "gamesPlayed": "262",
    "goals": "45",
    "assists": "101",
    "manOfTheMatch": "34",
@@ -1990,7 +1990,7 @@
   {
    "name": "MV33xChris",
    "proPos": "5",
-   "gamesPlayed": "362",
+   "gamesPlayed": "363",
    "goals": "290",
    "assists": "197",
    "manOfTheMatch": "63",
@@ -2078,7 +2078,7 @@
   {
    "name": "Dimantu_",
    "proPos": "25",
-   "gamesPlayed": "284",
+   "gamesPlayed": "285",
    "goals": "161",
    "assists": "131",
    "manOfTheMatch": "46",
@@ -2188,12 +2188,12 @@
   {
    "name": "Lucus1997",
    "proPos": "25",
-   "gamesPlayed": "247",
+   "gamesPlayed": "248",
    "goals": "285",
    "assists": "131",
    "manOfTheMatch": "16",
    "ratingAve": "7.4",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -2287,7 +2287,7 @@
   {
    "name": "SamESKO4",
    "proPos": "14",
-   "gamesPlayed": "390",
+   "gamesPlayed": "391",
    "goals": "366",
    "assists": "304",
    "manOfTheMatch": "121",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-19T21:30:42.658Z"
+  "fetchedAt": "2026-12-19T21:40:45.495Z"
  }
 }
