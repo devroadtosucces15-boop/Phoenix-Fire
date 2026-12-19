@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-19T20:50:43.601Z",
+ "fetchedAt": "2026-12-19T21:00:58.796Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -765,42 +765,6 @@
    "favoritePosition": "defender"
   },
   {
-   "name": "SamESKO4",
-   "gamesPlayed": "43",
-   "winRate": "88",
-   "goals": "35",
-   "assists": "34",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "3",
-   "shotSuccessRate": "47",
-   "passesMade": "496",
-   "passSuccessRate": "79",
-   "ratingAve": "7.6",
-   "tacklesMade": "29",
-   "tackleSuccessRate": "15",
-   "proName": "",
-   "proPos": "25",
-   "proStyle": "0",
-   "proHeight": "162",
-   "proNationality": "163",
-   "proOverall": "84",
-   "proOverallStr": "84",
-   "manOfTheMatch": "8",
-   "redCards": "3",
-   "prevGoals": "4",
-   "prevGoals1": "4",
-   "prevGoals2": "4",
-   "prevGoals3": "3",
-   "prevGoals4": "4",
-   "prevGoals5": "2",
-   "prevGoals6": "1",
-   "prevGoals7": "1",
-   "prevGoals8": "3",
-   "prevGoals9": "1",
-   "prevGoals10": "1",
-   "favoritePosition": "forward"
-  },
-  {
    "name": "Traperosky",
    "gamesPlayed": "12",
    "winRate": "91",
@@ -1233,42 +1197,6 @@
    "favoritePosition": "midfielder"
   },
   {
-   "name": "Morpho Vs All",
-   "gamesPlayed": "3",
-   "winRate": "100",
-   "goals": "1",
-   "assists": "2",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "100",
-   "passesMade": "22",
-   "passSuccessRate": "75",
-   "ratingAve": "6.0",
-   "tacklesMade": "1",
-   "tackleSuccessRate": "100",
-   "proName": "Hamodyyy",
-   "proPos": "14",
-   "proStyle": "0",
-   "proHeight": "170",
-   "proNationality": "162",
-   "proOverall": "85",
-   "proOverallStr": "85",
-   "manOfTheMatch": "0",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "1",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "midfielder"
-  },
-  {
    "name": "lll_Jay_lll",
    "gamesPlayed": "0",
    "favoritePosition": "",
@@ -1378,9 +1306,9 @@
   }
  ],
  "positionCount": {
-  "midfielder": 7,
+  "midfielder": 6,
   "goalkeeper": 6,
-  "forward": 12,
+  "forward": 11,
   "defender": 8
  },
  "career": [
@@ -1616,17 +1544,6 @@
    "favoritePosition": "forward"
   },
   {
-   "name": "SamESKO4",
-   "proPos": "25",
-   "gamesPlayed": "389",
-   "goals": "366",
-   "assists": "303",
-   "manOfTheMatch": "121",
-   "ratingAve": "7.7",
-   "prevGoals": "1",
-   "favoritePosition": "forward"
-  },
-  {
    "name": "Traperosky",
    "proPos": "14",
    "gamesPlayed": "166",
@@ -1768,17 +1685,6 @@
    "ratingAve": "8.3",
    "prevGoals": "0",
    "favoritePosition": "forward"
-  },
-  {
-   "name": "Morpho Vs All",
-   "proPos": "14",
-   "gamesPlayed": "510",
-   "goals": "254",
-   "assists": "224",
-   "manOfTheMatch": "58",
-   "ratingAve": "7.4",
-   "prevGoals": "0",
-   "favoritePosition": "midfielder"
   }
  ],
  "leaderboard": {
@@ -1799,6 +1705,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-19T20:50:43.601Z"
+  "fetchedAt": "2026-12-19T21:00:58.796Z"
  }
 }
