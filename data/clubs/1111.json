@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-19T21:50:43.952Z",
+ "fetchedAt": "2026-12-19T22:00:59.660Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2199,7 +2199,7 @@
   {
    "name": "Lucky2bb",
    "proPos": "14",
-   "gamesPlayed": "213",
+   "gamesPlayed": "214",
    "goals": "46",
    "assists": "102",
    "manOfTheMatch": "33",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-19T21:50:43.952Z"
+  "fetchedAt": "2026-12-19T22:00:59.660Z"
  }
 }
