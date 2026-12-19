@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-19T22:31:04.843Z",
+ "fetchedAt": "2026-12-19T22:35:49.151Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -2363,6 +2363,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-19T22:31:04.843Z"
+  "fetchedAt": "2026-12-19T22:35:49.151Z"
  }
 }
