@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-20T21:30:44.243Z",
+ "fetchedAt": "2026-12-20T21:40:43.060Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2408,9 +2408,9 @@
   {
    "name": "Slug17-_-",
    "proPos": "5",
-   "gamesPlayed": "478",
-   "goals": "562",
-   "assists": "568",
+   "gamesPlayed": "479",
+   "goals": "565",
+   "assists": "569",
    "manOfTheMatch": "134",
    "ratingAve": "8.5",
    "prevGoals": "3",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-20T21:30:44.243Z"
+  "fetchedAt": "2026-12-20T21:40:43.060Z"
  }
 }
