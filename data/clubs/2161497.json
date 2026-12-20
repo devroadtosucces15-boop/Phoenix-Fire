@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-12-20T21:40:43.060Z",
+ "fetchedAt": "2026-12-20T21:50:43.609Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -542,8 +542,8 @@
   {
    "name": "HristoNL",
    "proPos": "14",
-   "gamesPlayed": "386",
-   "goals": "208",
+   "gamesPlayed": "387",
+   "goals": "209",
    "assists": "313",
    "manOfTheMatch": "14",
    "ratingAve": "7.2",
@@ -553,7 +553,7 @@
   {
    "name": "schivera",
    "proPos": "5",
-   "gamesPlayed": "332",
+   "gamesPlayed": "333",
    "goals": "85",
    "assists": "67",
    "manOfTheMatch": "31",
@@ -597,7 +597,7 @@
   {
    "name": "ManiManolo88",
    "proPos": "14",
-   "gamesPlayed": "83",
+   "gamesPlayed": "84",
    "goals": "7",
    "assists": "8",
    "manOfTheMatch": "7",
@@ -624,6 +624,6 @@
   "promotions": 2,
   "relegations": 0,
   "rep": 0,
-  "fetchedAt": "2026-12-20T21:40:43.060Z"
+  "fetchedAt": "2026-12-20T21:50:43.609Z"
  }
 }
