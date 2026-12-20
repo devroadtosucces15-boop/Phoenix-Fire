@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-20T20:10:59.292Z",
+ "fetchedAt": "2026-12-20T20:20:43.244Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -549,6 +549,42 @@
    "favoritePosition": "forward"
   },
   {
+   "name": "leo77romano",
+   "gamesPlayed": "60",
+   "winRate": "88",
+   "goals": "13",
+   "assists": "9",
+   "cleanSheetsDef": "1",
+   "cleanSheetsGK": "0",
+   "shotSuccessRate": "35",
+   "passesMade": "665",
+   "passSuccessRate": "80",
+   "ratingAve": "7.2",
+   "tacklesMade": "59",
+   "tackleSuccessRate": "71",
+   "proName": "Leo",
+   "proPos": "14",
+   "proStyle": "0",
+   "proHeight": "174",
+   "proNationality": "27",
+   "proOverall": "78",
+   "proOverallStr": "78",
+   "manOfTheMatch": "2",
+   "redCards": "0",
+   "prevGoals": "0",
+   "prevGoals1": "0",
+   "prevGoals2": "1",
+   "prevGoals3": "0",
+   "prevGoals4": "1",
+   "prevGoals5": "3",
+   "prevGoals6": "3",
+   "prevGoals7": "0",
+   "prevGoals8": "3",
+   "prevGoals9": "1",
+   "prevGoals10": "1",
+   "favoritePosition": "midfielder"
+  },
+  {
    "name": "khytEN_Prodige",
    "gamesPlayed": "11",
    "winRate": "90",
@@ -763,6 +799,42 @@
    "prevGoals9": "2",
    "prevGoals10": "3",
    "favoritePosition": "goalkeeper"
+  },
+  {
+   "name": "oxMEMxo",
+   "gamesPlayed": "4",
+   "winRate": "75",
+   "goals": "3",
+   "assists": "4",
+   "cleanSheetsDef": "0",
+   "cleanSheetsGK": "0",
+   "shotSuccessRate": "33",
+   "passesMade": "63",
+   "passSuccessRate": "70",
+   "ratingAve": "8.2",
+   "tacklesMade": "9",
+   "tackleSuccessRate": "42",
+   "proName": "MEM",
+   "proPos": "25",
+   "proStyle": "0",
+   "proHeight": "162",
+   "proNationality": "46",
+   "proOverall": "77",
+   "proOverallStr": "77",
+   "manOfTheMatch": "0",
+   "redCards": "0",
+   "prevGoals": "1",
+   "prevGoals1": "1",
+   "prevGoals2": "0",
+   "prevGoals3": "0",
+   "prevGoals4": "2",
+   "prevGoals5": "0",
+   "prevGoals6": "0",
+   "prevGoals7": "0",
+   "prevGoals8": "0",
+   "prevGoals9": "0",
+   "prevGoals10": "0",
+   "favoritePosition": "forward"
   },
   {
    "name": "MS-05-05",
@@ -1810,9 +1882,9 @@
   }
  ],
  "positionCount": {
-  "midfielder": 3,
+  "midfielder": 4,
   "goalkeeper": 7,
-  "forward": 12,
+  "forward": 13,
   "defender": 6
  },
  "career": [
@@ -2092,6 +2164,17 @@
    "favoritePosition": "defender"
   },
   {
+   "name": "leo77romano",
+   "proPos": "25",
+   "gamesPlayed": "233",
+   "goals": "47",
+   "assists": "30",
+   "manOfTheMatch": "10",
+   "ratingAve": "7.2",
+   "prevGoals": "0",
+   "favoritePosition": "forward"
+  },
+  {
    "name": "stramm-King0",
    "proPos": "14",
    "gamesPlayed": "42",
@@ -2178,6 +2261,17 @@
    "ratingAve": "7.7",
    "prevGoals": "0",
    "favoritePosition": "goalkeeper"
+  },
+  {
+   "name": "oxMEMxo",
+   "proPos": "25",
+   "gamesPlayed": "46",
+   "goals": "16",
+   "assists": "19",
+   "manOfTheMatch": "3",
+   "ratingAve": "7.5",
+   "prevGoals": "0",
+   "favoritePosition": "forward"
   },
   {
    "name": "MS-05-05",
@@ -2363,6 +2457,6 @@
   "promotions": 2,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-20T20:10:59.292Z"
+  "fetchedAt": "2026-12-20T20:20:43.244Z"
  }
 }
