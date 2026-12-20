@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-20T22:50:46.626Z",
+ "fetchedAt": "2026-12-20T23:00:46.797Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1301,11 +1301,11 @@
   {
    "name": "NTRS-Y",
    "proPos": "25",
-   "gamesPlayed": "52",
+   "gamesPlayed": "53",
    "goals": "37",
    "assists": "23",
    "manOfTheMatch": "6",
-   "ratingAve": "7.8",
+   "ratingAve": "7.7",
    "prevGoals": "0",
    "favoritePosition": "forward"
   },
@@ -1345,12 +1345,12 @@
   {
    "name": "Dimantu_",
    "proPos": "25",
-   "gamesPlayed": "301",
-   "goals": "174",
+   "gamesPlayed": "302",
+   "goals": "175",
    "assists": "140",
    "manOfTheMatch": "49",
    "ratingAve": "7.6",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -1400,7 +1400,7 @@
   {
    "name": "Lucus1997",
    "proPos": "25",
-   "gamesPlayed": "259",
+   "gamesPlayed": "260",
    "goals": "290",
    "assists": "133",
    "manOfTheMatch": "16",
@@ -1466,9 +1466,9 @@
   {
    "name": "HristoNL",
    "proPos": "14",
-   "gamesPlayed": "389",
+   "gamesPlayed": "390",
    "goals": "209",
-   "assists": "313",
+   "assists": "314",
    "manOfTheMatch": "14",
    "ratingAve": "7.2",
    "prevGoals": "0",
@@ -1476,14 +1476,14 @@
   },
   {
    "name": "schivera",
-   "proPos": "5",
-   "gamesPlayed": "335",
+   "proPos": "25",
+   "gamesPlayed": "336",
    "goals": "85",
    "assists": "67",
    "manOfTheMatch": "31",
    "ratingAve": "7.4",
    "prevGoals": "0",
-   "favoritePosition": "defender"
+   "favoritePosition": "forward"
   },
   {
    "name": "Traperosky",
@@ -1521,7 +1521,7 @@
   {
    "name": "ManiManolo88",
    "proPos": "14",
-   "gamesPlayed": "86",
+   "gamesPlayed": "87",
    "goals": "7",
    "assists": "8",
    "manOfTheMatch": "7",
@@ -1609,7 +1609,7 @@
   {
    "name": "Kittie1486",
    "proPos": "0",
-   "gamesPlayed": "20",
+   "gamesPlayed": "21",
    "goals": "0",
    "assists": "0",
    "manOfTheMatch": "0",
@@ -1658,6 +1658,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-20T22:50:46.626Z"
+  "fetchedAt": "2026-12-20T23:00:46.797Z"
  }
 }

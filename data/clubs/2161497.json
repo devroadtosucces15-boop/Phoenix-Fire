@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-12-20T22:50:46.626Z",
+ "fetchedAt": "2026-12-20T23:00:46.797Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -506,9 +506,9 @@
   {
    "name": "HristoNL",
    "proPos": "14",
-   "gamesPlayed": "389",
+   "gamesPlayed": "390",
    "goals": "209",
-   "assists": "313",
+   "assists": "314",
    "manOfTheMatch": "14",
    "ratingAve": "7.2",
    "prevGoals": "0",
@@ -516,24 +516,24 @@
   },
   {
    "name": "schivera",
-   "proPos": "5",
-   "gamesPlayed": "335",
+   "proPos": "25",
+   "gamesPlayed": "336",
    "goals": "85",
    "assists": "67",
    "manOfTheMatch": "31",
    "ratingAve": "7.4",
    "prevGoals": "0",
-   "favoritePosition": "defender"
+   "favoritePosition": "forward"
   },
   {
    "name": "junior-Ng69",
    "proPos": "25",
-   "gamesPlayed": "452",
+   "gamesPlayed": "453",
    "goals": "345",
-   "assists": "211",
+   "assists": "212",
    "manOfTheMatch": "64",
    "ratingAve": "7.4",
-   "prevGoals": "3",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -550,7 +550,7 @@
   {
    "name": "ManiManolo88",
    "proPos": "14",
-   "gamesPlayed": "86",
+   "gamesPlayed": "87",
    "goals": "7",
    "assists": "8",
    "manOfTheMatch": "7",
@@ -577,6 +577,6 @@
   "promotions": 2,
   "relegations": 0,
   "rep": 0,
-  "fetchedAt": "2026-12-20T22:50:46.626Z"
+  "fetchedAt": "2026-12-20T23:00:46.797Z"
  }
 }
