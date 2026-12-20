@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-20T21:00:49.473Z",
+ "fetchedAt": "2026-12-20T21:10:40.612Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1902,12 +1902,12 @@
   {
    "name": "rubNiyo",
    "proPos": "14",
-   "gamesPlayed": "178",
+   "gamesPlayed": "179",
    "goals": "105",
    "assists": "53",
    "manOfTheMatch": "22",
-   "ratingAve": "7.8",
-   "prevGoals": "1",
+   "ratingAve": "7.7",
+   "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
@@ -2001,12 +2001,12 @@
   {
    "name": "MV33xChris",
    "proPos": "25",
-   "gamesPlayed": "378",
-   "goals": "293",
-   "assists": "198",
+   "gamesPlayed": "379",
+   "goals": "294",
+   "assists": "199",
    "manOfTheMatch": "63",
    "ratingAve": "7.7",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2067,7 +2067,7 @@
   {
    "name": "O Jokerz Ace O",
    "proPos": "5",
-   "gamesPlayed": "398",
+   "gamesPlayed": "399",
    "goals": "121",
    "assists": "173",
    "manOfTheMatch": "51",
@@ -2089,12 +2089,12 @@
   {
    "name": "Dimantu_",
    "proPos": "25",
-   "gamesPlayed": "296",
+   "gamesPlayed": "297",
    "goals": "172",
    "assists": "137",
    "manOfTheMatch": "48",
    "ratingAve": "7.6",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -2232,7 +2232,7 @@
   {
    "name": "leo77romano",
    "proPos": "14",
-   "gamesPlayed": "234",
+   "gamesPlayed": "235",
    "goals": "47",
    "assists": "30",
    "manOfTheMatch": "10",
@@ -2298,12 +2298,12 @@
   {
    "name": "oxMEMxo",
    "proPos": "25",
-   "gamesPlayed": "47",
-   "goals": "16",
+   "gamesPlayed": "48",
+   "goals": "17",
    "assists": "19",
    "manOfTheMatch": "3",
    "ratingAve": "7.5",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-20T21:00:49.473Z"
+  "fetchedAt": "2026-12-20T21:10:40.612Z"
  }
 }

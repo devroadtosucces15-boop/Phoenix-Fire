@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-20T21:00:49.473Z",
+ "fetchedAt": "2026-12-20T21:10:40.612Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1312,12 +1312,12 @@
   {
    "name": "MV33xChris",
    "proPos": "25",
-   "gamesPlayed": "378",
-   "goals": "293",
-   "assists": "198",
+   "gamesPlayed": "379",
+   "goals": "294",
+   "assists": "199",
    "manOfTheMatch": "63",
    "ratingAve": "7.7",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -1345,12 +1345,12 @@
   {
    "name": "Dimantu_",
    "proPos": "25",
-   "gamesPlayed": "296",
+   "gamesPlayed": "297",
    "goals": "172",
    "assists": "137",
    "manOfTheMatch": "48",
    "ratingAve": "7.6",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -1466,7 +1466,7 @@
   {
    "name": "HristoNL",
    "proPos": "14",
-   "gamesPlayed": "384",
+   "gamesPlayed": "385",
    "goals": "207",
    "assists": "313",
    "manOfTheMatch": "14",
@@ -1476,19 +1476,19 @@
   },
   {
    "name": "schivera",
-   "proPos": "25",
-   "gamesPlayed": "330",
+   "proPos": "5",
+   "gamesPlayed": "331",
    "goals": "85",
    "assists": "67",
    "manOfTheMatch": "30",
    "ratingAve": "7.4",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "defender"
   },
   {
    "name": "Traperosky",
    "proPos": "5",
-   "gamesPlayed": "171",
+   "gamesPlayed": "172",
    "goals": "10",
    "assists": "14",
    "manOfTheMatch": "8",
@@ -1521,7 +1521,7 @@
   {
    "name": "ManiManolo88",
    "proPos": "14",
-   "gamesPlayed": "81",
+   "gamesPlayed": "82",
    "goals": "7",
    "assists": "8",
    "manOfTheMatch": "7",
@@ -1609,7 +1609,7 @@
   {
    "name": "Kittie1486",
    "proPos": "0",
-   "gamesPlayed": "15",
+   "gamesPlayed": "16",
    "goals": "0",
    "assists": "0",
    "manOfTheMatch": "0",
@@ -1658,6 +1658,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-20T21:00:49.473Z"
+  "fetchedAt": "2026-12-20T21:10:40.612Z"
  }
 }
