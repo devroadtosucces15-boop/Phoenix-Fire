@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-20T22:10:59.290Z",
+ "fetchedAt": "2026-12-20T22:20:44.239Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -513,6 +513,42 @@
    "favoritePosition": "forward"
   },
   {
+   "name": "Lucus1997",
+   "gamesPlayed": "12",
+   "winRate": "66",
+   "goals": "6",
+   "assists": "2",
+   "cleanSheetsDef": "0",
+   "cleanSheetsGK": "0",
+   "shotSuccessRate": "40",
+   "passesMade": "147",
+   "passSuccessRate": "80",
+   "ratingAve": "7.2",
+   "tacklesMade": "13",
+   "tackleSuccessRate": "31",
+   "proName": "S. Ranieri",
+   "proPos": "25",
+   "proStyle": "0",
+   "proHeight": "164",
+   "proNationality": "27",
+   "proOverall": "87",
+   "proOverallStr": "87",
+   "manOfTheMatch": "0",
+   "redCards": "0",
+   "prevGoals": "1",
+   "prevGoals1": "1",
+   "prevGoals2": "1",
+   "prevGoals3": "0",
+   "prevGoals4": "0",
+   "prevGoals5": "0",
+   "prevGoals6": "0",
+   "prevGoals7": "1",
+   "prevGoals8": "0",
+   "prevGoals9": "1",
+   "prevGoals10": "1",
+   "favoritePosition": "forward"
+  },
+  {
    "name": "iTry_Clutxh",
    "gamesPlayed": "12",
    "winRate": "66",
@@ -763,42 +799,6 @@
    "prevGoals9": "0",
    "prevGoals10": "0",
    "favoritePosition": "forward"
-  },
-  {
-   "name": "SamESKO4",
-   "gamesPlayed": "23",
-   "winRate": "82",
-   "goals": "22",
-   "assists": "16",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "1",
-   "shotSuccessRate": "47",
-   "passesMade": "286",
-   "passSuccessRate": "77",
-   "ratingAve": "8.1",
-   "tacklesMade": "22",
-   "tackleSuccessRate": "15",
-   "proName": "",
-   "proPos": "0",
-   "proStyle": "0",
-   "proHeight": "197",
-   "proNationality": "51",
-   "proOverall": "94",
-   "proOverallStr": "94",
-   "manOfTheMatch": "5",
-   "redCards": "0",
-   "prevGoals": "1",
-   "prevGoals1": "1",
-   "prevGoals2": "1",
-   "prevGoals3": "2",
-   "prevGoals4": "1",
-   "prevGoals5": "2",
-   "prevGoals6": "2",
-   "prevGoals7": "2",
-   "prevGoals8": "6",
-   "prevGoals9": "2",
-   "prevGoals10": "3",
-   "favoritePosition": "goalkeeper"
   },
   {
    "name": "oxMEMxo",
@@ -1883,8 +1883,8 @@
  ],
  "positionCount": {
   "midfielder": 6,
-  "goalkeeper": 8,
-  "forward": 12,
+  "goalkeeper": 7,
+  "forward": 13,
   "defender": 4
  },
  "career": [
@@ -2120,6 +2120,17 @@
    "favoritePosition": "goalkeeper"
   },
   {
+   "name": "Lucus1997",
+   "proPos": "25",
+   "gamesPlayed": "258",
+   "goals": "290",
+   "assists": "133",
+   "manOfTheMatch": "16",
+   "ratingAve": "7.4",
+   "prevGoals": "1",
+   "favoritePosition": "forward"
+  },
+  {
    "name": "YAMI-_-77",
    "proPos": "14",
    "gamesPlayed": "412",
@@ -2250,17 +2261,6 @@
    "ratingAve": "7.1",
    "prevGoals": "0",
    "favoritePosition": "forward"
-  },
-  {
-   "name": "SamESKO4",
-   "proPos": "0",
-   "gamesPlayed": "401",
-   "goals": "376",
-   "assists": "310",
-   "manOfTheMatch": "124",
-   "ratingAve": "7.7",
-   "prevGoals": "0",
-   "favoritePosition": "goalkeeper"
   },
   {
    "name": "oxMEMxo",
@@ -2457,6 +2457,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-20T22:10:59.290Z"
+  "fetchedAt": "2026-12-20T22:20:44.239Z"
  }
 }
