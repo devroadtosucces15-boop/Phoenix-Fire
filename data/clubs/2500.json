@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-20T16:40:57.201Z",
+ "fetchedAt": "2026-12-20T16:50:43.576Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1954,24 +1954,24 @@
   {
    "name": "Pgaazus",
    "proPos": "14",
-   "gamesPlayed": "925",
+   "gamesPlayed": "926",
    "goals": "432",
    "assists": "375",
    "manOfTheMatch": "193",
    "ratingAve": "8.0",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
    "name": "O Jokerz Ace O",
-   "proPos": "25",
-   "gamesPlayed": "391",
+   "proPos": "14",
+   "gamesPlayed": "392",
    "goals": "121",
    "assists": "168",
    "manOfTheMatch": "50",
    "ratingAve": "7.5",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "ed44ed",
@@ -2130,7 +2130,7 @@
   {
    "name": "Zorg7",
    "proPos": "5",
-   "gamesPlayed": "286",
+   "gamesPlayed": "287",
    "goals": "72",
    "assists": "74",
    "manOfTheMatch": "27",
@@ -2163,12 +2163,12 @@
   {
    "name": "D__Zoff",
    "proPos": "25",
-   "gamesPlayed": "572",
+   "gamesPlayed": "573",
    "goals": "164",
    "assists": "114",
    "manOfTheMatch": "30",
    "ratingAve": "6.7",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -2410,6 +2410,6 @@
   "promotions": 2,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-20T16:40:57.201Z"
+  "fetchedAt": "2026-12-20T16:50:43.576Z"
  }
 }
