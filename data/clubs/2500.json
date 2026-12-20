@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-20T18:41:04.522Z",
+ "fetchedAt": "2026-12-20T18:50:45.435Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -510,42 +510,6 @@
    "prevGoals8": "0",
    "prevGoals9": "0",
    "prevGoals10": "0",
-   "favoritePosition": "forward"
-  },
-  {
-   "name": "Lucus1997",
-   "gamesPlayed": "12",
-   "winRate": "66",
-   "goals": "6",
-   "assists": "2",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "40",
-   "passesMade": "147",
-   "passSuccessRate": "80",
-   "ratingAve": "7.2",
-   "tacklesMade": "13",
-   "tackleSuccessRate": "31",
-   "proName": "S. Ranieri",
-   "proPos": "25",
-   "proStyle": "0",
-   "proHeight": "164",
-   "proNationality": "27",
-   "proOverall": "87",
-   "proOverallStr": "87",
-   "manOfTheMatch": "0",
-   "redCards": "0",
-   "prevGoals": "1",
-   "prevGoals1": "1",
-   "prevGoals2": "1",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "1",
-   "prevGoals8": "0",
-   "prevGoals9": "1",
-   "prevGoals10": "1",
    "favoritePosition": "forward"
   },
   {
@@ -1848,7 +1812,7 @@
  "positionCount": {
   "midfielder": 3,
   "goalkeeper": 7,
-  "forward": 13,
+  "forward": 12,
   "defender": 6
  },
  "career": [
@@ -2082,17 +2046,6 @@
    "ratingAve": "6.0",
    "prevGoals": "0",
    "favoritePosition": "goalkeeper"
-  },
-  {
-   "name": "Lucus1997",
-   "proPos": "25",
-   "gamesPlayed": "258",
-   "goals": "290",
-   "assists": "133",
-   "manOfTheMatch": "16",
-   "ratingAve": "7.4",
-   "prevGoals": "1",
-   "favoritePosition": "forward"
   },
   {
    "name": "YAMI-_-77",
@@ -2410,6 +2363,6 @@
   "promotions": 2,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-20T18:41:04.522Z"
+  "fetchedAt": "2026-12-20T18:50:45.435Z"
  }
 }
