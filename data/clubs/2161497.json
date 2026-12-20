@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-12-20T20:40:42.996Z",
+ "fetchedAt": "2026-12-20T20:50:45.182Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -541,25 +541,25 @@
   },
   {
    "name": "HristoNL",
-   "proPos": "5",
-   "gamesPlayed": "383",
+   "proPos": "14",
+   "gamesPlayed": "384",
    "goals": "207",
    "assists": "313",
    "manOfTheMatch": "14",
    "ratingAve": "7.2",
    "prevGoals": "0",
-   "favoritePosition": "defender"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "schivera",
-   "proPos": "5",
-   "gamesPlayed": "329",
+   "proPos": "25",
+   "gamesPlayed": "330",
    "goals": "85",
    "assists": "67",
    "manOfTheMatch": "30",
    "ratingAve": "7.4",
    "prevGoals": "0",
-   "favoritePosition": "defender"
+   "favoritePosition": "forward"
   },
   {
    "name": "GUYR-1999",
@@ -597,7 +597,7 @@
   {
    "name": "ManiManolo88",
    "proPos": "14",
-   "gamesPlayed": "80",
+   "gamesPlayed": "81",
    "goals": "7",
    "assists": "8",
    "manOfTheMatch": "7",
@@ -624,6 +624,6 @@
   "promotions": 2,
   "relegations": 0,
   "rep": 0,
-  "fetchedAt": "2026-12-20T20:40:42.996Z"
+  "fetchedAt": "2026-12-20T20:50:45.182Z"
  }
 }
