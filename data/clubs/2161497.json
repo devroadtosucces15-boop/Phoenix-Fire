@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-12-20T20:00:46.532Z",
+ "fetchedAt": "2026-12-20T20:10:59.292Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -220,42 +220,6 @@
    "prevGoals6": "0",
    "prevGoals7": "0",
    "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "midfielder"
-  },
-  {
-   "name": "leo77romano",
-   "gamesPlayed": "37",
-   "winRate": "54",
-   "goals": "14",
-   "assists": "12",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "26",
-   "passesMade": "427",
-   "passSuccessRate": "74",
-   "ratingAve": "7.3",
-   "tacklesMade": "48",
-   "tackleSuccessRate": "56",
-   "proName": "Leo",
-   "proPos": "14",
-   "proStyle": "0",
-   "proHeight": "182",
-   "proNationality": "27",
-   "proOverall": "82",
-   "proOverallStr": "82",
-   "manOfTheMatch": "3",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "1",
-   "prevGoals7": "0",
-   "prevGoals8": "1",
    "prevGoals9": "0",
    "prevGoals10": "0",
    "favoritePosition": "midfielder"
@@ -511,47 +475,11 @@
    "prevGoals9": "0",
    "prevGoals10": "0",
    "favoritePosition": "midfielder"
-  },
-  {
-   "name": "Kittie1486",
-   "gamesPlayed": "6",
-   "winRate": "50",
-   "goals": "0",
-   "assists": "0",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "0",
-   "passesMade": "27",
-   "passSuccessRate": "84",
-   "ratingAve": "6.1",
-   "tacklesMade": "0",
-   "tackleSuccessRate": "0",
-   "proName": "Lazo",
-   "proPos": "0",
-   "proStyle": "0",
-   "proHeight": "194",
-   "proNationality": "68",
-   "proOverall": "90",
-   "proOverallStr": "90",
-   "manOfTheMatch": "0",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "goalkeeper"
   }
  ],
  "positionCount": {
-  "midfielder": 6,
-  "goalkeeper": 1,
+  "midfielder": 5,
+  "goalkeeper": 0,
   "forward": 4,
   "defender": 2
  },
@@ -597,17 +525,6 @@
    "assists": "10",
    "manOfTheMatch": "5",
    "ratingAve": "7.1",
-   "prevGoals": "0",
-   "favoritePosition": "forward"
-  },
-  {
-   "name": "leo77romano",
-   "proPos": "25",
-   "gamesPlayed": "233",
-   "goals": "47",
-   "assists": "30",
-   "manOfTheMatch": "10",
-   "ratingAve": "7.2",
    "prevGoals": "0",
    "favoritePosition": "forward"
   },
@@ -687,17 +604,6 @@
    "ratingAve": "7.4",
    "prevGoals": "0",
    "favoritePosition": "midfielder"
-  },
-  {
-   "name": "Kittie1486",
-   "proPos": "5",
-   "gamesPlayed": "14",
-   "goals": "0",
-   "assists": "0",
-   "manOfTheMatch": "0",
-   "ratingAve": "6.6",
-   "prevGoals": "0",
-   "favoritePosition": "defender"
   }
  ],
  "leaderboard": {
@@ -718,6 +624,6 @@
   "promotions": 2,
   "relegations": 0,
   "rep": 0,
-  "fetchedAt": "2026-12-20T20:00:46.532Z"
+  "fetchedAt": "2026-12-20T20:10:59.292Z"
  }
 }
