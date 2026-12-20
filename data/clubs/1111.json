@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-20T22:00:44.854Z",
+ "fetchedAt": "2026-12-20T22:10:59.290Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2001,8 +2001,8 @@
   {
    "name": "MV33xChris",
    "proPos": "25",
-   "gamesPlayed": "381",
-   "goals": "295",
+   "gamesPlayed": "382",
+   "goals": "296",
    "assists": "199",
    "manOfTheMatch": "63",
    "ratingAve": "7.7",
@@ -2067,7 +2067,7 @@
   {
    "name": "O Jokerz Ace O",
    "proPos": "5",
-   "gamesPlayed": "401",
+   "gamesPlayed": "402",
    "goals": "121",
    "assists": "173",
    "manOfTheMatch": "51",
@@ -2089,12 +2089,12 @@
   {
    "name": "Dimantu_",
    "proPos": "25",
-   "gamesPlayed": "299",
+   "gamesPlayed": "300",
    "goals": "174",
-   "assists": "139",
+   "assists": "140",
    "manOfTheMatch": "49",
    "ratingAve": "7.6",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -2232,7 +2232,7 @@
   {
    "name": "leo77romano",
    "proPos": "14",
-   "gamesPlayed": "237",
+   "gamesPlayed": "238",
    "goals": "47",
    "assists": "30",
    "manOfTheMatch": "10",
@@ -2298,7 +2298,7 @@
   {
    "name": "oxMEMxo",
    "proPos": "25",
-   "gamesPlayed": "50",
+   "gamesPlayed": "51",
    "goals": "17",
    "assists": "19",
    "manOfTheMatch": "3",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-20T22:00:44.854Z"
+  "fetchedAt": "2026-12-20T22:10:59.290Z"
  }
 }
