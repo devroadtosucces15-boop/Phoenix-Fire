@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-20T19:20:48.631Z",
+ "fetchedAt": "2026-12-20T19:30:41.834Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1840,14 +1840,14 @@
   },
   {
    "name": "rubNiyo",
-   "proPos": "5",
-   "gamesPlayed": "173",
+   "proPos": "14",
+   "gamesPlayed": "174",
    "goals": "104",
-   "assists": "51",
+   "assists": "52",
    "manOfTheMatch": "22",
    "ratingAve": "7.8",
    "prevGoals": "0",
-   "favoritePosition": "defender"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "Acider91",
@@ -2363,6 +2363,6 @@
   "promotions": 2,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-20T19:20:48.631Z"
+  "fetchedAt": "2026-12-20T19:30:41.834Z"
  }
 }
