@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-20T17:20:43.649Z",
+ "fetchedAt": "2026-12-20T17:30:47.254Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1943,12 +1943,12 @@
   {
    "name": "zouz94230",
    "proPos": "25",
-   "gamesPlayed": "366",
+   "gamesPlayed": "367",
    "goals": "258",
-   "assists": "176",
+   "assists": "177",
    "manOfTheMatch": "57",
    "ratingAve": "7.6",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -2020,9 +2020,9 @@
   {
    "name": "O Jokerz Ace O",
    "proPos": "14",
-   "gamesPlayed": "394",
+   "gamesPlayed": "395",
    "goals": "121",
-   "assists": "170",
+   "assists": "171",
    "manOfTheMatch": "50",
    "ratingAve": "7.5",
    "prevGoals": "0",
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-20T17:20:43.649Z"
+  "fetchedAt": "2026-12-20T17:30:47.254Z"
  }
 }
