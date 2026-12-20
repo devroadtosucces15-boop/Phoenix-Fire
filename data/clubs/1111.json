@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-20T23:10:45.702Z",
+ "fetchedAt": "2026-12-20T23:20:44.818Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1946,11 +1946,11 @@
   {
    "name": "NTRS-Y",
    "proPos": "25",
-   "gamesPlayed": "53",
+   "gamesPlayed": "54",
    "goals": "37",
    "assists": "23",
    "manOfTheMatch": "6",
-   "ratingAve": "7.7",
+   "ratingAve": "7.6",
    "prevGoals": "0",
    "favoritePosition": "forward"
   },
@@ -2045,11 +2045,11 @@
   {
    "name": "DOENGDOENGTJAK",
    "proPos": "25",
-   "gamesPlayed": "1",
-   "goals": "1",
-   "assists": "2",
+   "gamesPlayed": "2",
+   "goals": "2",
+   "assists": "3",
    "manOfTheMatch": "0",
-   "ratingAve": "9.7",
+   "ratingAve": "8.6",
    "prevGoals": "1",
    "favoritePosition": "forward"
   },
@@ -2067,12 +2067,12 @@
   {
    "name": "O Jokerz Ace O",
    "proPos": "5",
-   "gamesPlayed": "404",
+   "gamesPlayed": "405",
    "goals": "122",
    "assists": "173",
    "manOfTheMatch": "51",
    "ratingAve": "7.5",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "defender"
   },
   {
@@ -2089,12 +2089,12 @@
   {
    "name": "Dimantu_",
    "proPos": "25",
-   "gamesPlayed": "302",
+   "gamesPlayed": "303",
    "goals": "175",
    "assists": "140",
    "manOfTheMatch": "49",
    "ratingAve": "7.6",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -2199,7 +2199,7 @@
   {
    "name": "Lucus1997",
    "proPos": "25",
-   "gamesPlayed": "260",
+   "gamesPlayed": "261",
    "goals": "290",
    "assists": "133",
    "manOfTheMatch": "16",
@@ -2232,7 +2232,7 @@
   {
    "name": "leo77romano",
    "proPos": "14",
-   "gamesPlayed": "240",
+   "gamesPlayed": "241",
    "goals": "47",
    "assists": "30",
    "manOfTheMatch": "10",
@@ -2276,7 +2276,7 @@
   {
    "name": "GUYR-1999",
    "proPos": "5",
-   "gamesPlayed": "79",
+   "gamesPlayed": "80",
    "goals": "11",
    "assists": "11",
    "manOfTheMatch": "6",
@@ -2408,12 +2408,12 @@
   {
    "name": "Slug17-_-",
    "proPos": "25",
-   "gamesPlayed": "485",
-   "goals": "580",
+   "gamesPlayed": "486",
+   "goals": "584",
    "assists": "575",
-   "manOfTheMatch": "139",
+   "manOfTheMatch": "140",
    "ratingAve": "8.5",
-   "prevGoals": "1",
+   "prevGoals": "4",
    "favoritePosition": "forward"
   },
   {
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-20T23:10:45.702Z"
+  "fetchedAt": "2026-12-20T23:20:44.818Z"
  }
 }
