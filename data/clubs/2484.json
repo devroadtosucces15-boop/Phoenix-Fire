@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-20T00:40:48.176Z",
+ "fetchedAt": "2026-12-20T00:50:43.903Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1315,7 +1315,7 @@
   {
    "name": "kingmitch93",
    "proPos": "14",
-   "gamesPlayed": "269",
+   "gamesPlayed": "270",
    "goals": "45",
    "assists": "102",
    "manOfTheMatch": "34",
@@ -1359,7 +1359,7 @@
   {
    "name": "MV33xChris",
    "proPos": "5",
-   "gamesPlayed": "370",
+   "gamesPlayed": "371",
    "goals": "290",
    "assists": "197",
    "manOfTheMatch": "63",
@@ -1414,7 +1414,7 @@
   {
    "name": "KOEN WIE",
    "proPos": "14",
-   "gamesPlayed": "178",
+   "gamesPlayed": "179",
    "goals": "13",
    "assists": "10",
    "manOfTheMatch": "5",
@@ -1447,7 +1447,7 @@
   {
    "name": "Lucus1997",
    "proPos": "25",
-   "gamesPlayed": "255",
+   "gamesPlayed": "256",
    "goals": "288",
    "assists": "131",
    "manOfTheMatch": "16",
@@ -1491,7 +1491,7 @@
   {
    "name": "D__Zoff",
    "proPos": "0",
-   "gamesPlayed": "567",
+   "gamesPlayed": "568",
    "goals": "162",
    "assists": "113",
    "manOfTheMatch": "30",
@@ -1535,7 +1535,7 @@
   {
    "name": "schivera",
    "proPos": "5",
-   "gamesPlayed": "322",
+   "gamesPlayed": "323",
    "goals": "85",
    "assists": "67",
    "manOfTheMatch": "30",
@@ -1678,7 +1678,7 @@
   {
    "name": "Hitchzyy",
    "proPos": "5",
-   "gamesPlayed": "189",
+   "gamesPlayed": "190",
    "goals": "90",
    "assists": "154",
    "manOfTheMatch": "49",
@@ -1705,6 +1705,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-20T00:40:48.176Z"
+  "fetchedAt": "2026-12-20T00:50:43.903Z"
  }
 }
