@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-20T20:20:43.244Z",
+ "fetchedAt": "2026-12-20T20:31:03.679Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -367,42 +367,6 @@
    "prevGoals9": "0",
    "prevGoals10": "0",
    "favoritePosition": "defender"
-  },
-  {
-   "name": "ed44ed",
-   "gamesPlayed": "12",
-   "winRate": "83",
-   "goals": "15",
-   "assists": "10",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "51",
-   "passesMade": "152",
-   "passSuccessRate": "85",
-   "ratingAve": "8.3",
-   "tacklesMade": "18",
-   "tackleSuccessRate": "39",
-   "proName": "El Jefe",
-   "proPos": "25",
-   "proStyle": "0",
-   "proHeight": "182",
-   "proNationality": "45",
-   "proOverall": "82",
-   "proOverallStr": "82",
-   "manOfTheMatch": "5",
-   "redCards": "1",
-   "prevGoals": "3",
-   "prevGoals1": "3",
-   "prevGoals2": "4",
-   "prevGoals3": "1",
-   "prevGoals4": "3",
-   "prevGoals5": "3",
-   "prevGoals6": "1",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "forward"
   },
   {
    "name": "Dimantu_",
@@ -1341,6 +1305,42 @@
    "prevGoals10": "0"
   },
   {
+   "name": "MattEchecs",
+   "gamesPlayed": "0",
+   "favoritePosition": "",
+   "winRate": "0",
+   "goals": "0",
+   "assists": "0",
+   "cleanSheetsDef": "0",
+   "cleanSheetsGK": "0",
+   "shotSuccessRate": "0",
+   "passesMade": "0",
+   "passSuccessRate": "0",
+   "ratingAve": "0.0",
+   "tacklesMade": "0",
+   "tackleSuccessRate": "0",
+   "proName": "",
+   "proPos": "",
+   "proStyle": "",
+   "proHeight": "",
+   "proNationality": "",
+   "proOverall": "0",
+   "proOverallStr": "",
+   "manOfTheMatch": "0",
+   "redCards": "0",
+   "prevGoals": "0",
+   "prevGoals1": "0",
+   "prevGoals2": "0",
+   "prevGoals3": "0",
+   "prevGoals4": "0",
+   "prevGoals5": "0",
+   "prevGoals6": "0",
+   "prevGoals7": "0",
+   "prevGoals8": "0",
+   "prevGoals9": "0",
+   "prevGoals10": "0"
+  },
+  {
    "name": "TackyMaple33433",
    "gamesPlayed": "0",
    "favoritePosition": "",
@@ -1884,7 +1884,7 @@
  "positionCount": {
   "midfielder": 4,
   "goalkeeper": 7,
-  "forward": 13,
+  "forward": 12,
   "defender": 6
  },
  "career": [
@@ -2010,17 +2010,6 @@
    "favoritePosition": "midfielder"
   },
   {
-   "name": "ed44ed",
-   "proPos": "25",
-   "gamesPlayed": "263",
-   "goals": "316",
-   "assists": "183",
-   "manOfTheMatch": "51",
-   "ratingAve": "7.8",
-   "prevGoals": "1",
-   "favoritePosition": "forward"
-  },
-  {
    "name": "Dimantu_",
    "proPos": "25",
    "gamesPlayed": "296",
@@ -2063,6 +2052,17 @@
    "ratingAve": "7.1",
    "prevGoals": "0",
    "favoritePosition": "forward"
+  },
+  {
+   "name": "MattEchecs",
+   "proPos": "14",
+   "gamesPlayed": "437",
+   "goals": "153",
+   "assists": "236",
+   "manOfTheMatch": "57",
+   "ratingAve": "7.8",
+   "prevGoals": "0",
+   "favoritePosition": "midfielder"
   },
   {
    "name": "TackyMaple33433",
@@ -2457,6 +2457,6 @@
   "promotions": 2,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-20T20:20:43.244Z"
+  "fetchedAt": "2026-12-20T20:31:03.679Z"
  }
 }
