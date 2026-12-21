@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-21T20:40:49.511Z",
+ "fetchedAt": "2026-12-21T20:50:45.211Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1841,11 +1841,11 @@
   {
    "name": "Acider91",
    "proPos": "0",
-   "gamesPlayed": "68",
+   "gamesPlayed": "69",
    "goals": "0",
    "assists": "0",
    "manOfTheMatch": "3",
-   "ratingAve": "6.0",
+   "ratingAve": "6.1",
    "prevGoals": "0",
    "favoritePosition": "goalkeeper"
   },
@@ -2363,6 +2363,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-21T20:40:49.511Z"
+  "fetchedAt": "2026-12-21T20:50:45.211Z"
  }
 }
