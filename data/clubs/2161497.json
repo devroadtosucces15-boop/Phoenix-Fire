@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-12-21T00:10:44.729Z",
+ "fetchedAt": "2026-12-21T00:20:45.903Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -528,12 +528,12 @@
   {
    "name": "junior-Ng69",
    "proPos": "25",
-   "gamesPlayed": "455",
+   "gamesPlayed": "456",
    "goals": "346",
    "assists": "214",
    "manOfTheMatch": "64",
    "ratingAve": "7.4",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -577,6 +577,6 @@
   "promotions": 2,
   "relegations": 0,
   "rep": 0,
-  "fetchedAt": "2026-12-21T00:10:44.729Z"
+  "fetchedAt": "2026-12-21T00:20:45.903Z"
  }
 }
