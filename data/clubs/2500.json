@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-21T22:40:44.291Z",
+ "fetchedAt": "2026-12-21T22:50:49.756Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1907,10 +1907,10 @@
   {
    "name": "Pgaazus",
    "proPos": "5",
-   "gamesPlayed": "930",
+   "gamesPlayed": "931",
    "goals": "433",
    "assists": "375",
-   "manOfTheMatch": "193",
+   "manOfTheMatch": "194",
    "ratingAve": "8.0",
    "prevGoals": "0",
    "favoritePosition": "defender"
@@ -2363,6 +2363,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-21T22:40:44.291Z"
+  "fetchedAt": "2026-12-21T22:50:49.756Z"
  }
 }
