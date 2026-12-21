@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-21T01:10:44.138Z",
+ "fetchedAt": "2026-12-21T01:30:53.314Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -28,7 +28,7 @@
    "kitThrdColor2": "7122142",
    "kitThrdColor3": "12762028",
    "kitThrdColor4": "12762028",
-   "dCustomKit": "1",
+   "dCustomKit": "0",
    "customKeeperKitId": "5026",
    "crestColor": "16495884",
    "crestAssetId": "99160802"
@@ -2457,6 +2457,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-21T01:10:44.138Z"
+  "fetchedAt": "2026-12-21T01:30:53.314Z"
  }
 }
