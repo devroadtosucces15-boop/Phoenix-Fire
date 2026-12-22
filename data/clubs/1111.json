@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-22T03:30:45.934Z",
+ "fetchedAt": "2026-12-22T03:40:47.594Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1901,14 +1901,14 @@
   },
   {
    "name": "rza-94",
-   "proPos": "5",
-   "gamesPlayed": "1127",
-   "goals": "508",
+   "proPos": "25",
+   "gamesPlayed": "1128",
+   "goals": "510",
    "assists": "619",
    "manOfTheMatch": "178",
    "ratingAve": "7.9",
-   "prevGoals": "0",
-   "favoritePosition": "defender"
+   "prevGoals": "2",
+   "favoritePosition": "forward"
   },
   {
    "name": "OH-912",
@@ -2012,7 +2012,7 @@
   {
    "name": "Th3BadGones_USC_",
    "proPos": "14",
-   "gamesPlayed": "260",
+   "gamesPlayed": "261",
    "goals": "85",
    "assists": "65",
    "manOfTheMatch": "30",
@@ -2122,12 +2122,12 @@
   {
    "name": "zZ_zid",
    "proPos": "14",
-   "gamesPlayed": "399",
-   "goals": "383",
-   "assists": "402",
+   "gamesPlayed": "400",
+   "goals": "384",
+   "assists": "404",
    "manOfTheMatch": "50",
    "ratingAve": "7.3",
-   "prevGoals": "3",
+   "prevGoals": "1",
    "favoritePosition": "midfielder"
   },
   {
@@ -2166,12 +2166,12 @@
   {
    "name": "MejMech",
    "proPos": "14",
-   "gamesPlayed": "1090",
-   "goals": "857",
-   "assists": "893",
+   "gamesPlayed": "1091",
+   "goals": "858",
+   "assists": "896",
    "manOfTheMatch": "188",
    "ratingAve": "7.3",
-   "prevGoals": "2",
+   "prevGoals": "1",
    "favoritePosition": "midfielder"
   },
   {
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-22T03:30:45.934Z"
+  "fetchedAt": "2026-12-22T03:40:47.594Z"
  }
 }
