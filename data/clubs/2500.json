@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-22T20:30:44.146Z",
+ "fetchedAt": "2026-12-22T20:40:44.171Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1954,7 +1954,7 @@
   {
    "name": "O Jokerz Ace O",
    "proPos": "5",
-   "gamesPlayed": "432",
+   "gamesPlayed": "433",
    "goals": "131",
    "assists": "189",
    "manOfTheMatch": "53",
@@ -2273,7 +2273,7 @@
   {
    "name": "Two_K_Two",
    "proPos": "5",
-   "gamesPlayed": "127",
+   "gamesPlayed": "128",
    "goals": "8",
    "assists": "12",
    "manOfTheMatch": "4",
@@ -2410,6 +2410,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-22T20:30:44.146Z"
+  "fetchedAt": "2026-12-22T20:40:44.171Z"
  }
 }
