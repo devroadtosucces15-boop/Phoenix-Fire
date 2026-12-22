@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-22T02:10:46.806Z",
+ "fetchedAt": "2026-12-22T02:20:47.323Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1902,7 +1902,7 @@
   {
    "name": "rza-94",
    "proPos": "5",
-   "gamesPlayed": "1123",
+   "gamesPlayed": "1124",
    "goals": "508",
    "assists": "619",
    "manOfTheMatch": "178",
@@ -2012,7 +2012,7 @@
   {
    "name": "Th3BadGones_USC_",
    "proPos": "14",
-   "gamesPlayed": "256",
+   "gamesPlayed": "257",
    "goals": "84",
    "assists": "64",
    "manOfTheMatch": "30",
@@ -2034,12 +2034,12 @@
   {
    "name": "DOENGDOENGTJAK",
    "proPos": "25",
-   "gamesPlayed": "17",
-   "goals": "10",
+   "gamesPlayed": "18",
+   "goals": "12",
    "assists": "9",
    "manOfTheMatch": "1",
    "ratingAve": "7.4",
-   "prevGoals": "0",
+   "prevGoals": "2",
    "favoritePosition": "forward"
   },
   {
@@ -2056,12 +2056,12 @@
   {
    "name": "O Jokerz Ace O",
    "proPos": "14",
-   "gamesPlayed": "427",
+   "gamesPlayed": "428",
    "goals": "130",
-   "assists": "186",
+   "assists": "188",
    "manOfTheMatch": "52",
    "ratingAve": "7.5",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
@@ -2121,14 +2121,14 @@
   },
   {
    "name": "zZ_zid",
-   "proPos": "25",
-   "gamesPlayed": "395",
-   "goals": "377",
-   "assists": "397",
-   "manOfTheMatch": "48",
+   "proPos": "14",
+   "gamesPlayed": "396",
+   "goals": "379",
+   "assists": "398",
+   "manOfTheMatch": "49",
    "ratingAve": "7.3",
-   "prevGoals": "1",
-   "favoritePosition": "forward"
+   "prevGoals": "2",
+   "favoritePosition": "midfielder"
   },
   {
    "name": "I-RJM-96-",
@@ -2166,12 +2166,12 @@
   {
    "name": "MejMech",
    "proPos": "14",
-   "gamesPlayed": "1086",
-   "goals": "851",
-   "assists": "889",
+   "gamesPlayed": "1087",
+   "goals": "853",
+   "assists": "890",
    "manOfTheMatch": "188",
    "ratingAve": "7.3",
-   "prevGoals": "1",
+   "prevGoals": "2",
    "favoritePosition": "midfielder"
   },
   {
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-22T02:10:46.806Z"
+  "fetchedAt": "2026-12-22T02:20:47.323Z"
  }
 }
