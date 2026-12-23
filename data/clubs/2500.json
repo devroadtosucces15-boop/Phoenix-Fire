@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-23T13:50:46.497Z",
+ "fetchedAt": "2026-12-23T14:00:47.220Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -2199,11 +2199,11 @@
   {
    "name": "D__Zoff",
    "proPos": "0",
-   "gamesPlayed": "588",
+   "gamesPlayed": "589",
    "goals": "175",
    "assists": "116",
    "manOfTheMatch": "33",
-   "ratingAve": "6.8",
+   "ratingAve": "6.7",
    "prevGoals": "0",
    "favoritePosition": "goalkeeper"
   },
@@ -2457,6 +2457,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-23T13:50:46.497Z"
+  "fetchedAt": "2026-12-23T14:00:47.220Z"
  }
 }
