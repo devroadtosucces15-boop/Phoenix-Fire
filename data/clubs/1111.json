@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-23T16:20:43.513Z",
+ "fetchedAt": "2026-12-23T16:30:47.270Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1909,14 +1909,14 @@
   },
   {
    "name": "MB_North",
-   "proPos": "14",
-   "gamesPlayed": "490",
-   "goals": "249",
+   "proPos": "25",
+   "gamesPlayed": "491",
+   "goals": "250",
    "assists": "269",
    "manOfTheMatch": "52",
    "ratingAve": "7.1",
-   "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "prevGoals": "1",
+   "favoritePosition": "forward"
   },
   {
    "name": "Bantu Vikng",
@@ -1964,14 +1964,14 @@
   },
   {
    "name": "Th3BadGones_USC_",
-   "proPos": "0",
-   "gamesPlayed": "268",
-   "goals": "85",
+   "proPos": "25",
+   "gamesPlayed": "269",
+   "goals": "86",
    "assists": "65",
    "manOfTheMatch": "30",
    "ratingAve": "7.5",
-   "prevGoals": "0",
-   "favoritePosition": "goalkeeper"
+   "prevGoals": "1",
+   "favoritePosition": "forward"
   },
   {
    "name": "ImWizardJr",
@@ -2118,14 +2118,14 @@
   },
   {
    "name": "MejMech",
-   "proPos": "25",
-   "gamesPlayed": "1101",
+   "proPos": "14",
+   "gamesPlayed": "1102",
    "goals": "866",
-   "assists": "906",
+   "assists": "908",
    "manOfTheMatch": "191",
    "ratingAve": "7.4",
-   "prevGoals": "3",
-   "favoritePosition": "forward"
+   "prevGoals": "0",
+   "favoritePosition": "midfielder"
   },
   {
    "name": "L o l i yey",
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-23T16:20:43.513Z"
+  "fetchedAt": "2026-12-23T16:30:47.270Z"
  }
 }
