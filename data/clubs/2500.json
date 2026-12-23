@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-23T08:20:45.309Z",
+ "fetchedAt": "2026-12-23T08:30:58.780Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -2122,7 +2122,7 @@
   {
    "name": "YAMI-_-77",
    "proPos": "14",
-   "gamesPlayed": "413",
+   "gamesPlayed": "414",
    "goals": "182",
    "assists": "113",
    "manOfTheMatch": "50",
@@ -2457,6 +2457,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-23T08:20:45.309Z"
+  "fetchedAt": "2026-12-23T08:30:58.780Z"
  }
 }
