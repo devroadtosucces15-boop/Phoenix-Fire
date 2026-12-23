@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-23T19:30:55.443Z",
+ "fetchedAt": "2026-12-23T19:41:01.648Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -259,42 +259,6 @@
    "prevGoals9": "3",
    "prevGoals10": "0",
    "favoritePosition": "forward"
-  },
-  {
-   "name": "MV33xChris",
-   "gamesPlayed": "46",
-   "winRate": "89",
-   "goals": "26",
-   "assists": "15",
-   "cleanSheetsDef": "14",
-   "cleanSheetsGK": "1",
-   "shotSuccessRate": "56",
-   "passesMade": "425",
-   "passSuccessRate": "81",
-   "ratingAve": "7.7",
-   "tacklesMade": "26",
-   "tackleSuccessRate": "43",
-   "proName": "Raphinha",
-   "proPos": "5",
-   "proStyle": "0",
-   "proHeight": "189",
-   "proNationality": "54",
-   "proOverall": "87",
-   "proOverallStr": "87",
-   "manOfTheMatch": "6",
-   "redCards": "0",
-   "prevGoals": "1",
-   "prevGoals1": "1",
-   "prevGoals2": "1",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "defender"
   },
   {
    "name": "Ibekayne",
@@ -1885,7 +1849,7 @@
   "midfielder": 6,
   "goalkeeper": 2,
   "forward": 11,
-  "defender": 7
+  "defender": 6
  },
  "career": [
   {
@@ -1975,17 +1939,6 @@
    "ratingAve": "7.6",
    "prevGoals": "0",
    "favoritePosition": "defender"
-  },
-  {
-   "name": "MV33xChris",
-   "proPos": "25",
-   "gamesPlayed": "383",
-   "goals": "296",
-   "assists": "199",
-   "manOfTheMatch": "63",
-   "ratingAve": "7.7",
-   "prevGoals": "0",
-   "favoritePosition": "forward"
   },
   {
    "name": "Ibekayne",
@@ -2457,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-23T19:30:55.443Z"
+  "fetchedAt": "2026-12-23T19:41:01.648Z"
  }
 }
