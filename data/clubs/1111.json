@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-23T13:40:46.375Z",
+ "fetchedAt": "2026-12-23T13:50:46.497Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -549,7 +549,7 @@
    "favoritePosition": "forward"
   },
   {
-   "name": "MB_Central",
+   "name": "MorphoVsAli",
    "gamesPlayed": "2",
    "winRate": "100",
    "goals": "7",
@@ -2161,7 +2161,7 @@
    "favoritePosition": "midfielder"
   },
   {
-   "name": "MB_Central",
+   "name": "MorphoVsAli",
    "proPos": "14",
    "gamesPlayed": "462",
    "goals": "548",
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-23T13:40:46.375Z"
+  "fetchedAt": "2026-12-23T13:50:46.497Z"
  }
 }
