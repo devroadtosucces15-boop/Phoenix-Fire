@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-23T22:30:45.429Z",
+ "fetchedAt": "2026-12-23T22:40:44.671Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2397,12 +2397,12 @@
   {
    "name": "Slug17-_-",
    "proPos": "25",
-   "gamesPlayed": "490",
-   "goals": "593",
-   "assists": "581",
+   "gamesPlayed": "491",
+   "goals": "595",
+   "assists": "582",
    "manOfTheMatch": "142",
    "ratingAve": "8.6",
-   "prevGoals": "3",
+   "prevGoals": "2",
    "favoritePosition": "forward"
   },
   {
@@ -2429,14 +2429,14 @@
   },
   {
    "name": "Iniestaoufik",
-   "proPos": "14",
-   "gamesPlayed": "17",
-   "goals": "3",
+   "proPos": "25",
+   "gamesPlayed": "18",
+   "goals": "4",
    "assists": "4",
    "manOfTheMatch": "3",
    "ratingAve": "7.4",
-   "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "prevGoals": "1",
+   "favoritePosition": "forward"
   }
  ],
  "leaderboard": {
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-23T22:30:45.429Z"
+  "fetchedAt": "2026-12-23T22:40:44.671Z"
  }
 }
