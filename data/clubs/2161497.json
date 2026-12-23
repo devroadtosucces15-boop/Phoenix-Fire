@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-12-23T22:50:47.776Z",
+ "fetchedAt": "2026-12-23T23:00:44.599Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -147,42 +147,6 @@
    "prevGoals5": "0",
    "prevGoals6": "0",
    "prevGoals7": "1",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "forward"
-  },
-  {
-   "name": "Milli0nkniv3s",
-   "gamesPlayed": "12",
-   "winRate": "50",
-   "goals": "1",
-   "assists": "3",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "20",
-   "passesMade": "139",
-   "passSuccessRate": "69",
-   "ratingAve": "7.0",
-   "tacklesMade": "12",
-   "tackleSuccessRate": "26",
-   "proName": "Kneaves",
-   "proPos": "25",
-   "proStyle": "0",
-   "proHeight": "183",
-   "proNationality": "14",
-   "proOverall": "79",
-   "proOverallStr": "79",
-   "manOfTheMatch": "0",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "1",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
    "prevGoals8": "0",
    "prevGoals9": "0",
    "prevGoals10": "0",
@@ -444,7 +408,7 @@
  "positionCount": {
   "midfielder": 5,
   "goalkeeper": 0,
-  "forward": 4,
+  "forward": 3,
   "defender": 1
  },
  "career": [
@@ -468,17 +432,6 @@
    "manOfTheMatch": "1",
    "ratingAve": "7.3",
    "prevGoals": "1",
-   "favoritePosition": "forward"
-  },
-  {
-   "name": "Milli0nkniv3s",
-   "proPos": "25",
-   "gamesPlayed": "63",
-   "goals": "18",
-   "assists": "29",
-   "manOfTheMatch": "1",
-   "ratingAve": "6.9",
-   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -577,6 +530,6 @@
   "promotions": 2,
   "relegations": 0,
   "rep": 0,
-  "fetchedAt": "2026-12-23T22:50:47.776Z"
+  "fetchedAt": "2026-12-23T23:00:44.599Z"
  }
 }
