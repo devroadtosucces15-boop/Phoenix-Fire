@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-24T23:10:46.165Z",
+ "fetchedAt": "2026-12-24T23:20:48.403Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -2055,9 +2055,9 @@
   {
    "name": "HristoNL",
    "proPos": "14",
-   "gamesPlayed": "401",
+   "gamesPlayed": "402",
    "goals": "213",
-   "assists": "322",
+   "assists": "323",
    "manOfTheMatch": "14",
    "ratingAve": "7.2",
    "prevGoals": "0",
@@ -2131,14 +2131,14 @@
   },
   {
    "name": "ManiManolo88",
-   "proPos": "25",
-   "gamesPlayed": "93",
+   "proPos": "14",
+   "gamesPlayed": "94",
    "goals": "8",
    "assists": "9",
    "manOfTheMatch": "7",
    "ratingAve": "7.4",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "NoodleNinjitsu88",
@@ -2198,12 +2198,12 @@
   {
    "name": "Phoen1X-31",
    "proPos": "25",
-   "gamesPlayed": "37",
-   "goals": "6",
-   "assists": "8",
-   "manOfTheMatch": "3",
+   "gamesPlayed": "38",
+   "goals": "8",
+   "assists": "9",
+   "manOfTheMatch": "4",
    "ratingAve": "7.6",
-   "prevGoals": "0",
+   "prevGoals": "2",
    "favoritePosition": "forward"
   },
   {
@@ -2269,6 +2269,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-24T23:10:46.165Z"
+  "fetchedAt": "2026-12-24T23:20:48.403Z"
  }
 }

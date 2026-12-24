@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-24T23:10:46.165Z",
+ "fetchedAt": "2026-12-24T23:20:48.403Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1979,12 +1979,12 @@
   {
    "name": "MV33xChris",
    "proPos": "25",
-   "gamesPlayed": "388",
-   "goals": "303",
+   "gamesPlayed": "389",
+   "goals": "304",
    "assists": "202",
    "manOfTheMatch": "64",
    "ratingAve": "7.7",
-   "prevGoals": "2",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2099,14 +2099,14 @@
   },
   {
    "name": "KOEN WIE",
-   "proPos": "25",
-   "gamesPlayed": "194",
+   "proPos": "14",
+   "gamesPlayed": "195",
    "goals": "16",
    "assists": "14",
    "manOfTheMatch": "5",
    "ratingAve": "7.1",
-   "prevGoals": "1",
-   "favoritePosition": "forward"
+   "prevGoals": "0",
+   "favoritePosition": "midfielder"
   },
   {
    "name": "zZ_zid",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-24T23:10:46.165Z"
+  "fetchedAt": "2026-12-24T23:20:48.403Z"
  }
 }
