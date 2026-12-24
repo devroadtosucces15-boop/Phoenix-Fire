@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-24T20:40:46.343Z",
+ "fetchedAt": "2026-12-24T20:50:46.837Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -223,42 +223,6 @@
    "prevGoals9": "1",
    "prevGoals10": "0",
    "favoritePosition": "goalkeeper"
-  },
-  {
-   "name": "MV33xChris",
-   "gamesPlayed": "62",
-   "winRate": "79",
-   "goals": "36",
-   "assists": "24",
-   "cleanSheetsDef": "5",
-   "cleanSheetsGK": "1",
-   "shotSuccessRate": "48",
-   "passesMade": "770",
-   "passSuccessRate": "82",
-   "ratingAve": "7.4",
-   "tacklesMade": "57",
-   "tackleSuccessRate": "47",
-   "proName": "Raphinha",
-   "proPos": "25",
-   "proStyle": "0",
-   "proHeight": "170",
-   "proNationality": "54",
-   "proOverall": "82",
-   "proOverallStr": "82",
-   "manOfTheMatch": "9",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "1",
-   "prevGoals3": "1",
-   "prevGoals4": "0",
-   "prevGoals5": "2",
-   "prevGoals6": "0",
-   "prevGoals7": "8",
-   "prevGoals8": "6",
-   "prevGoals9": "2",
-   "prevGoals10": "2",
-   "favoritePosition": "forward"
   },
   {
    "name": "Pgaazus",
@@ -1776,7 +1740,7 @@
  "positionCount": {
   "midfielder": 5,
   "goalkeeper": 7,
-  "forward": 10,
+  "forward": 9,
   "defender": 3
  },
  "career": [
@@ -1856,17 +1820,6 @@
    "ratingAve": "6.9",
    "prevGoals": "0",
    "favoritePosition": "goalkeeper"
-  },
-  {
-   "name": "MV33xChris",
-   "proPos": "25",
-   "gamesPlayed": "383",
-   "goals": "296",
-   "assists": "199",
-   "manOfTheMatch": "63",
-   "ratingAve": "7.7",
-   "prevGoals": "0",
-   "favoritePosition": "forward"
   },
   {
    "name": "ImWizardJr",
@@ -2316,6 +2269,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-24T20:40:46.343Z"
+  "fetchedAt": "2026-12-24T20:50:46.837Z"
  }
 }
