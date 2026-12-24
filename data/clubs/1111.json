@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-24T21:30:53.933Z",
+ "fetchedAt": "2026-12-24T21:40:44.347Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1305,42 +1305,6 @@
    "prevGoals10": "0"
   },
   {
-   "name": "GoldenFrize",
-   "gamesPlayed": "0",
-   "favoritePosition": "",
-   "winRate": "0",
-   "goals": "0",
-   "assists": "0",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "0",
-   "passesMade": "0",
-   "passSuccessRate": "0",
-   "ratingAve": "0.0",
-   "tacklesMade": "0",
-   "tackleSuccessRate": "0",
-   "proName": "",
-   "proPos": "",
-   "proStyle": "",
-   "proHeight": "",
-   "proNationality": "",
-   "proOverall": "0",
-   "proOverallStr": "",
-   "manOfTheMatch": "0",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0"
-  },
-  {
    "name": "I-RJM-96-",
    "gamesPlayed": "0",
    "favoritePosition": "",
@@ -1943,9 +1907,9 @@
   {
    "name": "MV33xChris",
    "proPos": "25",
-   "gamesPlayed": "384",
+   "gamesPlayed": "385",
    "goals": "296",
-   "assists": "199",
+   "assists": "200",
    "manOfTheMatch": "63",
    "ratingAve": "7.7",
    "prevGoals": "0",
@@ -1954,7 +1918,7 @@
   {
    "name": "Ibekayne",
    "proPos": "5",
-   "gamesPlayed": "110",
+   "gamesPlayed": "111",
    "goals": "1",
    "assists": "2",
    "manOfTheMatch": "2",
@@ -2063,24 +2027,13 @@
   },
   {
    "name": "KOEN WIE",
-   "proPos": "14",
-   "gamesPlayed": "190",
+   "proPos": "25",
+   "gamesPlayed": "191",
    "goals": "13",
    "assists": "11",
    "manOfTheMatch": "5",
    "ratingAve": "7.1",
    "prevGoals": "0",
-   "favoritePosition": "midfielder"
-  },
-  {
-   "name": "GoldenFrize",
-   "proPos": "25",
-   "gamesPlayed": "245",
-   "goals": "253",
-   "assists": "182",
-   "manOfTheMatch": "42",
-   "ratingAve": "7.8",
-   "prevGoals": "3",
    "favoritePosition": "forward"
   },
   {
@@ -2410,6 +2363,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-24T21:30:53.933Z"
+  "fetchedAt": "2026-12-24T21:40:44.347Z"
  }
 }

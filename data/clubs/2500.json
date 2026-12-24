@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-24T21:30:53.933Z",
+ "fetchedAt": "2026-12-24T21:40:44.347Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -2044,7 +2044,7 @@
   {
    "name": "ImVietSoWhat",
    "proPos": "14",
-   "gamesPlayed": "18",
+   "gamesPlayed": "19",
    "goals": "0",
    "assists": "0",
    "manOfTheMatch": "1",
@@ -2055,7 +2055,7 @@
   {
    "name": "HristoNL",
    "proPos": "14",
-   "gamesPlayed": "397",
+   "gamesPlayed": "398",
    "goals": "211",
    "assists": "317",
    "manOfTheMatch": "14",
@@ -2110,12 +2110,12 @@
   {
    "name": "Ghostz_x12",
    "proPos": "25",
-   "gamesPlayed": "64",
-   "goals": "77",
+   "gamesPlayed": "65",
+   "goals": "80",
    "assists": "37",
-   "manOfTheMatch": "13",
-   "ratingAve": "7.9",
-   "prevGoals": "0",
+   "manOfTheMatch": "14",
+   "ratingAve": "8.0",
+   "prevGoals": "3",
    "favoritePosition": "forward"
   },
   {
@@ -2198,9 +2198,9 @@
   {
    "name": "Phoen1X-31",
    "proPos": "25",
-   "gamesPlayed": "33",
+   "gamesPlayed": "34",
    "goals": "5",
-   "assists": "4",
+   "assists": "5",
    "manOfTheMatch": "3",
    "ratingAve": "7.5",
    "prevGoals": "0",
@@ -2209,11 +2209,11 @@
   {
    "name": "Kittie1486",
    "proPos": "0",
-   "gamesPlayed": "25",
+   "gamesPlayed": "26",
    "goals": "0",
    "assists": "0",
    "manOfTheMatch": "1",
-   "ratingAve": "6.5",
+   "ratingAve": "6.4",
    "prevGoals": "0",
    "favoritePosition": "goalkeeper"
   },
@@ -2269,6 +2269,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-24T21:30:53.933Z"
+  "fetchedAt": "2026-12-24T21:40:44.347Z"
  }
 }
