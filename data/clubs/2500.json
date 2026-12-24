@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-24T14:20:46.370Z",
+ "fetchedAt": "2026-12-24T14:30:48.117Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1701,42 +1701,6 @@
    "prevGoals10": "0"
   },
   {
-   "name": "lI__B4NANA__Il",
-   "gamesPlayed": "0",
-   "favoritePosition": "",
-   "winRate": "0",
-   "goals": "0",
-   "assists": "0",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "0",
-   "passesMade": "0",
-   "passSuccessRate": "0",
-   "ratingAve": "0.0",
-   "tacklesMade": "0",
-   "tackleSuccessRate": "0",
-   "proName": "",
-   "proPos": "",
-   "proStyle": "",
-   "proHeight": "",
-   "proNationality": "",
-   "proOverall": "0",
-   "proOverallStr": "",
-   "manOfTheMatch": "0",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0"
-  },
-  {
    "name": "Phoen1X-31",
    "gamesPlayed": "0",
    "favoritePosition": "",
@@ -2279,17 +2243,6 @@
    "favoritePosition": "goalkeeper"
   },
   {
-   "name": "lI__B4NANA__Il",
-   "proPos": "25",
-   "gamesPlayed": "175",
-   "goals": "102",
-   "assists": "80",
-   "manOfTheMatch": "14",
-   "ratingAve": "6.7",
-   "prevGoals": "2",
-   "favoritePosition": "forward"
-  },
-  {
    "name": "Phoen1X-31",
    "proPos": "0",
    "gamesPlayed": "32",
@@ -2363,6 +2316,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-24T14:20:46.370Z"
+  "fetchedAt": "2026-12-24T14:30:48.117Z"
  }
 }
