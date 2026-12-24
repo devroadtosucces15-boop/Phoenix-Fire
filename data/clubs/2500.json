@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-24T20:20:43.467Z",
+ "fetchedAt": "2026-12-24T20:30:49.793Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -2102,9 +2102,9 @@
   {
    "name": "HristoNL",
    "proPos": "14",
-   "gamesPlayed": "394",
+   "gamesPlayed": "395",
    "goals": "210",
-   "assists": "316",
+   "assists": "317",
    "manOfTheMatch": "14",
    "ratingAve": "7.2",
    "prevGoals": "0",
@@ -2157,12 +2157,12 @@
   {
    "name": "Ghostz_x12",
    "proPos": "25",
-   "gamesPlayed": "61",
-   "goals": "74",
+   "gamesPlayed": "62",
+   "goals": "76",
    "assists": "37",
-   "manOfTheMatch": "12",
+   "manOfTheMatch": "13",
    "ratingAve": "8.0",
-   "prevGoals": "0",
+   "prevGoals": "2",
    "favoritePosition": "forward"
   },
   {
@@ -2316,6 +2316,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-24T20:20:43.467Z"
+  "fetchedAt": "2026-12-24T20:30:49.793Z"
  }
 }
