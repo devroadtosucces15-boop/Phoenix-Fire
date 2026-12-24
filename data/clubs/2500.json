@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-24T18:51:01.779Z",
+ "fetchedAt": "2026-12-24T19:01:03.373Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -2157,12 +2157,12 @@
   {
    "name": "Ghostz_x12",
    "proPos": "25",
-   "gamesPlayed": "57",
-   "goals": "68",
-   "assists": "30",
-   "manOfTheMatch": "11",
+   "gamesPlayed": "58",
+   "goals": "71",
+   "assists": "31",
+   "manOfTheMatch": "12",
    "ratingAve": "7.9",
-   "prevGoals": "1",
+   "prevGoals": "3",
    "favoritePosition": "forward"
   },
   {
@@ -2223,12 +2223,12 @@
   {
    "name": "-KRS-Tesoro-",
    "proPos": "0",
-   "gamesPlayed": "181",
+   "gamesPlayed": "182",
    "goals": "79",
    "assists": "93",
    "manOfTheMatch": "2",
    "ratingAve": "6.6",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "goalkeeper"
   },
   {
@@ -2316,6 +2316,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-24T18:51:01.779Z"
+  "fetchedAt": "2026-12-24T19:01:03.373Z"
  }
 }

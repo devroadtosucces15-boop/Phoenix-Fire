@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-24T18:51:01.779Z",
+ "fetchedAt": "2026-12-24T19:01:03.373Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1366,14 +1366,14 @@
   },
   {
    "name": "KOEN WIE",
-   "proPos": "25",
-   "gamesPlayed": "183",
+   "proPos": "14",
+   "gamesPlayed": "184",
    "goals": "13",
    "assists": "10",
    "manOfTheMatch": "5",
    "ratingAve": "7.1",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "itsjay030",
@@ -1576,12 +1576,12 @@
   {
    "name": "-KRS-Tesoro-",
    "proPos": "0",
-   "gamesPlayed": "181",
+   "gamesPlayed": "182",
    "goals": "79",
    "assists": "93",
    "manOfTheMatch": "2",
    "ratingAve": "6.6",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "goalkeeper"
   },
   {
@@ -1658,6 +1658,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-24T18:51:01.779Z"
+  "fetchedAt": "2026-12-24T19:01:03.373Z"
  }
 }
