@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-23T23:50:42.564Z",
+ "fetchedAt": "2026-12-24T00:00:44.850Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2023,12 +2023,12 @@
   {
    "name": "DOENGDOENGTJAK",
    "proPos": "25",
-   "gamesPlayed": "31",
-   "goals": "22",
-   "assists": "16",
-   "manOfTheMatch": "2",
-   "ratingAve": "7.5",
-   "prevGoals": "1",
+   "gamesPlayed": "32",
+   "goals": "24",
+   "assists": "17",
+   "manOfTheMatch": "3",
+   "ratingAve": "7.6",
+   "prevGoals": "2",
    "favoritePosition": "forward"
   },
   {
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-23T23:50:42.564Z"
+  "fetchedAt": "2026-12-24T00:00:44.850Z"
  }
 }
