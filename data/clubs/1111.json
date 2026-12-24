@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-24T17:40:44.066Z",
+ "fetchedAt": "2026-12-24T17:50:47.528Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -429,6 +429,42 @@
    "redCards": "0",
    "prevGoals": "0",
    "prevGoals1": "0",
+   "prevGoals2": "0",
+   "prevGoals3": "0",
+   "prevGoals4": "0",
+   "prevGoals5": "0",
+   "prevGoals6": "0",
+   "prevGoals7": "0",
+   "prevGoals8": "0",
+   "prevGoals9": "0",
+   "prevGoals10": "0",
+   "favoritePosition": "forward"
+  },
+  {
+   "name": "KOEN WIE",
+   "gamesPlayed": "35",
+   "winRate": "91",
+   "goals": "1",
+   "assists": "1",
+   "cleanSheetsDef": "0",
+   "cleanSheetsGK": "0",
+   "shotSuccessRate": "50",
+   "passesMade": "412",
+   "passSuccessRate": "83",
+   "ratingAve": "7.2",
+   "tacklesMade": "47",
+   "tackleSuccessRate": "46",
+   "proName": "Wie",
+   "proPos": "25",
+   "proStyle": "0",
+   "proHeight": "171",
+   "proNationality": "34",
+   "proOverall": "77",
+   "proOverallStr": "77",
+   "manOfTheMatch": "1",
+   "redCards": "0",
+   "prevGoals": "1",
+   "prevGoals1": "1",
    "prevGoals2": "0",
    "prevGoals3": "0",
    "prevGoals4": "0",
@@ -1812,7 +1848,7 @@
  "positionCount": {
   "midfielder": 5,
   "goalkeeper": 2,
-  "forward": 11,
+  "forward": 12,
   "defender": 6
  },
  "career": [
@@ -2024,6 +2060,17 @@
    "ratingAve": "3.0",
    "prevGoals": "0",
    "favoritePosition": ""
+  },
+  {
+   "name": "KOEN WIE",
+   "proPos": "25",
+   "gamesPlayed": "183",
+   "goals": "13",
+   "assists": "10",
+   "manOfTheMatch": "5",
+   "ratingAve": "7.1",
+   "prevGoals": "0",
+   "favoritePosition": "forward"
   },
   {
    "name": "GoldenFrize",
@@ -2363,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-24T17:40:44.066Z"
+  "fetchedAt": "2026-12-24T17:50:47.528Z"
  }
 }
