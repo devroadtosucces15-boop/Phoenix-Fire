@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-24T02:01:00.102Z",
+ "fetchedAt": "2026-12-24T02:11:03.642Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -331,42 +331,6 @@
    "prevGoals9": "0",
    "prevGoals10": "0",
    "favoritePosition": "defender"
-  },
-  {
-   "name": "Dimantu_",
-   "gamesPlayed": "39",
-   "winRate": "76",
-   "goals": "18",
-   "assists": "16",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "24",
-   "passesMade": "747",
-   "passSuccessRate": "88",
-   "ratingAve": "7.3",
-   "tacklesMade": "41",
-   "tackleSuccessRate": "22",
-   "proName": "Dimantu",
-   "proPos": "25",
-   "proStyle": "0",
-   "proHeight": "162",
-   "proNationality": "21",
-   "proOverall": "85",
-   "proOverallStr": "85",
-   "manOfTheMatch": "4",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "2",
-   "prevGoals3": "0",
-   "prevGoals4": "1",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "1",
-   "prevGoals8": "2",
-   "prevGoals9": "0",
-   "prevGoals10": "2",
-   "favoritePosition": "forward"
   },
   {
    "name": "MattEchecs",
@@ -1848,7 +1812,7 @@
  "positionCount": {
   "midfielder": 5,
   "goalkeeper": 7,
-  "forward": 11,
+  "forward": 10,
   "defender": 4
  },
  "career": [
@@ -1972,17 +1936,6 @@
    "ratingAve": "7.5",
    "prevGoals": "0",
    "favoritePosition": "defender"
-  },
-  {
-   "name": "Dimantu_",
-   "proPos": "25",
-   "gamesPlayed": "305",
-   "goals": "175",
-   "assists": "141",
-   "manOfTheMatch": "49",
-   "ratingAve": "7.6",
-   "prevGoals": "0",
-   "favoritePosition": "forward"
   },
   {
    "name": "Cash711Money",
@@ -2410,6 +2363,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-24T02:01:00.102Z"
+  "fetchedAt": "2026-12-24T02:11:03.642Z"
  }
 }
