@@ -8,7 +8,7 @@ Crest, logo, favicons and theme layer laid over the built site
 
 - `apple-touch-icon.png` (71050 bytes)
 - `crest-lg.png` (1251545 bytes)
-- `crest-sm.png` (61529 bytes)
+- `crest-sm.png` (18601 bytes)
 - `crest.png` (814376 bytes)
 - `crest3d-tex.png` (1580905 bytes)
 - `icon-192.png` (86036 bytes)
