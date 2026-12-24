@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-24T22:40:49.680Z",
+ "fetchedAt": "2026-12-24T22:50:46.172Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1276,12 +1276,12 @@
   {
    "name": "MV33xChris",
    "proPos": "25",
-   "gamesPlayed": "387",
-   "goals": "301",
+   "gamesPlayed": "388",
+   "goals": "303",
    "assists": "202",
    "manOfTheMatch": "64",
    "ratingAve": "7.7",
-   "prevGoals": "1",
+   "prevGoals": "2",
    "favoritePosition": "forward"
   },
   {
@@ -1320,9 +1320,9 @@
   {
    "name": "KOEN WIE",
    "proPos": "25",
-   "gamesPlayed": "193",
-   "goals": "15",
-   "assists": "13",
+   "gamesPlayed": "194",
+   "goals": "16",
+   "assists": "14",
    "manOfTheMatch": "5",
    "ratingAve": "7.1",
    "prevGoals": "1",
@@ -1419,12 +1419,12 @@
   {
    "name": "HristoNL",
    "proPos": "14",
-   "gamesPlayed": "400",
+   "gamesPlayed": "401",
    "goals": "213",
-   "assists": "320",
+   "assists": "322",
    "manOfTheMatch": "14",
    "ratingAve": "7.2",
-   "prevGoals": "2",
+   "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
@@ -1474,7 +1474,7 @@
   {
    "name": "ManiManolo88",
    "proPos": "25",
-   "gamesPlayed": "92",
+   "gamesPlayed": "93",
    "goals": "8",
    "assists": "9",
    "manOfTheMatch": "7",
@@ -1611,6 +1611,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-24T22:40:49.680Z"
+  "fetchedAt": "2026-12-24T22:50:46.172Z"
  }
 }

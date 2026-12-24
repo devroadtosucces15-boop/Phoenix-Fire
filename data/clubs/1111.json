@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-24T22:40:49.680Z",
+ "fetchedAt": "2026-12-24T22:50:46.172Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -511,6 +511,42 @@
    "prevGoals9": "0",
    "prevGoals10": "0",
    "favoritePosition": "midfielder"
+  },
+  {
+   "name": "MejMech",
+   "gamesPlayed": "4",
+   "winRate": "75",
+   "goals": "0",
+   "assists": "0",
+   "cleanSheetsDef": "2",
+   "cleanSheetsGK": "0",
+   "shotSuccessRate": "0",
+   "passesMade": "61",
+   "passSuccessRate": "92",
+   "ratingAve": "7.4",
+   "tacklesMade": "5",
+   "tackleSuccessRate": "45",
+   "proName": "M. La Honda",
+   "proPos": "5",
+   "proStyle": "0",
+   "proHeight": "187",
+   "proNationality": "97",
+   "proOverall": "83",
+   "proOverallStr": "83",
+   "manOfTheMatch": "0",
+   "redCards": "0",
+   "prevGoals": "0",
+   "prevGoals1": "0",
+   "prevGoals2": "0",
+   "prevGoals3": "0",
+   "prevGoals4": "0",
+   "prevGoals5": "0",
+   "prevGoals6": "0",
+   "prevGoals7": "0",
+   "prevGoals8": "0",
+   "prevGoals9": "0",
+   "prevGoals10": "0",
+   "favoritePosition": "defender"
   },
   {
    "name": "Lucus1997",
@@ -1849,7 +1885,7 @@
   "midfielder": 5,
   "goalkeeper": 2,
   "forward": 12,
-  "defender": 6
+  "defender": 7
  },
  "career": [
   {
@@ -1943,21 +1979,21 @@
   {
    "name": "MV33xChris",
    "proPos": "25",
-   "gamesPlayed": "387",
-   "goals": "301",
+   "gamesPlayed": "388",
+   "goals": "303",
    "assists": "202",
    "manOfTheMatch": "64",
    "ratingAve": "7.7",
-   "prevGoals": "1",
+   "prevGoals": "2",
    "favoritePosition": "forward"
   },
   {
    "name": "Ibekayne",
    "proPos": "5",
-   "gamesPlayed": "113",
+   "gamesPlayed": "114",
    "goals": "1",
    "assists": "2",
-   "manOfTheMatch": "2",
+   "manOfTheMatch": "3",
    "ratingAve": "7.3",
    "prevGoals": "0",
    "favoritePosition": "defender"
@@ -2064,9 +2100,9 @@
   {
    "name": "KOEN WIE",
    "proPos": "25",
-   "gamesPlayed": "193",
-   "goals": "15",
-   "assists": "13",
+   "gamesPlayed": "194",
+   "goals": "16",
+   "assists": "14",
    "manOfTheMatch": "5",
    "ratingAve": "7.1",
    "prevGoals": "1",
@@ -2115,6 +2151,17 @@
    "ratingAve": "6.1",
    "prevGoals": "0",
    "favoritePosition": "goalkeeper"
+  },
+  {
+   "name": "MejMech",
+   "proPos": "5",
+   "gamesPlayed": "1111",
+   "goals": "874",
+   "assists": "919",
+   "manOfTheMatch": "192",
+   "ratingAve": "7.4",
+   "prevGoals": "1",
+   "favoritePosition": "defender"
   },
   {
    "name": "L o l i yey",
@@ -2410,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-24T22:40:49.680Z"
+  "fetchedAt": "2026-12-24T22:50:46.172Z"
  }
 }
