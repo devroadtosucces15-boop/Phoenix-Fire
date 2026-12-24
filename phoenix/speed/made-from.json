@@ -1,0 +1,10 @@
+{
+  "crest-lg.avif": {
+    "art": "crest-lg.png",
+    "sha256": "cccf72e33e9882ab4d8cd0ce3fca106da8339f6cf570a4fc65772cfa1ed8e4f2"
+  },
+  "crest-md.png": {
+    "art": "crest.png",
+    "sha256": "53ebf7028197719b5c705f3b5d62393304372a89a695635bc24996ff0b8858e0"
+  }
+}

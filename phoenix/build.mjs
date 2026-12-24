@@ -6,6 +6,7 @@
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import { execFileSync } from 'node:child_process'; import { fileURLToPath, pathToFileURL } from 'node:url';
 import { assertNoLeaks } from './leakcheck.mjs';
 import { HASH_TABLE } from '../next/lib/redirects.mjs';
+import { speed } from './speed.mjs';
 const here = path.dirname(fileURLToPath(import.meta.url)), repo = path.resolve(here, '..');
 const arg = (k) => { const i = process.argv.indexOf(k); return i > -1 ? process.argv[i + 1] : null; };
 const out = path.resolve(arg('--out') || path.join(repo, 'site', 'phoenix'));
@@ -164,6 +165,8 @@ try {
     const stubs = emitLegacyStubs({ out, players: (data.players || []).map((p) => ({ id: p.id, k: p.k })) });
     console.log(`phoenix: ${Object.keys(stubs).length} legacy redirect stubs`);
   }
+  try { console.log(`phoenix: speed pass on ${speed(out)} pages`); } // delivery only: lighter pictures, own fonts, one style file (phoenix/speed.mjs)
+  catch (e) { console.error('phoenix: speed pass skipped, the site is published without it: ' + e.message); } // never stops a site update; tests/speed.test.mjs goes red instead
   console.log(`phoenix: ${pages} pages -> ${path.relative(repo, out)}`);
   // 6. guard: next/ and web/ are shared sources themed here; the output must not show another club's name or palette
   assertNoLeaks(out, (m) => { console.error(m); process.exitCode = 1; });
