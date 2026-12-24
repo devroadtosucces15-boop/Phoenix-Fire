@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-12-24T22:00:17.094Z",
+ "fetchedAt": "2026-12-24T22:05:31.549Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -747,12 +747,12 @@
   {
    "name": "Doonan_94",
    "proPos": "14",
-   "gamesPlayed": "349",
-   "goals": "219",
+   "gamesPlayed": "350",
+   "goals": "220",
    "assists": "256",
    "manOfTheMatch": "70",
    "ratingAve": "7.8",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "midfielder"
   },
   {
@@ -769,18 +769,18 @@
   {
    "name": "Strohkopf1903",
    "proPos": "0",
-   "gamesPlayed": "25",
+   "gamesPlayed": "26",
    "goals": "2",
    "assists": "0",
    "manOfTheMatch": "1",
-   "ratingAve": "6.0",
+   "ratingAve": "5.9",
    "prevGoals": "0",
    "favoritePosition": "goalkeeper"
   },
   {
    "name": "ImVietSoWhat",
    "proPos": "14",
-   "gamesPlayed": "19",
+   "gamesPlayed": "20",
    "goals": "0",
    "assists": "0",
    "manOfTheMatch": "1",
@@ -906,6 +906,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 0,
-  "fetchedAt": "2026-12-24T22:00:17.094Z"
+  "fetchedAt": "2026-12-24T22:05:31.549Z"
  }
 }
