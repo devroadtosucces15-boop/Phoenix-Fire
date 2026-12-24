@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-24T19:40:42.630Z",
+ "fetchedAt": "2026-12-24T19:50:47.964Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1367,7 +1367,7 @@
   {
    "name": "KOEN WIE",
    "proPos": "14",
-   "gamesPlayed": "185",
+   "gamesPlayed": "186",
    "goals": "13",
    "assists": "10",
    "manOfTheMatch": "5",
@@ -1658,6 +1658,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-24T19:40:42.630Z"
+  "fetchedAt": "2026-12-24T19:50:47.964Z"
  }
 }
