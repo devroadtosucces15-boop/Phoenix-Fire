@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-25T18:40:40.935Z",
+ "fetchedAt": "2026-12-25T18:50:48.598Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -511,42 +511,6 @@
    "prevGoals9": "0",
    "prevGoals10": "0",
    "favoritePosition": "forward"
-  },
-  {
-   "name": "Usman4518",
-   "gamesPlayed": "10",
-   "winRate": "100",
-   "goals": "0",
-   "assists": "0",
-   "cleanSheetsDef": "2",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "0",
-   "passesMade": "147",
-   "passSuccessRate": "90",
-   "ratingAve": "7.4",
-   "tacklesMade": "9",
-   "tackleSuccessRate": "56",
-   "proName": "Lil Uzi",
-   "proPos": "14",
-   "proStyle": "0",
-   "proHeight": "179",
-   "proNationality": "0",
-   "proOverall": "87",
-   "proOverallStr": "87",
-   "manOfTheMatch": "1",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "midfielder"
   },
   {
    "name": "Andywcx",
@@ -1234,7 +1198,7 @@
   }
  ],
  "positionCount": {
-  "midfielder": 6,
+  "midfielder": 5,
   "goalkeeper": 5,
   "forward": 11,
   "defender": 6
@@ -1393,17 +1357,6 @@
    "ratingAve": "7.6",
    "prevGoals": "0",
    "favoritePosition": "forward"
-  },
-  {
-   "name": "Usman4518",
-   "proPos": "5",
-   "gamesPlayed": "426",
-   "goals": "339",
-   "assists": "368",
-   "manOfTheMatch": "85",
-   "ratingAve": "7.5",
-   "prevGoals": "6",
-   "favoritePosition": "defender"
   },
   {
    "name": "Andywcx",
@@ -1611,6 +1564,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-25T18:40:40.935Z"
+  "fetchedAt": "2026-12-25T18:50:48.598Z"
  }
 }
