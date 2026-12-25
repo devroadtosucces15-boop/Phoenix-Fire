@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-25T21:30:42.767Z",
+ "fetchedAt": "2026-12-25T21:40:45.892Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1878,14 +1878,14 @@
   },
   {
    "name": "MattEchecs",
-   "proPos": "14",
-   "gamesPlayed": "448",
+   "proPos": "5",
+   "gamesPlayed": "449",
    "goals": "153",
    "assists": "238",
    "manOfTheMatch": "59",
    "ratingAve": "7.8",
    "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "defender"
   },
   {
    "name": "TackyMaple33433",
@@ -2033,7 +2033,7 @@
   {
    "name": "D__Zoff",
    "proPos": "0",
-   "gamesPlayed": "604",
+   "gamesPlayed": "605",
    "goals": "175",
    "assists": "116",
    "manOfTheMatch": "33",
@@ -2269,6 +2269,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-25T21:30:42.767Z"
+  "fetchedAt": "2026-12-25T21:40:45.892Z"
  }
 }
