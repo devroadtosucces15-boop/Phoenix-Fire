@@ -13,7 +13,7 @@ export function leagueMatches({ homeMatches, homeId, isHidden, oppOf, result }) 
   return homeMatches.map((m) => {
     const opp = oppOf(m, homeId);
     return {
-      id: m.matchId, ts: m.timestamp, opp, gf: num(m.clubs[homeId].goals), ga: num(m.clubs[opp]?.goals), res: result(m.clubs[homeId]),
+      id: m.matchId, ts: m.timestamp, opp, gf: num(m.clubs[homeId].goals), ga: num(m.clubs[opp]?.goals), res: result(m.clubs[homeId], m.clubs[opp]),
       players: Object.entries(m.players?.[homeId] || {}).filter(([pid]) => !isHidden(pid)).map(([pid, p]) => ({
         k: pid, n: p.playername, g: num(p.goals), a: num(p.assists), r: num(p.rating), motm: num(p.mom) > 0, shots: num(p.shots), secs: num(p.secondsPlayed), grp: M.groupOf(p.pos),
         // P1.8 – dribbles / second assists, only in games archived since they're kept (else left out → "–").
