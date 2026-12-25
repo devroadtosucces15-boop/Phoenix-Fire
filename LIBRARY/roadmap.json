@@ -1451,10 +1451,6 @@
       "text": "PF-012 onward should add a `LIBRARY/CLAIMS.md` claim for `tools/brain/` (PF-011 was a single session, nothing else live)."
     },
     {
-      "date": "2026-11-16",
-      "text": "tests/brain.test.mjs 'inbox: listed newest first' fails on clean main: note ids are second-resolution plus a random suffix, so two notes made in the same second sort by the suffix. Add a millisecond or counter part to the id (and its ID regex). (tools/brain/inbox.mjs:16,43)"
-    },
-    {
       "date": "2026-11-17",
       "text": "intermittently red suites: tests/dj.test.mjs 'identical snapshot is not re-pushed' was a clock flake (startedAt is whole seconds, the fake player does not advance): fixed in PF-022d with an injectable clock in dj/src/bridge.js (the test freezes it). tests/design.test.mjs (Chrome renderer) fails only inside the Claude sandbox ('Chrome exited'), passes unsandboxed: not a code flake, run it with the sandbox off. cardstudio, brain and forwarder passed repeatedly alone and in the full run here; the forwarder red was real (the Control Center data-dl alias list) and is fixed."
     },
@@ -1472,28 +1468,26 @@
     },
     {
       "date": "2026-11-18",
-      "text": "Friendly results are scored wrong in Discord/site cards: EA sends wins, ties, losses and result as 0 for friendlies, so scripts/build.mjs result() (line 129) and scripts/lib/resultpost.mjs (res from wins/losses) call a 3-0 friendly a Draw (/last, results card, club form, result post). Score from goals when all three are 0 (the session recap already does). Found in the stats preview, PLANNING/MATCHSTATS-REVIEW.md."
-    },
-    {
-      "date": "2026-11-18",
       "text": "The match review picture (scripts/cards.mjs reviewCard) renders 1736 px tall on the 1700 px post canvas for a match with 3 recommendations plus the event rows (build warns 'content too long for the shared canvas'); trim or let the canvas grow before adding rows."
-    },
-    {
-      "date": "2026-11-18",
-      "text": "Friendlies: the match picture header says LEAGUE for a friendly (scripts/cards.mjs matchPicture eyebrow uses mp.mode), and none of the 29 archived friendlies carries EA event counters, so decoded stats exist only for league and playoff games. Seen in the stats preview artifact."
     },
     {
       "date": "2026-11-23",
       "text": "Builds page still has a Managers box (feature or unpost another member's build, /api/probuilds/feature and /unpost, next/static/builds.js): move it into a Control Center tool (found in the Control Center deck layout work, see PLANNING/CONTROL-CENTER.md)."
     },
     {
-      "date": "2026-11-23",
-      "text": "Failing before the deck layout work (not caused by it): tests/layout-r2 R35 (header icon size), next-quality perf (scripts over 330 KB average), engagement-points (weekly pay on setting availability), events calendar, lfg muted member, rushscan second save, design renderer (needs Chrome)."
-    },
-    {
       "date": "2026-12-19",
       "text": "Watch in Discord (owner request, not a roadmap item): Twitch's own player cannot run in the Activity (Discord's real page rules, read from the live address). A relay is built and tested on the PC only (relay/, MediaMTX, no re-encoding) and the Activity plays it with the alert layer on top. Waiting for the owner: a public HTTPS address for the relay and the URL mappings /relay, /preview, /chat; home upload may not carry 20 to 50 viewers without a re-encode. Details and steps: LIBRARY/STREAM-WATCH.md.",
       "where": "relay/, next/stream/activity/, LIBRARY/STREAM-WATCH.md"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "Two checks stay red on purpose: next-quality perf (pages load about 448 KB of scripts on average, the limit is 330 KB) and botstudio gallery (57 MB without ImageMagick on the machine, the limit is 16 MB).",
+      "where": "tests/next-quality.test.mjs, tools/bot-studio/lib/gallery.mjs"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "No workflow runs the tests before the bot or the site goes live, so a missing import reached the live bot twice (match results on Nov 30, event post refresh since Nov 27). Run tests/run.mjs first in both deploy workflows.",
+      "where": ".github/workflows/bot.yml, .github/workflows/update.yml"
     }
   ]
 }
