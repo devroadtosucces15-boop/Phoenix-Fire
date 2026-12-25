@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-25T23:10:45.233Z",
+ "fetchedAt": "2026-12-25T23:20:56.504Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1845,14 +1845,14 @@
   },
   {
    "name": "O Jokerz Ace O",
-   "proPos": "5",
-   "gamesPlayed": "438",
-   "goals": "131",
+   "proPos": "14",
+   "gamesPlayed": "439",
+   "goals": "132",
    "assists": "189",
    "manOfTheMatch": "53",
    "ratingAve": "7.5",
-   "prevGoals": "0",
-   "favoritePosition": "defender"
+   "prevGoals": "1",
+   "favoritePosition": "midfielder"
   },
   {
    "name": "Cash711Money",
@@ -1879,7 +1879,7 @@
   {
    "name": "MattEchecs",
    "proPos": "14",
-   "gamesPlayed": "452",
+   "gamesPlayed": "453",
    "goals": "153",
    "assists": "238",
    "manOfTheMatch": "59",
@@ -2269,6 +2269,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-25T23:10:45.233Z"
+  "fetchedAt": "2026-12-25T23:20:56.504Z"
  }
 }
