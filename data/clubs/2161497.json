@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-12-25T00:41:06.574Z",
+ "fetchedAt": "2026-12-25T00:51:03.597Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -805,22 +805,22 @@
   {
    "name": "Strohkopf1903",
    "proPos": "0",
-   "gamesPlayed": "31",
+   "gamesPlayed": "32",
    "goals": "2",
    "assists": "0",
    "manOfTheMatch": "1",
-   "ratingAve": "6.0",
+   "ratingAve": "5.9",
    "prevGoals": "0",
    "favoritePosition": "goalkeeper"
   },
   {
    "name": "ImVietSoWhat",
    "proPos": "14",
-   "gamesPlayed": "25",
+   "gamesPlayed": "26",
    "goals": "0",
    "assists": "0",
    "manOfTheMatch": "1",
-   "ratingAve": "6.9",
+   "ratingAve": "7.0",
    "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
@@ -953,6 +953,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-25T00:41:06.574Z"
+  "fetchedAt": "2026-12-25T00:51:03.597Z"
  }
 }
