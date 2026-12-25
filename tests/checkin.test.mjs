@@ -2,7 +2,7 @@
 import { call, env, login, sqlite } from './mock.mjs';
 import worker from '../bot/worker.js';
 import { plainText } from '../bot/ui.js';
-import { eventReminders, kickoffNotes, MIN_REAL, checkinNudges, openCheckinNow } from '../bot/events.js';
+import { eventReminders, kickoffNotes, MIN_REAL, checkinNudges, openCheckinNow, publishLineupCall } from '../bot/events.js';
 import { checkinOpen } from '../bot/matchflow.js';
 import fs from 'node:fs';
 import { t, done } from './lib.mjs';
@@ -125,6 +125,12 @@ const card = posts.slice(cp).find((p) => btnsOf(p).some((x) => x.custom_id === `
 t('open check-in now: the card really carries a Check in button, in the event channel', !!opened.posted && card?.channel === '70001' && /Check in now/.test(txt(card)) && !/30 MINUTES BEFORE/.test(txt(card)));
 t('… and the player can then check in from the button', /checked in/.test(txt((await button(`phoenix:ci:${e20}`, '500')).data)) && !!sqlite.prepare("SELECT 1 FROM event_checkins WHERE event_id = ? AND user_id = '500'").get(e20));
 t('… and it closes when the event starts', (() => { const e = evRow(e20); return checkinOpen(e, e.start - 1000) && !checkinOpen(e, e.start + 1000); })());
+
+// ----- the lineup call is posted and remembered -----
+const eCall = (await call(mgr, '/api/events', { type: 'league', ...inMin(50), tz: 'UTC', discord: { channel: '70001' } })).d.id;
+await call(a, '/api/events/rsvp', { ids: [eCall], status: 'yes' });
+const callRes = await publishLineupCall(env, eCall, { u: '600' }).catch((e) => ({ error: e.message }));
+t(`publishing a lineup call finishes and saves which message it posted${callRes?.error ? `: ${callRes.error}` : ''}`, !!callRes?.posted && !!evRow(eCall).lineup_msg && !!evRow(eCall).lineup_channel);
 
 // ----- kick-off notes by event type -----
 t('minimum real players: league 6, playoffs 8, others none', MIN_REAL.league === 6 && MIN_REAL.playoffs === 8 && !MIN_REAL.friendly);
