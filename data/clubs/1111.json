@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-25T15:10:40.912Z",
+ "fetchedAt": "2026-12-25T15:20:50.874Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1901,14 +1901,14 @@
   },
   {
    "name": "rza-94",
-   "proPos": "14",
-   "gamesPlayed": "1138",
+   "proPos": "0",
+   "gamesPlayed": "1139",
    "goals": "516",
    "assists": "624",
    "manOfTheMatch": "180",
    "ratingAve": "7.9",
    "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "goalkeeper"
   },
   {
    "name": "OH-912",
@@ -1968,12 +1968,12 @@
   {
    "name": "zouz94230",
    "proPos": "5",
-   "gamesPlayed": "385",
+   "gamesPlayed": "386",
    "goals": "266",
-   "assists": "183",
+   "assists": "184",
    "manOfTheMatch": "60",
    "ratingAve": "7.6",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "defender"
   },
   {
@@ -2111,12 +2111,12 @@
   {
    "name": "zZ_zid",
    "proPos": "14",
-   "gamesPlayed": "432",
+   "gamesPlayed": "433",
    "goals": "423",
    "assists": "436",
    "manOfTheMatch": "59",
    "ratingAve": "7.3",
-   "prevGoals": "2",
+   "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
@@ -2155,7 +2155,7 @@
   {
    "name": "MejMech",
    "proPos": "5",
-   "gamesPlayed": "1125",
+   "gamesPlayed": "1126",
    "goals": "884",
    "assists": "938",
    "manOfTheMatch": "195",
@@ -2198,14 +2198,14 @@
   },
   {
    "name": "AliasX47",
-   "proPos": "14",
-   "gamesPlayed": "462",
+   "proPos": "5",
+   "gamesPlayed": "463",
    "goals": "548",
    "assists": "314",
    "manOfTheMatch": "56",
    "ratingAve": "7.7",
    "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "defender"
   },
   {
    "name": "Peru-Chocolate",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-25T15:10:40.912Z"
+  "fetchedAt": "2026-12-25T15:20:50.874Z"
  }
 }
