@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-25T16:30:45.106Z",
+ "fetchedAt": "2026-12-25T16:40:57.435Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -2187,12 +2187,12 @@
   {
    "name": "lI__B4NANA__Il",
    "proPos": "5",
-   "gamesPlayed": "180",
-   "goals": "102",
-   "assists": "80",
-   "manOfTheMatch": "15",
+   "gamesPlayed": "181",
+   "goals": "104",
+   "assists": "81",
+   "manOfTheMatch": "16",
    "ratingAve": "6.7",
-   "prevGoals": "0",
+   "prevGoals": "2",
    "favoritePosition": "defender"
   },
   {
@@ -2269,6 +2269,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-25T16:30:45.106Z"
+  "fetchedAt": "2026-12-25T16:40:57.435Z"
  }
 }
