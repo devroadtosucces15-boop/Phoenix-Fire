@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-25T17:30:44.209Z",
+ "fetchedAt": "2026-12-25T17:40:44.673Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -909,7 +909,7 @@
    "favoritePosition": "goalkeeper"
   },
   {
-   "name": "-KRS-Tesoro-",
+   "name": "-PHX-Tesoro-",
    "gamesPlayed": "34",
    "winRate": "91",
    "goals": "2",
@@ -1527,7 +1527,7 @@
    "favoritePosition": "goalkeeper"
   },
   {
-   "name": "-KRS-Tesoro-",
+   "name": "-PHX-Tesoro-",
    "proPos": "25",
    "gamesPlayed": "184",
    "goals": "82",
@@ -1611,6 +1611,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-25T17:30:44.209Z"
+  "fetchedAt": "2026-12-25T17:40:44.673Z"
  }
 }
