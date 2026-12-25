@@ -55,7 +55,7 @@ export function fillSlots(slots, candidates) {
 // over their last events; a no-show counts against), 3. who ticked in first. Askers who lose a slot fall to their second pick,
 // and whoever is still unplaced goes through today's group fill (usual / most played / best-fit position by stats), so nobody
 // sits out over a mismatch. With no preferences at all the output is exactly fillSlots(): the layers only add to it.
-const ASK_FOR = { ST: ['ST', 'CF'] }; // a "ST" ask also covers the CF slot
+const ASK_FOR = { ST: ['ST', 'CF'], LB: ['LB', 'LWB'], RB: ['RB', 'RWB'], LWB: ['LWB', 'LB'], RWB: ['RWB', 'RB'] }; // a "ST" ask also covers the CF slot
 const slotFits = (pos, ask) => pos === ask || (ASK_FOR[ask] ?? []).includes(pos);
 // Best first: higher level, then higher commitment, then earlier check-in. Missing values never reorder anything.
 export function rankCompare(a, b) {

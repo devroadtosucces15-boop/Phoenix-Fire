@@ -114,7 +114,7 @@ export function slotCategory(code) {
   if (c === 'GK') return 'gk';
   if (['ST', 'LS', 'RS', 'LST', 'RST', 'CF', 'LF', 'RF', 'LW', 'RW'].includes(c)) return 'att';
   if (['CAM', 'LAM', 'RAM'].includes(c)) return 'cam';
-  if (['LM', 'RM', 'LWB', 'RWB', 'LB', 'RB'].includes(c)) return 'wide';
+  if (['LM', 'RM', 'LWB', 'RWB', 'LB', 'RB', 'LFB', 'RFB'].includes(c)) return 'wide';
   if (['CDM', 'LDM', 'RDM', 'LCDM', 'RCDM', 'CM', 'LCM', 'RCM'].includes(c)) return 'cdm';
   return 'def';
 }
@@ -147,6 +147,7 @@ export function mapSlotToFormation(pos, slots) {
     LM: ['LWB', 'LW', 'LAM', 'LB', 'LCM'], RM: ['RWB', 'RW', 'RAM', 'RB', 'RCM'],
     LWB: ['LB', 'LM', 'LW', 'LCB'], RWB: ['RB', 'RM', 'RW', 'RCB'],
     LB: ['LWB', 'LCB', 'LM'], RB: ['RWB', 'RCB', 'RM'],
+    LFB: ['LB', 'LWB', 'LCB', 'LM'], RFB: ['RB', 'RWB', 'RCB', 'RM'],
     CDM: ['LDM', 'RDM', 'CM', 'LCM', 'RCM', 'CB'], LDM: ['CDM', 'LCM', 'CM'], RDM: ['CDM', 'RCM', 'CM'],
     LCDM: ['LDM', 'CDM', 'LCM'], RCDM: ['RDM', 'CDM', 'RCM'],
     CM: ['LCM', 'RCM', 'CDM', 'LDM', 'RDM', 'CAM'], LCM: ['CM', 'LDM', 'CDM', 'CAM', 'LM'], RCM: ['CM', 'RDM', 'CDM', 'CAM', 'RM'],

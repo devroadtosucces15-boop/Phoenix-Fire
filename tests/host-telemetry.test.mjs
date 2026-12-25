@@ -50,6 +50,16 @@ test('3-pass Suggested XI solver performs 1-step flex shift to fill uncovered sl
   assert.equal(cam.assigned.RM.p.name, 'Eli');
 });
 
+test('a left or right full-back pick lands on that side, never on a striker slot', () => {
+  for (const f of ['4-3-3', '4-4-2', '3-5-2 (CDM)', '5-3-2']) {
+    const slots = normalizeFormationSlots(FORMATIONS[f]);
+    const res = solveSuggestedXI(slots, [{ user_id: '1', name: 'Lefty', status: 'yes', prefs: ['LFB'] }, { user_id: '2', name: 'Righty', status: 'yes', prefs: ['RFB'] }], new Map());
+    const at = (n) => Object.entries(res.assigned).find(([, v]) => v.p?.name === n)?.[0];
+    assert.ok(['LB', 'LWB'].includes(at('Lefty')), `${f}: LFB landed on ${at('Lefty')}`);
+    assert.ok(['RB', 'RWB'].includes(at('Righty')), `${f}: RFB landed on ${at('Righty')}`);
+  }
+});
+
 test('rollCallSvg renders matte-black + glowing gold + max-3 avatar overflow + >12 roster overflow', () => {
   const slots = normalizeFormationSlots(FORMATIONS['3-5-2']);
   const rsvps = Array.from({ length: 15 }, (_, i) => ({

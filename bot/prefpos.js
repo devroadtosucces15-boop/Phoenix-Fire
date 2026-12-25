@@ -19,7 +19,12 @@ export function cleanPref(list, allowed = null) {
   const out = list.map((x) => String(x).toUpperCase().trim()).flatMap((x) => LEGACY[x] ?? [x]).filter((x) => ok.has(x));
   return [...new Set(out)].slice(0, PREF_MAX);
 }
-export const expandPref = (list) => cleanPref(list).flatMap((g) => PREF_EXPAND[g] ?? [g]);
+const BASE_POS = {
+  LFB: 'LB', RFB: 'RB', LCB: 'CB', RCB: 'CB', LCM: 'CM', RCM: 'CM', LDM: 'CDM', RDM: 'CDM', LCDM: 'CDM', RCDM: 'CDM',
+  LAM: 'CAM', RAM: 'CAM', LS: 'ST', RS: 'ST', LST: 'ST', RST: 'ST', LF: 'CF', RF: 'CF',
+};
+export const basePos = (p) => BASE_POS[p] ?? p;
+export const expandPref = (list) => cleanPref(list).flatMap((g) => PREF_EXPAND[g] ?? [g]).map(basePos);
 export const parsePref = (s) => { try { return cleanPref(JSON.parse(s)); } catch { return []; } };
 // The small boxes on the post: `ST` `CAM` `RW` (a code span each), left-aligned right after the name. '' when nothing was picked.
 export const prefTags = (list) => cleanPref(list).map((p) => `\`${p}\``).join(' ');
