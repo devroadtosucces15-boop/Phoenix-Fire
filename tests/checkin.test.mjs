@@ -2,7 +2,8 @@
 import { call, env, login, sqlite } from './mock.mjs';
 import worker from '../bot/worker.js';
 import { plainText } from '../bot/ui.js';
-import { eventReminders, kickoffNotes, MIN_REAL, checkinNudges } from '../bot/events.js';
+import { eventReminders, kickoffNotes, MIN_REAL, checkinNudges, openCheckinNow } from '../bot/events.js';
+import { checkinOpen } from '../bot/matchflow.js';
 import fs from 'node:fs';
 import { t, done } from './lib.mjs';
 
@@ -111,6 +112,19 @@ const nudge = posts.slice(nb).find((p) => p.channel === '70077');
 t('… in the check-in reminders channel from the Organization config, tagging only who has not confirmed', nudge && nudge.allowed_mentions.users.join() === '502' && !/Player One/.test(txt(nudge)) && /Player Three/.test(txt(nudge)) && btnsOf(nudge).some((x) => x.custom_id === `phoenix:ci:${e45}`));
 t('… and the player and the managers get a bell', sqlite.prepare("SELECT COUNT(*) AS n FROM notifications WHERE ref = ?").get(`cinudge:${e45}`)?.n >= 1);
 t('the reminder channel is read from config (purpose checkin_reminders), not code', /channelFor\(env, 'checkin_reminders'\)/.test(fs.readFileSync(new URL('../bot/events.js', import.meta.url), 'utf8')) && /channelFor\(env, 'lineup_posts'\)/.test(fs.readFileSync(new URL('../bot/events.js', import.meta.url), 'utf8')));
+
+// ----- a manager opens check-in early or late -----
+const evRow = (id) => sqlite.prepare('SELECT * FROM events WHERE id = ?').get(id);
+const e20 = (await call(mgr, '/api/events', { type: 'league', ...inMin(20), tz: 'UTC', discord: { channel: '70001' } })).d.id;
+await call(a, '/api/events/rsvp', { ids: [e20], status: 'yes' });
+t('open check-in now: refused with a reason while no lineup is posted', /Publish the lineup first/.test((await openCheckinNow(env, e20, { u: '600' })).error ?? '') && evRow(e20).checkin_opened_at === null);
+sqlite.prepare("UPDATE events SET lineup = '{\"500\":\"ST\"}', lineup_at = ? WHERE id = ?").run(Date.now() - 1000, e20);
+t('20 minutes before the start check-in is closed by itself', (await call(a, '/api/events/checkin', { id: e20 })).s === 409);
+const cp = posts.length, opened = await openCheckinNow(env, e20, { u: '600' });
+const card = posts.slice(cp).find((p) => btnsOf(p).some((x) => x.custom_id === `phoenix:ci:${e20}`));
+t('open check-in now: the card really carries a Check in button, in the event channel', !!opened.posted && card?.channel === '70001' && /Check in now/.test(txt(card)) && !/30 MINUTES BEFORE/.test(txt(card)));
+t('… and the player can then check in from the button', /checked in/.test(txt((await button(`phoenix:ci:${e20}`, '500')).data)) && !!sqlite.prepare("SELECT 1 FROM event_checkins WHERE event_id = ? AND user_id = '500'").get(e20));
+t('… and it closes when the event starts', (() => { const e = evRow(e20); return checkinOpen(e, e.start - 1000) && !checkinOpen(e, e.start + 1000); })());
 
 // ----- kick-off notes by event type -----
 t('minimum real players: league 6, playoffs 8, others none', MIN_REAL.league === 6 && MIN_REAL.playoffs === 8 && !MIN_REAL.friendly);

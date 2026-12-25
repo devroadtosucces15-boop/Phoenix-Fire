@@ -16,7 +16,8 @@ export const lineupOf = (e) => (typeof e?.lineup === 'string' ? parse(e.lineup, 
 export const hasLineupPosted = (e) => !!e?.lineup_at && Object.keys(lineupOf(e)).length > 0;
 
 export const lineupOpensAt = (e) => e.start - LINEUP_OPEN_MIN * MIN;
-export const checkinClosesAt = (e) => e.start - CHECKIN_CLOSE_MIN * MIN;
+export const openedByManager = (e) => !!e?.checkin_opened_at && hasLineupPosted(e);
+export const checkinClosesAt = (e) => (openedByManager(e) ? e.start : e.start - CHECKIN_CLOSE_MIN * MIN);
 export const lineupWindowOpen = (e, now = Date.now()) => now >= lineupOpensAt(e) && now < e.start + (e.duration ?? 0) * MIN;
 
 // Where an event is on the timeline:
@@ -26,6 +27,7 @@ export function phaseOf(e, now = Date.now()) {
   if (e.status === 'cancelled') return 'over';
   if (now >= e.start + (e.duration ?? 0) * MIN) return 'over';
   if (now >= e.start) return 'live';
+  if (openedByManager(e) && e.checkin_opened_at <= now) return 'checkin';
   if (now < lineupOpensAt(e)) return 'waiting';
   if (now >= checkinClosesAt(e)) return 'closed';
   return hasLineupPosted(e) && e.lineup_at <= now ? 'checkin' : 'lineup';

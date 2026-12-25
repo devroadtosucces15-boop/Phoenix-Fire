@@ -13,6 +13,7 @@ import { ic } from './icons.js';
 import { parsePref, cleanPref, PREF_MAX } from './prefpos.js';
 import { FORMATIONS, answerEvents, rsvpRows, refreshEventPost, refreshCheckinPost, setCheckin, openCheckinNow, lockFinalLineup, publishLineupCall } from './events.js';
 import { normalizeFormationSlots, solveSuggestedXI, drawHostGraphic } from './hostgraphic.js';
+import { checkinOpen, inLineup, whyNotOpen } from './matchflow.js';
 
 export const HOST_FLOW_RE = /^pf:h:\d+:/;
 
@@ -222,7 +223,8 @@ export async function hostFlowInteraction(i, env, me, who, loadSite) {
     const sub = parts[4] ?? 'ready';
     if (sub === 'open') {
       if (!isManager) return reply(say('Managers only', 'Only managers can open check-in early.', { tone: 'grey' }));
-      await openCheckinNow(env, e.id, me);
+      const opened = await openCheckinNow(env, e.id, me);
+      if (opened.error) return reply(say('Check-in not opened', opened.error, { tone: 'coral' }));
       return reply(say('✅ Check-in opened', 'Posted the live check-in card for this event.', { stage: 'Open', tone: 'green' }));
     }
     if (sub === 'final') {
@@ -235,6 +237,8 @@ export async function hostFlowInteraction(i, env, me, who, loadSite) {
       await setCheckin(env, me, e, false, null, 'wait');
       return reply(say('❌ Left check-in', 'Your lobby status is updated.', { stage: 'Out', tone: 'grey' }));
     }
+    if (!checkinOpen(e)) return reply(say('Check-in is not open', whyNotOpen(e), { tone: 'grey' }));
+    if (!inLineup(e, me.u) && !isManager) return reply(say('Not in the lineup', 'Check-in is for the players in the posted lineup. Ask a manager if you should be added.', { tone: 'grey' }));
     await setCheckin(env, me, e, true, null, sub === 'late' ? 'late' : 'ready');
     return reply(say(sub === 'late' ? '⏱ Running late' : '✅ Checked in', 'Your ring on the check-in pitch updated.', { stage: sub === 'late' ? 'Late' : 'Ready', tone: sub === 'late' ? 'gold' : 'green' }));
   }

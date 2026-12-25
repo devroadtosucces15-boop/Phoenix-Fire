@@ -35,7 +35,7 @@ import { routeNotification } from './routing.js';
 import { recommendRoute } from './lineuprec.js';
 import { hex } from './media.js';
 import { once } from './once.js';
-import { phaseOf, checkinOpen, inLineup, canPostLineup, hasLineupPosted, lineupOf, unconfirmed, nudgeDue, timelineLine, whyNotOpen, checkinClosesAt, CHECKIN_CLOSE_MIN, CHECKIN_NUDGE_MIN } from './matchflow.js';
+import { phaseOf, checkinOpen, inLineup, canPostLineup, hasLineupPosted, lineupOf, unconfirmed, nudgeDue, timelineLine, whyNotOpen, checkinClosesAt, openedByManager, CHECKIN_CLOSE_MIN, CHECKIN_NUDGE_MIN } from './matchflow.js';
 
 import { cleanPref, parsePref, savePref, prefTags } from './prefpos.js';
 import { ic, it } from './icons.js';
@@ -228,7 +228,7 @@ export function eventMessage(env, e, rsvps = [], heading = '', opts = {}) {
 function eventMessageAt(env, e, rsvps = [], heading = '', { ping = null, mentions, who = false, faces = null, roster = null, crestUrl = null, faceRows = FACE_ROWS } = {}) {
   const site = String(env.SITE_URL || '').replace(/\/?$/, '/'), unix = Math.floor(e.start / 1000);
   const formation = FORMATIONS[e.formation] ? e.formation : '3-5-2';
-  const yes = rsvps.filter((r) => r.status === 'yes'), names = (st) => rsvps.filter((r) => r.status === st).map((r) => r.name);
+  const yes = rsvps.filter((r) => r.status === 'yes'), tagsOf = (r) => prefTags(parsePref(r.pref_pos)), names = (st) => rsvps.filter((r) => r.status === st).map((r) => [r.name, tagsOf(r)].filter(Boolean).join(' '));
   const posOf = (r) => parsePref(r.pref_pos)[0] ?? parse(e.type === 'rush' ? r.rush_positions : r.positions, [])[0] ?? '';
   const cancelled = e.status === 'cancelled', locked = !!e.signup_closed_at, done = cancelled || locked;
   const list = (arr) => (arr.length ? `${arr.slice(0, 25).join(', ')}${arr.length > 25 ? ' …' : ''}` : '–');
@@ -293,7 +293,7 @@ function eventMessageAt(env, e, rsvps = [], heading = '', { ping = null, mention
     sectionStrip(env, ''),
     roster ?? cards(bannerUrl(env, cancelled ? 'eventcancelled' : 'matchnight')),
     !roster ? facts([['Answers', `✅ ${yes.length} · ❔ ${names('maybe').length} · ❌ ${names('no').length}`]]) : null,
-    !roster && faces ? yes.slice(0, faceRows).map((r) => side(`\`${String(rsvps.indexOf(r) + 1).padStart(2)}\` ✅ **${r.name}**${posOf(r) ? ` · ${posOf(r)}` : ''}`, thumb(faces.get(String(r.user_id))))) : null,
+    !roster && faces ? yes.slice(0, faceRows).map((r) => side(`\`${String(rsvps.indexOf(r) + 1).padStart(2)}\` ✅ **${r.name}**${tagsOf(r) ? ` ${tagsOf(r)}` : posOf(r) ? ` · ${posOf(r)}` : ''}`, thumb(faces.get(String(r.user_id))))) : null,
     roster ? null : faces && yes.length > faceRows ? text(`+ ${list(names('yes').slice(faceRows))}`) : !faces && yes.length ? facts([['In', list(names('yes'))]]) : null,
     who && !roster ? facts([[`❔ Maybe (${names('maybe').length})`, list(names('maybe'))], [`❌ Out (${names('no').length})`, list(names('no'))]]) : null,
     sectionStrip(env, 'Squad controls'),
@@ -623,7 +623,7 @@ export async function lineupCallMessage(env, e, answers, lineupMap = null) {
       sectionStrip(env, ''),
       drawn.url ? cards(drawn.url) : null,
       bench.length ? text(`**Standby · ${bench.length}**\n${bench.slice(0, 12).map((x) => x.name).join(' · ')}`) : null,
-      text('-# Check-in opens 15 minutes before kick-off, or now from the button below.'),
+      text(`-# ${timelineLine({ ...e, lineup: lineupMap, lineup_at: e.lineup_at ?? Date.now() })}\n-# Managers can open check-in early below. It then stays open until kick-off.`),
     ],
     sections: [{ label: 'Manager controls', rows: [
       [{ label: 'Open Check-in Now', style: 'ok', id: `pf:h:${e.id}:ci:open`, emoji: ic('md_in', icApp) }, { label: 'Lock Final XI', style: 'brand', id: `pf:h:${e.id}:ci:final`, emoji: ic('md_close', icApp) }],
@@ -641,7 +641,7 @@ export async function publishLineupCall(env, eventId, me = null, loadSite = null
   const { msg, lineupMap } = await lineupCallMessage(env, e, answers);
   await run(env, "UPDATE events SET signup_closed_at = COALESCE(signup_closed_at, ?), lineup_phase = 'call', lineup = ?, lineup_at = ?, manager_id = COALESCE(manager_id, ?) WHERE id = ?",
     Date.now(), JSON.stringify(lineupMap), Date.now(), me?.u ?? null, e.id);
-  const channel = await channelFor(env, 'lineup') || e.discord_channel;
+  const channel = await channelFor(env, 'lineup_posts') || e.discord_channel;
   const tokens = [...new Set([env.DISCORD_BOT_TOKEN_MATCHDAY, env.DISCORD_BOT_TOKEN].filter(Boolean))];
   if (!channel || !tokens.length) return null;
   for (const tok of tokens) {
@@ -658,23 +658,25 @@ export async function publishLineupCall(env, eventId, me = null, loadSite = null
   return null;
 }
 
-// Stage 3 manual trigger: Manager opens Lobby Check-In immediately (also called by auto-15m cron if not opened yet).
+// Stage 3 manual trigger: Manager opens Lobby Check-In immediately; it then stays open until the start.
 export async function openCheckinNow(env, eventId, me = null) {
   const e = await one(env, 'SELECT * FROM events WHERE id = ?', Number(eventId) || 0);
-  if (!e || e.status !== 'scheduled') return null;
-  await run(env, 'UPDATE events SET checkin_opened_at = COALESCE(checkin_opened_at, ?), manager_id = COALESCE(manager_id, ?) WHERE id = ?', Date.now(), me?.u ?? null, e.id);
+  if (!e || e.status !== 'scheduled') return { error: 'That event is not on.' };
+  if (Date.now() >= e.start) return { error: 'The event has already started, so check-in stays closed.' };
+  if (!hasLineupPosted(e)) return { error: 'Publish the lineup first. Check-in is for the players in it.' };
+  if (!e.discord_channel || !env.DISCORD_BOT_TOKEN) return { error: 'This event has no channel to post the check-in card in.' };
+  e.checkin_opened_at ??= Date.now();
+  await run(env, 'UPDATE events SET checkin_opened_at = COALESCE(checkin_opened_at, ?), manager_id = COALESCE(manager_id, ?) WHERE id = ?', e.checkin_opened_at, me?.u ?? null, e.id);
   const answers = await rsvpRows(env, e.id);
   const checkins = await checkinsOf(env, e.id);
-  const channel = await channelFor(env, 'checkin') || e.discord_channel;
-  if (!channel || !env.DISCORD_BOT_TOKEN) return null;
-  const tags = answers.filter((x) => x.status !== 'no').map((x) => x.user_id).slice(0, 50);
+  const tags = Object.keys(lineupOf(e)).slice(0, 50);
   const msg = await checkinPost(env, e, answers, checkins, { soon: true, ping: `**⏰ Lobby Check-In is Open · ${label(e)}**\n${tags.map((id) => `<@${id}>`).join(' ')}`, mentions: { users: tags } });
-  const res = await safely(fetch(`https://discord.com/api/v10/channels/${channel}/messages`, {
+  const res = await safely(fetch(`https://discord.com/api/v10/channels/${e.discord_channel}/messages`, {
     method: 'POST', headers: { Authorization: `Bot ${env.DISCORD_BOT_TOKEN}`, 'Content-Type': 'application/json' }, body: JSON.stringify(msg), // framed by checkinPost (header strip replaces the banner)
   }));
   const posted = res?.ok ? await res.json().catch(() => null) : null;
   if (posted?.id) await run(env, 'UPDATE events SET checkin_msg = ? WHERE id = ?', posted.id, e.id);
-  return posted;
+  return posted?.id ? { posted } : { error: 'Check-in is open, but Discord did not accept the card. Check that the bot can post in the event channel.' };
 }
 
 // Stage 4 lock: publishes Official Confirmed Final XI (manual manager lock OR manager-verified Game-1 auto-fallback).
@@ -689,7 +691,7 @@ export async function lockFinalLineup(env, eventId, me = null, loadSite = null, 
   const names = new Map(answers.map((r) => [r.user_id, r.name]));
   const bench = answers.map((r, i) => ({ rank: i + 1, name: r.name, status: r.status, id: r.user_id })).filter((b) => b.status !== 'no' && !lineup[b.id]);
   const msg = framed(env, lineupEmbed(env, { ...e, formation, lineup_phase: 'final' }, lineup, names, { suggested: false, bench }), { kind: 'Final XI', stage: 'Locked', tone: 'green', foot: e.by_name ? `Hosted by ${String(e.by_name).slice(0, 30)}` : '' });
-  const channel = e.final_lineup_channel || await channelFor(env, 'lineup') || e.discord_channel;
+  const channel = e.final_lineup_channel || await channelFor(env, 'lineup_posts') || e.discord_channel;
   if (channel && env.DISCORD_BOT_TOKEN) {
     const res = await safely(fetch(`https://discord.com/api/v10/channels/${channel}/messages`, {
       method: 'POST', headers: { Authorization: `Bot ${env.DISCORD_BOT_TOKEN}`, 'Content-Type': 'application/json' }, body: JSON.stringify(msg), // framed: header strip replaces the banner
@@ -957,7 +959,7 @@ export function checkinMessage(env, e, rsvps = [], checkins = [], { ping = null,
     facts([['Checked in', `✅ ${here.length}`], ['Not yet', `${wait.length}`]]),
     roster,   // the drawn roster replaces the two name lists
     !roster ? text(`-# **CHECKED IN**\n${list(here)}`) : null,
-    !roster && wait.length ? text(`-# **NOT CONFIRMED YET – CHECK-IN CLOSES ${CHECKIN_CLOSE_MIN} MINUTES BEFORE THE START**\n${list(wait)}`) : null,
+    !roster && wait.length ? text(`-# **NOT CONFIRMED YET – CHECK-IN CLOSES ${openedByManager(e) ? 'AT THE START' : `${CHECKIN_CLOSE_MIN} MINUTES BEFORE THE START`}**\n${list(wait)}`) : null,
     sep(),
     timelineLine(e) ? text(timelineLine(e)) : null,
     text(kickoffNotes(e)),
@@ -969,7 +971,7 @@ export function checkinMessage(env, e, rsvps = [], checkins = [], { ping = null,
 export async function checkinPost(env, e, rsvps, checkins, opts = {}) {
   const posOf = (r) => parse(e.type === 'rush' ? r.rush_positions : r.positions, [])[0] ?? '';
   const roster = await rosterBlock(env, e.id, rsvps, checkins, { mode: 'checkin', posOf, title: 'Check-in', sub: label(e) });
-  return framed(env, checkinMessage(env, e, rsvps, checkins, { ...opts, roster }), { kind: 'Check-in', stage: 'Open', tone: 'green', foot: e.by_name ? `Hosted by ${String(e.by_name).slice(0, 30)}` : '' });
+  return framed(env, checkinMessage(env, e, rsvps, checkins, { ...opts, roster }), { kind: 'Check-in', ...(checkinOpen(e) ? { stage: 'Open', tone: 'green' } : { stage: 'Closed', tone: 'grey' }), foot: e.by_name ? `Hosted by ${String(e.by_name).slice(0, 30)}` : '' });
 }
 // Keeps that post live as people check in or out. Never throws.
 export async function refreshCheckinPost(env, id) {
@@ -1015,7 +1017,7 @@ export function lineupEmbed(env, e, lineup, names, { ping, mentions, suggested =
     bench.length ? text(`-# **BENCH · IN THE ORDER THEY ANSWERED**\n${bench.slice(0, 15).map((b) => `\`${String(b.rank).padStart(2)}\` **${b.name}** · ${b.status === 'maybe' ? '❔ maybe' : '✅ in'}`).join('\n')}`) : null,
     sep(),
     suggested ? text(`📝 **This is a suggested lineup.** It was picked from the answers so far.`) : null,
-    line ? text(`${line}\n-# Check-in is for the players in this lineup and closes ${mins} minutes before kick-off.`) : null,
+    line ? text(`${line}\n-# Check-in is for the players in this lineup and closes ${openedByManager(ev) ? 'at kick-off' : `${mins} minutes before kick-off`}.`) : null,
     text(kickoffNotes(e)),
     footer(`${rows.length} starting${bench.length ? ` · ${bench.length} on the bench` : ''} · Play Style per position in the Handbook`),
     buttons([...(open ? [{ label: 'Check in', emoji: '✅', style: 'ok', id: CHECKIN_ID(e.id) }] : []), { label: 'Squad Hub', url: `${site}members.html#schedule-${e.id}` }]),
@@ -1123,9 +1125,8 @@ async function nudgeRoute(body, me, env, log) {
 // Events scheduled less than 2 h ahead only get the T-2h one. Each fires once (remind24_at / remind2_at).
 // 30 minutes before: everyone who said ✅ gets the site alert + Discord DM (their "Events" alert setting, DM + site by default) and is
 // tagged by name in the event's channel post. Once per event (meta `remind30:<id>`); owner/manager-only while `discordRsvp` is.
-// Dual Check-In Trigger: auto-opens Lobby Check-In 15 minutes before kickoff if a manager has not already opened it manually.
 export async function thirtyMinutes(env, now, everyone) {
-  const rows = await all(env, "SELECT * FROM events WHERE status = 'scheduled' AND checkin_opened_at IS NULL AND start > ? AND start <= ? ORDER BY start LIMIT 5", now, now + 15 * 60e3);
+  const rows = await all(env, "SELECT * FROM events WHERE status = 'scheduled' AND checkin_opened_at IS NULL AND start > ? AND start <= ? ORDER BY start LIMIT 5", now, now + CHECKIN_CLOSE_MIN * MIN);
   let sent = 0;
   for (const e of rows) {
     const key = `remind30:${e.id}`;
@@ -1156,7 +1157,8 @@ export async function thirtyMinutes(env, now, everyone) {
 // check-in gets a bell + DM, the check-in reminders channel (Organization config purpose `checkin_reminders`) gets the list with tags, and managers
 // are told who has not confirmed (their own channel, `manager_alerts`, plus the bell). No channel set = the private reminders still go out.
 export async function checkinNudges(env, now = Date.now()) {
-  const rows = await all(env, "SELECT * FROM events WHERE status = 'scheduled' AND lineup_at IS NOT NULL AND start > ? AND start <= ? ORDER BY start LIMIT 5", now + CHECKIN_CLOSE_MIN * MIN, now + (CHECKIN_CLOSE_MIN + CHECKIN_NUDGE_MIN) * MIN);
+  const rows = await all(env, "SELECT * FROM events WHERE status = 'scheduled' AND lineup_at IS NOT NULL AND ((checkin_opened_at IS NULL AND start > ? AND start <= ?) OR (checkin_opened_at IS NOT NULL AND start > ? AND start <= ?)) ORDER BY start LIMIT 5",
+    now + CHECKIN_CLOSE_MIN * MIN, now + (CHECKIN_CLOSE_MIN + CHECKIN_NUDGE_MIN) * MIN, now, now + CHECKIN_NUDGE_MIN * MIN);
   let sent = 0;
   for (const e of rows) {
     if (!nudgeDue(e, now) || !(await once(env, `cinudge:${e.id}`))) continue;
@@ -1164,7 +1166,7 @@ export async function checkinNudges(env, now = Date.now()) {
     if (!late.length) continue; // everyone has confirmed
     const names = new Map((await all(env, `SELECT id, name FROM users WHERE id IN (${marks(late.length)})`, ...late)).map((u) => [u.id, u.name]));
     const until = `<t:${Math.floor(checkinClosesAt(e) / 1000)}:t>`;
-    await safely(notify(env, late, { type: 'event', icon: '⏰', title: `Confirm you are playing – ${label(e)}`, body: `You are in the lineup. Check-in closes at ${new Date(checkinClosesAt(e)).toISOString().slice(11, 16)} UTC (${CHECKIN_CLOSE_MIN} minutes before the start).`, link: `members.html#schedule-${e.id}`, ref: `cinudge:${e.id}` }));
+    await safely(notify(env, late, { type: 'event', icon: '⏰', title: `Confirm you are playing – ${label(e)}`, body: `You are in the lineup. Check-in closes at ${new Date(checkinClosesAt(e)).toISOString().slice(11, 16)} UTC (${openedByManager(e) ? 'the start' : `${CHECKIN_CLOSE_MIN} minutes before the start`}).`, link: `members.html#schedule-${e.id}`, ref: `cinudge:${e.id}` }));
     const channel = await channelFor(env, 'checkin_reminders').catch(() => null);
     if (channel && env.DISCORD_BOT_TOKEN) {
       const msg = message({ ping: late.map((id) => `<@${id}>`).join(' '), mentions: { users: late.slice(0, 50) }, accent: 'red', blocks: [
