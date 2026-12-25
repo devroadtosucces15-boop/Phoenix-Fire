@@ -23,8 +23,8 @@ t('when: read in the host’s zone – 9pm London is 21:00 London', parseWhen('t
   && zonedToUtc('2026-10-17', '21:00', 'Europe/London') === Date.parse('2026-10-17T20:00:00Z'));
 t('time-zone autocomplete', zoneChoices('new y')[0].value === 'America/New_York' && zoneChoices('').length === 25);
 const b = hostBody({ mode: 'rush', kind: 'friendly', opponent: 'Shortsquad' }, 'UTC', { date: '2026-10-20', time: '21:00' });
-t('a Rush friendly: friendly type, titled, 5 players, 90 minutes', b.type === 'friendly' && b.title === 'Rush friendly vs Shortsquad' && b.needs.players === 5 && b.duration === 90 && b.notify);
-t('a League session: league night, 11 players, 2 hours, weekly = 4 dates', ((x) => x.type === 'league' && !x.title && x.needs.players === 11 && x.duration === 120 && x.repeat === 3)(hostBody({ mode: 'league', kind: 'session', weekly: true }, 'UTC', { date: 'x', time: 'y' })));
+t('a Rush friendly: friendly type, titled, no player cap, open-ended', b.type === 'friendly' && b.title === 'Rush friendly vs Shortsquad' && !b.needs.players && b.duration === 240 && b.notify);
+t('a League session: no player cap, open-ended, weekly = 4 dates', ((x) => x.type === 'league' && !x.title && !x.needs.players && x.duration === 240 && x.repeat === 3)(hostBody({ mode: 'league', kind: 'session', weekly: true }, 'UTC', { date: 'x', time: 'y' })));
 
 // ---------- faces ----------
 env.PUBLIC_URL = 'https://bot.example';
@@ -74,11 +74,11 @@ t('/host with a time it can’t read explains', /couldn’t read that time/.test
 let r = await host({ mode: 'league', kind: 'session', when: 'tomorrow 9pm', timezone: 'America/New_York', notes: 'Lobby: Norex' });
 const ev = sqlite.prepare("SELECT * FROM events WHERE type = 'league' ORDER BY id DESC").get();
 const tomorrowNY = parseWhen('tomorrow 9pm', 'America/New_York').date;
-t('/host creates the event at 9pm New York time', ev && ev.start === zonedToUtc(tomorrowNY, '21:00', 'America/New_York') && ev.tz === 'America/New_York' && ev.notes === 'Lobby: Norex' && JSON.parse(ev.needs).players === 11);
+t('/host creates the event at 9pm New York time', ev && ev.start === zonedToUtc(tomorrowNY, '21:00', 'America/New_York') && ev.tz === 'America/New_York' && ev.notes === 'Lobby: Norex' && !JSON.parse(ev.needs).players);
 t('/host confirms privately with a Discord timestamp (everyone sees their own time)', (r.data.flags & 64) === 64 && new RegExp(`<t:${ev.start / 1000}:F>`).test(plainText(r.data)) && /own time zone/.test(plainText(r.data)));
 const post = posts.at(-1);
 t('/host posts in this channel, pinging the Match night role, with sign-up buttons', post.channel === '700100' && post.components[0].content === '<@&7001>' && post.allowed_mentions.roles[0] === '7001'
-  && /norex:ev:\d+:yes/.test(JSON.stringify(post)) && sqlite.prepare('SELECT discord_msg FROM events WHERE id = ?').get(ev.id).discord_msg === `m${posts.length}`);
+  && /pf:h:\d+:in"/.test(JSON.stringify(post)) && sqlite.prepare('SELECT discord_msg FROM events WHERE id = ?').get(ev.id).discord_msg === `m${posts.length}`);
 
 sqlite.exec(`INSERT INTO profiles (user_id, tz, updated) VALUES ('900', 'Europe/London', ${now}) ON CONFLICT (user_id) DO UPDATE SET tz = excluded.tz`);
 await host({ mode: 'rush', kind: 'friendly', when: 'tomorrow 8pm', opponent: 'Shortsquad', weekly: true });
@@ -93,7 +93,7 @@ const btn = (id, who) => send({ type: 3, data: { custom_id: `norex:ev:${ev.id}:y
 await btn(ev.id, '801'); await btn(ev.id, '803');
 await new Promise((res) => setTimeout(res, 50));
 const live = edits.filter((e) => e.msg === sqlite.prepare('SELECT discord_msg FROM events WHERE id = ?').get(ev.id).discord_msg).at(-1);
-t('the live post shows who’s in, each with their face (card first)', !!live && images(live).includes('https://bot.example/media/cards/new.png') && images(live).includes('https://bot.example/media/cards/forthree.png') && /In \(2\)/.test(plainText(live)));
+t('the live post shows who’s in, each with their face (card first)', !!live && images(live).includes('https://bot.example/media/cards/new.png') && images(live).includes('https://bot.example/media/cards/forthree.png') && /In · 2/.test(JSON.stringify(live)));
 await tt('timezone autocomplete is answered', async () => (await send({ type: 4, data: { name: 'host', options: [{ name: 'timezone', value: 'london', focused: true }] }, ...as('900', ['mgr']) })).data.choices[0].value === 'Europe/London');
 
 globalThis.fetch = realFetch;

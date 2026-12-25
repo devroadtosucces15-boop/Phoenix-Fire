@@ -62,8 +62,8 @@ const evs = made.d.events;
 t('manager schedules a weekly series (3 dates, same wall time in London)', made.s === 200 && made.d.created === 3 && evs.length === 3 && evs[0].series && evs.every((e) => e.series === evs[0].series)
   && new Date(evs[0].start).toISOString() === iso(zonedToUtc(tomorrow, '20:00', 'Europe/London')));
 t('notes cleaned, needs kept, end = start + duration', evs[0].notes === 'Lobby  b host /b : Coach' && evs[0].needs.GK === 1 && evs[0].needs.players === 5 && evs[0].end - evs[0].start === 120 * 60e3);
-t('members notified', made.d.notified >= 3 && (await call(member, '/api/notify')).d.items.some((n) => n.type === 'event' && /^New: League night/.test(n.title)));
-t('posted to Discord with a live timestamp + @everyone', made.d.discord?.ok && posts.at(-1).channel === '70001' && posts.at(-1).components[0].content === '@everyone' && posts.at(-1).allowed_mentions.parse.includes('everyone') && /<t:\d+:F>/.test(plainText(posts.at(-1))));
+t('members notified', made.d.notified >= 3 && (await call(member, '/api/notify')).d.items.some((n) => n.type === 'event' && /^New: League session/.test(n.title)));
+t('posted to Discord with a live timestamp + @everyone', made.d.discord?.ok && posts.at(-1).channel === '70001' && posts.at(-1).components[0].content === '@everyone' && posts.at(-1).allowed_mentions.parse.includes('everyone') && /<t:\d+:D>/.test(plainText(posts.at(-1))) && /<t:\d+:R>/.test(plainText(posts.at(-1))));
 
 // ----- P3.2 answers -----
 const [e1, e2, e3] = evs.map((e) => e.id);
@@ -85,8 +85,9 @@ t('public strip: next public events, no answers leaked', guestStrip.events.lengt
 // ----- BE11 calendar month view -----
 const monthStr = new Date(evs[0].start).toISOString().slice(0, 7);
 const cal = await call(member, `/api/events/calendar?month=${monthStr}`);
+const cal2 = await call(member, `/api/events/calendar?month=${new Date(evs.find((e) => e.id === e2).start).toISOString().slice(0, 7)}`);
 t('calendar: one call gets the month\'s events + my answer + type colours', cal.s === 200
-  && cal.d.events.some((e) => e.id === e1 && e.mine === 'yes') && cal.d.events.some((e) => e.id === e2 && e.mine === null)
+  && cal.d.events.some((e) => e.id === e1 && e.mine === 'yes') && cal2.d.events.some((e) => e.id === e2 && e.mine === null)
   && cal.d.types.league.colour === '#e8651a' && cal.d.types.league.emoji === '🏆');
 t('calendar: bad month refused', (await call(member, '/api/events/calendar?month=2026-13')).s === 400
   && (await call(member, '/api/events/calendar')).s === 400);

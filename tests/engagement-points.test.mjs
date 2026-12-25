@@ -89,7 +89,7 @@ await recordCommand(env, '801', NOW); await recordCommand(env, '801', NOW);
 t('commands are counted per day, no command name is kept', sqlite.prepare("SELECT cmds FROM engagement_days WHERE user_id = '801' AND day = ?").get(today).cmds === 2 && !sqlite.prepare("SELECT sql FROM sqlite_master WHERE name = 'engagement_days'").get().sql.toLowerCase().includes('command_name'));
 const b0 = (await standing(env, '801')).earned;
 const av = await call(ash, '/api/availability', { dates: [dayOf(Date.now() + 86400e3)], status: 'yes' });
-await availabilityPoint(env, '801', NOW); await availabilityPoint(env, '801', NOW);
+await availabilityPoint(env, '801', Date.now()); await availabilityPoint(env, '801', Date.now());
 t('setting availability pays once a week', (await standing(env, '801')).earned === b0 + 3);
 
 // ---------- match points are capped per week ----------

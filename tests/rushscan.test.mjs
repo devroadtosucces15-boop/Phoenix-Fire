@@ -74,7 +74,7 @@ t('vision: the strong model is Llama 4 Scout', /llama-4-scout/.test(VISION_MODEL
 env.AI = realAI;
 
 // ---------- insights ----------
-const T0 = Date.parse('2026-11-09T12:00:00Z');
+const T0 = Date.parse('2026-11-09T12:00:00Z'), RECENT = Math.floor(Date.now() / H) * H - H;
 const snap = (at, rows, us) => ({ taken_at: at, rows: rows.map((r, i) => ({ rank: i + 1, club: r[0], vp: r[1], m: r[2], avg: r[3] })), us });
 const earlier = snap(T0 - 10 * H, [['Shadow Assassin', 11000, 43, 255.8], ['I BANDITI', 7500, 49, 153], ['Phoenix Fire', 7400, 43, 172.1], ['Fantastic', 6600, 48, 137.5]], 2);
 const later = snap(T0, [['Shadow Assassin', 11976, 47, 254.81], ['Phoenix Fire', 7711, 45, 171.36], ['I BANDITI', 7659, 50, 153.18], ['Fantastic', 6612, 49, 134.94]], 1);
@@ -128,11 +128,11 @@ t('board: a member cannot scan or save (403)', (await call(mem, '/api/lb/scan', 
 t('board: a bad image is refused before the model is called', (await call(mgr, '/api/lb/scan', { image: 'hello' })).s === 400);
 const scan = await call(mgr, '/api/lb/scan', { image: IMG });
 t('board: scan returns the rows, our row and the checks without saving', scan.s === 200 && scan.d.rows.length === 6 && scan.d.us === 1 && scan.d.qc.errors.length === 0 && sqlite.prepare('SELECT COUNT(*) n FROM rush_boards').get().n === 0);
-const s1 = await call(mgr, '/api/lb/save', { rows: scan.d.rows, us: scan.d.us, takenAt: T0 - 10 * H });
+const s1 = await call(mgr, '/api/lb/save', { rows: scan.d.rows, us: scan.d.us, takenAt: RECENT - 10 * H });
 t('board: first save stores it and posts to the rush_board channel', s1.s === 200 && s1.d.posted.ok && posts.at(-1).channel === '80001' && sqlite.prepare('SELECT COUNT(*) n FROM rush_boards').get().n === 1);
-t('board: the same photo again is refused (409)', (await call(mgr, '/api/lb/save', { rows: scan.d.rows, us: 1, takenAt: T0 - 9 * H })).s === 409);
+t('board: the same photo again is refused (409)', (await call(mgr, '/api/lb/save', { rows: scan.d.rows, us: 1, takenAt: RECENT - 9 * H })).s === 409);
 const moved = clone(scan.d.rows); moved[1].vp += 311; moved[1].m += 2; moved[1].avg = Math.round((moved[1].vp / moved[1].m) * 100) / 100;
-const s2 = await call(mgr, '/api/lb/save', { rows: moved, us: 1, takenAt: T0 });
+const s2 = await call(mgr, '/api/lb/save', { rows: moved, us: 1, takenAt: RECENT });
 const post2 = posts.at(-1);
 t('board: second save works out the movement and posts again', s2.s === 200 && s2.d.insights.delta.vp === 311 && s2.d.insights.delta.hours === 10 && posts.length === 2);
 t('board: the post is a Phoenix panel with the table, gaps and advice', post2.flags === 32768 && post2.components.at(-1).accent_color === 0xe8651a && /Rush leaderboard/i.test(plainText(post2)) && /▶/.test(plainText(post2)) && /\+311/.test(plainText(post2)) && /Season 2 · Day/.test(plainText(post2)));

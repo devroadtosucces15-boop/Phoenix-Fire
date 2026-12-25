@@ -8,7 +8,7 @@ import { log } from '../bot/members.js';
 import { plainText } from '../bot/ui.js';
 import { COMMANDS, APP_COMMANDS, MOVED_FROM, HELD } from '../bot/commanddefs.js';
 import { homeOf, servedBy, movedOnly, movedNote, registeredBy, inGrace, answeringApp, GRACE_DAYS } from '../bot/apps.js';
-import { PREF_POSITIONS, cleanPref, expandPref, parsePref, prefSelect, savePref, prefPosSelect } from '../bot/prefpos.js';
+import { PREF_POSITIONS, PREF_MAX, cleanPref, expandPref, parsePref, prefSelect, savePref, prefPosSelect } from '../bot/prefpos.js';
 import { answerEvents } from '../bot/events.js';
 
 const DAY = 864e5;
@@ -81,7 +81,7 @@ t('create: members are told it is for managers', /Managers only/.test(plainText(
 const r = await md('create', { kind: 'vpg', when: 'tomorrow 9pm', timezone: 'UTC', opponent: 'Rivals FC', notes: 'VPG lobby' });
 const ev = sqlite.prepare("SELECT * FROM events WHERE title = 'VPG match vs Rivals FC'").get();
 t('create: a VPG match day is scheduled like a hosted event', !!ev && ev.type === 'league' && ev.notes === 'VPG lobby' && JSON.parse(ev.needs).players === 11 && /Scheduled/.test(plainText(r.data)));
-t('create: posted with the Match night ping and sign-up buttons, in the Phoenix colour', posts.at(-1)?.components[0].content === '<@&7001>' && /norex:ev:\d+:yes/.test(JSON.stringify(posts.at(-1))) && posts.at(-1).components.some((c) => c.accent_color === 0xe8651a));
+t('create: posted with the Match night ping and sign-up buttons, in the match-day gold', posts.at(-1)?.components[0].content === '<@&7001>' && /pf:h:\d+:in"/.test(JSON.stringify(posts.at(-1))) && posts.at(-1).components.some((c) => c.accent_color === 0xf59e0b));
 await md('create', { kind: 'playoffs', when: 'tomorrow 10pm', timezone: 'UTC', weekly: true });
 t('create: playoffs repeat weekly ×4', sqlite.prepare("SELECT COUNT(*) n FROM events WHERE type = 'playoffs'").get().n === 4);
 t('no NOREX name or colour in the new replies', !/norex|c8352c/i.test(JSON.stringify(posts.at(-1)) + JSON.stringify(r)) || /norex:ev:/.test(JSON.stringify(posts.at(-1))) && !/norex|c8352c/i.test(plainText(r.data) + JSON.stringify(posts.at(-1)).replace(/norex:ev:\d+:\w+/g, '')));
@@ -99,11 +99,11 @@ t('unknown subcommand is explained', /create, schedule, who, lineup or checkin/.
 
 // ---------- MB2: preferred position ----------
 t('positions: ST CAM LW RW LM RM CM LCM RCM CDM CB LB RB LFB RFB GK', PREF_POSITIONS.join() === 'ST,CAM,LW,RW,LM,RM,CM,LCM,RCM,CDM,CB,LB,RB,LFB,RFB,GK');
-t('cleanPref: valid positions only, unique, several kept in order, old groups still read', cleanPref(['st', 'ST', 'CAM', 'GK']).join() === 'ST,CAM,GK' && cleanPref(['LB/RB', 'LW/RW']).join() === 'LB,RB,LW,RW' && cleanPref(PREF_POSITIONS).length === 6 && cleanPref(['XX', 7]).length === 0 && cleanPref('ST').length === 0 && cleanPref(null).length === 0);
+t('cleanPref: valid positions only, unique, several kept in order, old groups still read', cleanPref(['st', 'ST', 'CAM', 'GK']).join() === 'ST,CAM,GK' && cleanPref(['LB/RB', 'LW/RW']).join() === 'LB,RB,LW' && cleanPref(PREF_POSITIONS).length === PREF_MAX && cleanPref(['XX', 7]).length === 0 && cleanPref('ST').length === 0 && cleanPref(null).length === 0);
 t('expandPref: wide groups become both sides for the recommender', expandPref(['LB/RB', 'ST']).join() === 'LB,RB,ST' && expandPref(['LW/RW']).join() === 'LW,RW');
 t('parsePref: bad stored JSON is no preference', parsePref('not json').length === 0 && parsePref(null).length === 0 && parsePref('["CM"]').join() === 'CM');
 const menu = prefSelect(5, ['CM']);
-t('select: optional, several can be picked, current choice ticked, Discord custom id', menu.components[0].min_values === 0 && menu.components[0].max_values === 6 && menu.components[0].custom_id === 'pf:pos:5' && menu.components[0].options.length === 16 && menu.components[0].options.find((o) => o.value === 'CM').default && !menu.components[0].options.find((o) => o.value === 'ST').default);
+t('select: optional, several can be picked, current choice ticked, Discord custom id', menu.components[0].min_values === 0 && menu.components[0].max_values === PREF_MAX && menu.components[0].custom_id === 'pf:pos:5' && menu.components[0].options.length === 16 && menu.components[0].options.find((o) => o.value === 'CM').default && !menu.components[0].options.find((o) => o.value === 'ST').default);
 const evId = Number(near.lastInsertRowid);
 t('save: a yes keeps its preference, JSON in order', await savePref(env, evId, '801', ['ST', 'CAM']) && sqlite.prepare('SELECT pref_pos FROM event_rsvps WHERE event_id = ? AND user_id = ?').get(evId, '801').pref_pos === '["ST","CAM"]');
 t('save: nobody who has not answered can set one', (await savePref(env, evId, '802', ['ST'])) === false);

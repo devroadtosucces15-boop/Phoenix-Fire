@@ -58,6 +58,6 @@ t('list: empty says so', /Nobody is available/.test(plainText((await now('list',
 await now('now', { position: 'ST', minutes: 15 }, ann, T0 + 20 * MIN);
 t('expiry: past its time a call is marked expired and takes no answers', (await lfgExpire(env, T0 + 40 * MIN)) === 1 && sqlite.prepare("SELECT status FROM rush_lfg WHERE user_id = '801' ORDER BY id DESC").get().status === 'expired');
 t('an expired post renders as over, with no buttons and no ping', ((m) => /over/.test(plainText(m)) && !/pf:lfg/.test(JSON.stringify(m)) && m.allowed_mentions.parse.length === 0)(lfgMessage({ id: 1, name: 'Bo', status: 'expired', expires: T0 }, [], { roleId: '7002', now: T0 + 1 })));
-sqlite.exec(`UPDATE users SET muted_until = ${T0 + 99 * MIN} WHERE id = '801'`);
+sqlite.exec(`UPDATE users SET muted_until = ${Date.now() + 99 * MIN} WHERE id = '801'`);
 t('a muted member cannot go available', /muted/i.test(plainText((await now('now', { position: 'ST' }, ann, T0 + 60 * MIN)).data)));
 done();

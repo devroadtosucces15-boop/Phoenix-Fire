@@ -49,15 +49,15 @@ const day = (d) => new Date(Date.now() + d * 86400e3).toISOString().slice(0, 10)
 const made = await call(mgr, '/api/events', { type: 'league', date: day(3), time: '20:00', tz: 'UTC', duration: 120, needs: { GK: 1, players: 6 }, remind: 'mention', discord: { channel: '70001' } });
 const evId = made.d.id, post = posts.at(-1);
 const btns = btnsOf(post);
-t('P3.3 event post carries ✅ ❔ ❌ buttons + a Squad Hub link', btns.filter((b) => b.custom_id).map((b) => b.custom_id).join() === `norex:ev:${evId}:yes,norex:ev:${evId}:maybe,norex:ev:${evId}:no` && btns.some((b) => b.style === 5));
-t('P3.3 post shows answers + what is still needed', isV2(post) && /In \(\d+\)/.test(txt(post)) && /Still needed:\*\* 6 more players · 1 GK/.test(txt(post)));
+t('P3.3 event post carries ✅ ❔ ❌ buttons + a Squad Hub link', btns.filter((b) => b.custom_id).map((b) => b.custom_id).join() === ['in', 'maybe', 'no', 'xi', 'roster', 'close', 'override', 'edit', 'resched', 'cancel'].map((x) => `pf:h:${evId}:${x}`).join() && btns.some((b) => b.style === 5));
+t('P3.3 post shows the answers so far', isV2(post) && /Answers/.test(txt(post)) && /In · 0/.test(JSON.stringify(post)));
 t('reminder setting stored', made.d.events.find((e) => e.id === evId).remind === 'mention');
 const clicked = await button(`norex:ev:${evId}:yes`, '502');
 t('P3.3 button answers privately (ephemeral) with the event', clicked.type === 4 && (clicked.data.flags & 64) === 64 && /You’re in/.test(txt(clicked.data)));
 t('P3.3 the answer lands in the same table as the Hub (Discord nickname)', sqlite.prepare('SELECT status, name FROM event_rsvps WHERE event_id = ? AND user_id = ?').get(evId, '502')?.name === 'Nick 502');
-t('P3.3 the Discord post is refreshed with the new counts', edits.some((x) => x.msg === 'm1' && /In \(1\)/.test(txt(x))));
+t('P3.3 the Discord post is refreshed with the new counts', edits.some((x) => x.msg === 'm1' && /In · 1/.test(JSON.stringify(x))));
 await call(member, '/api/events/rsvp', { ids: [evId], status: 'maybe' });
-t('P3.3 a Hub answer refreshes the Discord post too', /Maybe \(1\)/.test(txt(edits.at(-1))));
+t('P3.3 a Hub answer refreshes the Discord post too', /Maybe · 1/.test(JSON.stringify(edits.at(-1))));
 t('P3.3 unknown answer refused', /Unknown answer/.test(txt((await button(`norex:ev:${evId}:perhaps`)).data)));
 t('P3.3 closed event → friendly message', /over or was cancelled/.test(txt((await button('norex:ev:999999:yes')).data)));
 setFlags({ events: 'owner' });
@@ -78,7 +78,7 @@ const before = posts.length;
 const r1 = await eventReminders(env);
 const reminder = posts.slice(before).find((p) => /Tomorrow/.test(txt(p)));
 t('P3.3 cron sends both reminders once', r1.sent === 2 && (await eventReminders(env)).sent === 0);
-t('P3.3 T-24h reminder in the channel @mentions only members who haven’t answered', reminder && reminder.allowed_mentions.users.includes('501') && !reminder.allowed_mentions.users.includes('500') && /<@501>/.test(reminder.components[0].content) && btnsOf(reminder).length === 4);
+t('P3.3 T-24h reminder in the channel @mentions only members who haven’t answered', reminder && reminder.allowed_mentions.users.includes('501') && !reminder.allowed_mentions.users.includes('500') && /<@501>/.test(reminder.components[0].content) && btnsOf(reminder).some((b) => b.custom_id === `pf:h:${sqlite.prepare('SELECT id FROM events WHERE remind24_at IS NOT NULL').get().id}:in`));
 t('P3.3 T-2h nudge by bell / DM for dm mode', (await call(member2, '/api/notify')).d.items.some((n) => n.type === 'event' && /Starting soon/.test(n.title) && n.link === `members.html#schedule-${e2}`));
 t('P3.3 reminder times stored', sqlite.prepare('SELECT remind24_at, remind2_at FROM events WHERE id = ?').get(e2).remind2_at > 0 && sqlite.prepare('SELECT remind24_at FROM events WHERE id = ?').get(e24).remind24_at > 0);
 { // PF-024 Item 8: a brand-new event inside 24 h is not announced a second time by the T-24h reminder
@@ -105,7 +105,7 @@ await eventReminders(env);
 t('E3b only once per event', posts.slice(a30).every((p) => !/30 minutes/.test(txt(p))));
 
 // ================= P3.4 =================
-t('zn10 every FC27 formation (29) is selectable and saveable', Object.keys(FORMATIONS).length === 29 && ['4-3-3 (2)', '5-2-3', '4-4-1-1 (2)'].every((k) => FORMATIONS[k]) && (await call(mgr, '/api/events/lineup', { id: evId, formation: '4-2-3-1 (2)', lineup: { 500: 'LM' } })).s === 200);
+t('zn10 every FC27 formation (29 + the club 3-5-2 shapes) is selectable and saveable', Object.keys(FORMATIONS).length === 31 && ['4-3-3 (2)', '5-2-3', '4-4-1-1 (2)'].every((k) => FORMATIONS[k]) && (await call(mgr, '/api/events/lineup', { id: evId, formation: '4-2-3-1 (2)', lineup: { 500: 'LM' } })).s === 200);
 t('P3.4 formations have 11 unique slots', Object.values(FORMATIONS).every((f) => f.length === 11 && new Set(f.map((x) => x[0])).size === 11 && f[0][0] === 'GK'));
 t('P3.4 unknown formation refused', (await call(mgr, '/api/events/lineup', { id: evId, formation: '2-2-6', lineup: {} })).s === 400);
 t('P3.4 slot must exist in the formation', (await call(mgr, '/api/events/lineup', { id: evId, formation: '4-3-3', lineup: { 500: 'LM' } })).s === 400);
@@ -129,7 +129,7 @@ t('P3.4 quick list (no formation) still works', (await call(mgr, '/api/events/li
 
 // ================= P7.4 =================
 const sched = await slash('matchday', [{ type: 1, name: 'schedule', options: [] }]);
-t('P7.4 /schedule: next event with answer buttons + the ones after', sched.type === 4 && isV2(sched.data) && btnsOf(sched.data).some((b) => /^norex:ev:\d+:yes$/.test(b.custom_id ?? '')));
+t('P7.4 /schedule: next event with answer buttons + the ones after', sched.type === 4 && isV2(sched.data) && btnsOf(sched.data).some((b) => /^pf:h:\d+:in$/.test(b.custom_id ?? '')));
 const av = await slash('matchday', [{ type: 1, name: 'who', options: [] }]);
 const faceRows = JSON.stringify(av.data).match(/"type":9/g)?.length ?? 0;
 t('P7.4 /availability: who’s in as rows with faces, then maybe / out lists', /❔ Maybe \(/.test(txt(av.data)) && /❌ Out \(/.test(txt(av.data)) && (faceRows > 0 || !/In \([1-9]/.test(txt(av.data))));

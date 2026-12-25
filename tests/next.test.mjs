@@ -5,6 +5,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { ROOT, call, login, config, siteJson } from './mock.mjs';
 import { t, done } from './lib.mjs';
+import { STANDALONE } from '../next/tools/static-audit.mjs';
 
 const out = fs.mkdtempSync(path.join(os.tmpdir(), 'nx-'));
 execFileSync(process.execPath, ['next/build.mjs', '--out', out, '--preview'], { cwd: ROOT, stdio: 'pipe' });
@@ -22,7 +23,7 @@ t('preview: all 29 FC27 formations ship with the tactics pages', (JSON.parse(rea
 t('preview: static assets present', ['style.css', 'widgets.css', 'fx.css', 'fx.js', 'widgets.js', 'pitch.js', 'cards.js', 'crest.png'].every((f) => fs.existsSync(path.join(out, f))));
 t('preview: real card-art API is configured only in preview builds', read('index.html').includes(new URL(config.members.api).host));
 // ---- app shell, phone layout and motion guards (the browser overflow sweep is next/tools/overflow-audit.mjs) ----
-const pages = html.filter((f) => !/^(lookbook|canvas)\.html$/.test(f)), css = ['style.css', 'motion.css', 'widgets.css'].map((f) => read(f)).join('\n');
+const pages = html.filter((f) => !STANDALONE.test(f)), css = ['style.css', 'motion.css', 'widgets.css'].map((f) => read(f)).join('\n');
 t('app: viewport fills the notch (cover), pinch zoom stays allowed (zn11: no maximum-scale, fields 16px+ on touch)', pages.every((f) => /name="viewport" content="[^"]*viewport-fit=cover[^"]*"/.test(read(f)) && !/name="viewport" content="[^"]*(maximum-scale|user-scalable)/.test(read(f))) && /\(pointer:coarse\)\{:where\(input[^}]*font-size:16px!important/.test(read('style.css')));
 t('app: manifest linked and valid', read('index.html').includes('rel="manifest"') && (() => { try { const m = JSON.parse(read('manifest.webmanifest')); return m.display === 'standalone' && m.start_url && m.icons?.length; } catch { return false; } })());
 t('app: motion system, app layer and motion settings on every page', pages.every((f) => { const h = read(f); return h.includes('motion.css') && h.includes('pwa.js') && h.includes('data-motion-settings'); }));

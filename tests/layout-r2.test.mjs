@@ -6,6 +6,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { ROOT } from './mock.mjs';
 import { t, done } from './lib.mjs';
+import { STANDALONE } from '../next/tools/static-audit.mjs';
 
 const out = fs.mkdtempSync(path.join(os.tmpdir(), 'lr2-'));
 execFileSync(process.execPath, ['next/build.mjs', '--out', out, '--preview'], { cwd: ROOT, stdio: 'pipe' });
@@ -25,13 +26,13 @@ t('R30: the sibling rule .panel+.panel is not edited, phone keeps it', /\.panel\
 
 // ---------- R35 ----------
 const hdr = strip(read('header.css'));
-t('R35: header icons are 40px at 480px and below (were 38)', /max-width:480px\)\{[^}]*\.hdr-i\{min-width:40px;min-height:40px/.test(hdr.replace(/\}\.hdr-r \.ac\{[^}]*\}/g, '}')) || (hdr.includes('.hdr-s,.hdr-r .ac,.hdr-i{min-width:40px;min-height:40px}') && !hdr.includes('min-width:38px')));
+t('R35: header icons are 40px at 480px and below (38 only on 360px phones, PF-031)', /max-width:480px\)\{[^}]*\.hdr-i\{min-width:40px;min-height:40px/.test(hdr.replace(/\}\.hdr-r \.ac\{[^}]*\}/g, '}')) || (hdr.includes('.hdr-s,.hdr-r .ac,.hdr-i{min-width:40px;min-height:40px}') && !hdr.replace(/@media\(max-width:360px\)\{[^\n]*/g, '').includes('min-width:38px')));
 t('R35: sub bar chips, skip link, small labels and links get a 40px (44px from 821px) box', lay.includes('.sub a{display:inline-flex;align-items:center;min-height:40px}') && lay.includes('@media(min-width:821px){.sub a{min-height:44px}}') && lay.includes('.skip{display:inline-flex;align-items:center;min-height:40px}') && lay.includes('#main>.wrap>a.muted.small'));
 t('R35: members.html (claim page) links get a 40px box', fs.readFileSync(path.join(ROOT, 'phoenix/claim.html'), 'utf8').includes('.claim-links a{color:#f0bc7e;display:inline-flex;align-items:center;min-height:40px}'));
 
 
 // ---------- R36 ----------
-const pages = fs.readdirSync(out).filter((f) => f.endsWith('.html'));
+const pages = fs.readdirSync(out).filter((f) => f.endsWith('.html') && !STANDALONE.test(f));
 const withSub = pages.filter((f) => /class="sub"/.test(read(f)));
 t('R36: every page with a sub bar renders it as <nav class="sub" aria-label="Section pages"> (no div.sub left)', withSub.length > 20 && withSub.every((f) => /<nav class="sub" aria-label="Section pages">/.test(read(f)) && !/<div class="sub">/.test(read(f))));
 const lvl1 = (h) => (h.match(/<h1[ >]/g) ?? []).length + (h.match(/<(?:h[23]|b)[^>]*aria-level="1"/g) ?? []).length;

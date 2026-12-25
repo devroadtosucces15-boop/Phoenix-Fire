@@ -65,10 +65,10 @@ t('matchflow.js hardcodes no channel or role', !/\b\d{17,20}\b/.test(read('bot/m
 const rsvps = [{ status: 'yes', name: 'Player One', user_id: '500' }, { status: 'maybe', name: 'Player Two', user_id: '501' }, { status: 'no', name: 'Player Three', user_id: '502' }];
 const post = eventMessage(env, ev({ lineup: null, needs: '{"players":11}' }), rsvps, '', { who: true });
 const txt = plainText(post), json = JSON.stringify(post);
-t('the /host post uses the match-day layout: PHOENIX FIRE eyebrow, In / Maybe / Out, still needed and the timeline', /PHOENIX FIRE · MATCH DAY/i.test(txt) && /✅ In \(1\)/.test(txt) && /❔ Maybe \(1\)/.test(txt) && /❌ Out \(1\)/.test(txt) && /Still needed/.test(txt) && /Lineup window opens/.test(txt));
-t('the /host post names no NOREX and uses the Phoenix accent', !/norex/i.test(txt) && post.components.some((c) => c.accent_color === 0xe8651a) && !/c8352c|200,\s*53|13120556/i.test(json));
+t('the /host post uses the match-day layout: PHOENIX FIRE eyebrow, the counts on the buttons, date and countdown', /PHOENIX FIRE · MATCHDAY/i.test(txt) && /In · 1/.test(json) && /Maybe · 1/.test(json) && /Out · 1/.test(json) && /<t:\d+:D>/.test(txt) && /<t:\d+:R>/.test(txt));
+t('the /host post names no NOREX and uses the match-day gold', !/norex/i.test(txt) && post.components.some((c) => c.accent_color === 0xf59e0b) && !/c8352c|200,\s*53|13120556/i.test(json));
 const names = new Map([['500', 'Player One'], ['501', 'Player Two']]);
-const lineupPost = lineupEmbed(env, ev({ lineup_at: at(50) }), { 500: 'ST', 501: 'GK' }, names, { suggested: false });
+const lineupPost = lineupEmbed(env, ev({ start: Date.now() + 45 * MIN, lineup_at: Date.now() - MIN }), { 500: 'ST', 501: 'GK' }, names, { suggested: false });
 t('the lineup post is Phoenix themed and shows the check-in line', /PHOENIX FIRE/.test(plainText(lineupPost)) && /Check-in is/.test(plainText(lineupPost)) && !/norex/i.test(plainText(lineupPost)));
 const ci = checkinMessage(env, posted, rsvps, [{ user_id: '500', name: 'Player One' }]);
 t('the check-in post lists only the lineup players and says who is not confirmed', /NOT CONFIRMED/.test(plainText(ci)) && !/Player Three/.test(plainText(ci)) && /PHOENIX FIRE/.test(plainText(ci)));
@@ -84,7 +84,7 @@ const tagged = [{ status: 'yes', name: 'Striker Sam', user_id: '1', pref_pos: '[
 const tpost = plainText(eventMessage(env, ev({ lineup: null, needs: '{"players":11}' }), tagged, '', { who: true }));
 t('each player\'s picked positions show as small tags straight after the name, best first', /Striker Sam `ST` `CAM` `RW`/.test(tpost) && /Mid Max `LCM` `CDM`/.test(tpost) && /No Pick(?! `)/.test(tpost));
 t('prefTags gives code-span boxes and nothing for no pick', prefTags(['ST', 'CAM']) === '`ST` `CAM`' && prefTags([]) === '' && prefTags(null) === '');
-t('LFB, RFB, LCM and RCM map to the lineup slots the recommender knows', expandPref(['LFB', 'RFB', 'LCM', 'RCM', 'LM', 'RM']).join() === 'LB,RB,CM,CM,LM,RM' && ['LM', 'RM', 'LCM', 'RCM', 'LFB', 'RFB', 'CDM', 'CB', 'GK'].every((p) => PREF_POSITIONS.includes(p)));
+t('LFB, RFB, LCM and RCM map to the lineup slots the recommender knows', expandPref(['LFB', 'RFB', 'LCM']).join() === 'LB,RB,CM' && expandPref(['RCM', 'LM', 'RM']).join() === 'CM,LM,RM' && ['LM', 'RM', 'LCM', 'RCM', 'LFB', 'RFB', 'CDM', 'CB', 'GK'].every((p) => PREF_POSITIONS.includes(p)));
 const evSrc = read('bot/events.js');
 t('live posts are edited in place once (claimed per event), from the 10-minute cron', /refreshLivePosts/.test(evSrc) && /once\(env, `panel-\$\{PANEL_LAYOUT\}:\$\{r\.id\}`\)/.test(evSrc) && /await refreshLivePosts\(env, now\)/.test(evSrc));
 const sp = await spendAi(env, { cost: AI_COST.enhance, who: 'ref-user', feature: 'enhance' }), before = await aiUsed(env);

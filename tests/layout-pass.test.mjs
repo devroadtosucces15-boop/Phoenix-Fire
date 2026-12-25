@@ -6,6 +6,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { ROOT } from './mock.mjs';
 import { t, done } from './lib.mjs';
+import { STANDALONE } from '../next/tools/static-audit.mjs';
 import * as MAN from '../next/lib/staffmanifest.mjs';
 
 const out = fs.mkdtempSync(path.join(os.tmpdir(), 'lp-'));
@@ -15,7 +16,7 @@ const html = fs.readdirSync(out).filter((f) => f.endsWith('.html'));
 
 // ---------- shared stylesheet ----------
 t('layout.css and locker/staffhub sheets ship', ['layout.css', 'locker.css', 'staffhub.css', 'staffhub.js'].every((f) => fs.existsSync(path.join(out, f))));
-t('layout.css is linked on every page', html.filter((f) => !['canvas.html', 'lookbook.html', 'studio.html'].includes(f)).every((f) => read(f).includes('href="layout.css"')));
+t('layout.css is linked on every page', html.filter((f) => f !== 'studio.html' && !STANDALONE.test(f)).every((f) => read(f).includes('href="layout.css"')));
 const lay = read('layout.css');
 t('layout.css only changes layout: no colour, font, radius, shadow or border is set', !/(^|[;{\s])(color|background|font|border|box-shadow|border-radius)\s*:/.test(lay.replace(/\/\*[\s\S]*?\*\//g, '')));
 t('level rows: the global .panel+.panel gap is reset inside grids from 821px', /@media\(min-width:821px\)\{:is\(\.g2,\.g3,\.g4,\.grid\)>\.panel/.test(lay));

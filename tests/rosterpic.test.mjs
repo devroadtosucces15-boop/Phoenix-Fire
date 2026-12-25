@@ -63,7 +63,7 @@ setFlag('off');
 t('flag off: the post is exactly as before (face rows, no picture)', rosterOn(env) === false && !media(await eventPost(env, e, rs)) && /Slug17/.test(plainText(await eventPost(env, e, rs))));
 setFlag('owner');
 const withPic = await eventPost(env, e, rs);
-t('flag on: the post carries the picture and drops the name rows', rosterOn(env) && media(withPic) && !/Slug17/.test(plainText(withPic)) && /In \(/.test(plainText(withPic)));
+t('flag on: the post carries the picture and drops the name rows', rosterOn(env) && media(withPic) && !/Slug17/.test(plainText(withPic)) && /In · \d+/.test(JSON.stringify(withPic)));
 t('… the picture has a text description for screen readers', /In: 1 Slug17/.test(JSON.stringify(withPic)));
 const ck = await checkinPost(env, e, rs, [{ user_id: '1', name: 'Slug17-_-' }]);
 t('check-in post: picture instead of the two lists, buttons and kick-off notes stay', media(ck) && !/NOT CONFIRMED/.test(plainText(ck)) && /Be lined up 10 minutes/.test(plainText(ck)) && JSON.stringify(ck).includes('phoenix:ci:7'));
