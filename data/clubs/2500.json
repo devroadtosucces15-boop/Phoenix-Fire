@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-25T00:10:56.762Z",
+ "fetchedAt": "2026-12-25T00:20:46.167Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -2000,11 +2000,11 @@
   {
    "name": "leo77romano",
    "proPos": "25",
-   "gamesPlayed": "246",
+   "gamesPlayed": "247",
    "goals": "47",
    "assists": "30",
    "manOfTheMatch": "10",
-   "ratingAve": "7.2",
+   "ratingAve": "7.1",
    "prevGoals": "0",
    "favoritePosition": "forward"
   },
@@ -2044,7 +2044,7 @@
   {
    "name": "ImVietSoWhat",
    "proPos": "14",
-   "gamesPlayed": "24",
+   "gamesPlayed": "25",
    "goals": "0",
    "assists": "0",
    "manOfTheMatch": "1",
@@ -2269,6 +2269,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-25T00:10:56.762Z"
+  "fetchedAt": "2026-12-25T00:20:46.167Z"
  }
 }
