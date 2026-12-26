@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-12-26T01:30:47.876Z",
+ "fetchedAt": "2026-12-26T01:40:44.814Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -926,9 +926,9 @@
   {
    "name": "Nona_JB",
    "proPos": "14",
-   "gamesPlayed": "159",
+   "gamesPlayed": "160",
    "goals": "34",
-   "assists": "35",
+   "assists": "36",
    "manOfTheMatch": "16",
    "ratingAve": "7.7",
    "prevGoals": "0",
@@ -953,6 +953,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-26T01:30:47.876Z"
+  "fetchedAt": "2026-12-26T01:40:44.814Z"
  }
 }
