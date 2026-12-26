@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-26T22:10:56.929Z",
+ "fetchedAt": "2026-12-26T22:20:45.487Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -2142,14 +2142,14 @@
   },
   {
    "name": "NoodleNinjitsu88",
-   "proPos": "14",
-   "gamesPlayed": "289",
+   "proPos": "5",
+   "gamesPlayed": "290",
    "goals": "28",
    "assists": "45",
    "manOfTheMatch": "12",
    "ratingAve": "7.2",
    "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "defender"
   },
   {
    "name": "Daark10x",
@@ -2269,6 +2269,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-26T22:10:56.929Z"
+  "fetchedAt": "2026-12-26T22:20:45.487Z"
  }
 }
