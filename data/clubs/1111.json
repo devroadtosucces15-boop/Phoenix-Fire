@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-26T16:31:02.241Z",
+ "fetchedAt": "2026-12-26T16:40:43.604Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1946,9 +1946,9 @@
   {
    "name": "MB_North",
    "proPos": "14",
-   "gamesPlayed": "497",
+   "gamesPlayed": "498",
    "goals": "254",
-   "assists": "272",
+   "assists": "274",
    "manOfTheMatch": "53",
    "ratingAve": "7.1",
    "prevGoals": "0",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-26T16:31:02.241Z"
+  "fetchedAt": "2026-12-26T16:40:43.604Z"
  }
 }
