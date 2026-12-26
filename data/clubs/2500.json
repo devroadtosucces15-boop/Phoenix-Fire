@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-26T23:31:05.512Z",
+ "fetchedAt": "2026-12-26T23:40:41.890Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -2190,7 +2190,7 @@
   {
    "name": "NoodleNinjitsu88",
    "proPos": "5",
-   "gamesPlayed": "290",
+   "gamesPlayed": "291",
    "goals": "28",
    "assists": "45",
    "manOfTheMatch": "12",
@@ -2316,6 +2316,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-26T23:31:05.512Z"
+  "fetchedAt": "2026-12-26T23:40:41.890Z"
  }
 }
