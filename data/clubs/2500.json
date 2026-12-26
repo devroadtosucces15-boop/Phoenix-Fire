@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-26T12:20:42.814Z",
+ "fetchedAt": "2026-12-26T12:30:45.907Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -2032,14 +2032,14 @@
   },
   {
    "name": "D__Zoff",
-   "proPos": "0",
-   "gamesPlayed": "605",
-   "goals": "175",
-   "assists": "116",
+   "proPos": "25",
+   "gamesPlayed": "606",
+   "goals": "177",
+   "assists": "117",
    "manOfTheMatch": "33",
    "ratingAve": "6.7",
-   "prevGoals": "0",
-   "favoritePosition": "goalkeeper"
+   "prevGoals": "2",
+   "favoritePosition": "forward"
   },
   {
    "name": "ImVietSoWhat",
@@ -2186,14 +2186,14 @@
   },
   {
    "name": "lI__B4NANA__Il",
-   "proPos": "25",
-   "gamesPlayed": "183",
-   "goals": "109",
-   "assists": "83",
-   "manOfTheMatch": "18",
+   "proPos": "14",
+   "gamesPlayed": "184",
+   "goals": "111",
+   "assists": "85",
+   "manOfTheMatch": "19",
    "ratingAve": "6.8",
-   "prevGoals": "3",
-   "favoritePosition": "forward"
+   "prevGoals": "2",
+   "favoritePosition": "midfielder"
   },
   {
    "name": "Phoen1X-31",
@@ -2269,6 +2269,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-26T12:20:42.814Z"
+  "fetchedAt": "2026-12-26T12:30:45.907Z"
  }
 }
