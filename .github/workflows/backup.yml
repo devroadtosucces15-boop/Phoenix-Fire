@@ -44,7 +44,10 @@ jobs:
           set -euo pipefail
           DAY=$(date -u +%Y-%m-%d)
           echo "KEY=backups/phoenix-${DAY}.sql.gz" >> "$GITHUB_ENV"
-          npx --yes wrangler@4 d1 export "$D1_NAME" --remote --output="$RUNNER_TEMP/phoenix.sql"
+          if ! npx --yes wrangler@4 d1 export "$D1_NAME" --remote --output="$RUNNER_TEMP/phoenix.sql" > "$RUNNER_TEMP/export.log" 2>&1; then
+            sed -E 's#https?://[^[:space:]]+#[link hidden]#g' "$RUNNER_TEMP/export.log"
+            exit 1
+          fi
           # A real dump has the schema and rows; an empty or error-only file must fail the run, not become a "backup".
           grep -q "CREATE TABLE" "$RUNNER_TEMP/phoenix.sql" || { echo "::error::The export has no CREATE TABLE, refusing to upload it."; exit 1; }
           gzip -9 -c "$RUNNER_TEMP/phoenix.sql" > "$RUNNER_TEMP/phoenix.sql.gz"

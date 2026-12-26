@@ -15,6 +15,7 @@ t('backup.yml uploads to that bucket under backups/', backup.includes(`R2_BUCKET
 t('backup.yml runs nightly and on demand', /cron: "\d+ \d+ \* \* \*"/.test(backup) && backup.includes('workflow_dispatch'));
 t('backup.yml uses the existing Cloudflare secrets only', ['CLOUDFLARE_API_TOKEN', 'CLOUDFLARE_ACCOUNT_ID'].every((s) => backup.includes(`secrets.${s}`)));
 t('backup.yml fails when the token is missing or the dump is empty', /exit 1/.test(backup) && backup.includes('CREATE TABLE'));
+t('backup.yml keeps the database download link out of the public log', /d1 export [^\n]*> "\$RUNNER_TEMP\/export\.log" 2>&1/.test(backup) && backup.includes('[link hidden]'));
 t('RESTORE.md uses the same names', restore.includes(`d1 execute ${db}`) && restore.includes(`${bucket}/backups/phoenix-`));
 t('RESTORE.md and ensure-resources name no NOREX resource', !/norex-(media|members|jobs)|d1 (execute|delete) norex|`norex` D1/.test(restore + ensure));
 done();
