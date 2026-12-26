@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-26T22:20:45.487Z",
+ "fetchedAt": "2026-12-26T22:31:04.526Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1328,12 +1328,12 @@
   {
    "name": "CapoGroot",
    "proPos": "14",
-   "gamesPlayed": "68",
-   "goals": "8",
+   "gamesPlayed": "69",
+   "goals": "9",
    "assists": "21",
-   "manOfTheMatch": "6",
-   "ratingAve": "7.0",
-   "prevGoals": "0",
+   "manOfTheMatch": "7",
+   "ratingAve": "7.1",
+   "prevGoals": "1",
    "favoritePosition": "midfielder"
   },
   {
@@ -1564,6 +1564,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-26T22:20:45.487Z"
+  "fetchedAt": "2026-12-26T22:31:04.526Z"
  }
 }

@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-26T22:20:45.487Z",
+ "fetchedAt": "2026-12-26T22:31:04.526Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -981,6 +981,42 @@
    "prevGoals10": "0"
   },
   {
+   "name": "FREDDYshifterPRO",
+   "gamesPlayed": "0",
+   "favoritePosition": "",
+   "winRate": "0",
+   "goals": "0",
+   "assists": "0",
+   "cleanSheetsDef": "0",
+   "cleanSheetsGK": "0",
+   "shotSuccessRate": "0",
+   "passesMade": "0",
+   "passSuccessRate": "0",
+   "ratingAve": "0.0",
+   "tacklesMade": "0",
+   "tackleSuccessRate": "0",
+   "proName": "",
+   "proPos": "",
+   "proStyle": "",
+   "proHeight": "",
+   "proNationality": "",
+   "proOverall": "0",
+   "proOverallStr": "",
+   "manOfTheMatch": "0",
+   "redCards": "0",
+   "prevGoals": "0",
+   "prevGoals1": "0",
+   "prevGoals2": "0",
+   "prevGoals3": "0",
+   "prevGoals4": "0",
+   "prevGoals5": "0",
+   "prevGoals6": "0",
+   "prevGoals7": "0",
+   "prevGoals8": "0",
+   "prevGoals9": "0",
+   "prevGoals10": "0"
+  },
+  {
    "name": "Shadow Luca",
    "gamesPlayed": "0",
    "favoritePosition": "",
@@ -1767,6 +1803,17 @@
    "favoritePosition": "forward"
   },
   {
+   "name": "FREDDYshifterPRO",
+   "proPos": "",
+   "gamesPlayed": "0",
+   "goals": "0",
+   "assists": "0",
+   "manOfTheMatch": "0",
+   "ratingAve": "0.0",
+   "prevGoals": "0",
+   "favoritePosition": ""
+  },
+  {
    "name": "Acider91",
    "proPos": "0",
    "gamesPlayed": "74",
@@ -2269,6 +2316,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-26T22:20:45.487Z"
+  "fetchedAt": "2026-12-26T22:31:04.526Z"
  }
 }
