@@ -236,6 +236,7 @@ async function docsRoute(p, method, body, me, env, log, url) {
     if (!can(me, 'docs.ack')) return fail('Members only.', 403);
     const v = await rulesVersion(env);
     if (!v) return fail('There are no rules to acknowledge yet.', 409);
+    if (body.version !== undefined && Number(body.version) !== v) return fail('The rules changed while you were reading. Please read the new version.', 409);
     await run(env, 'INSERT OR IGNORE INTO doc_acks (user_id, version, name, avatar, at) VALUES (?, ?, ?, ?, ?)', me.u, v, me.n, me.a ?? null, Date.now());
     // The matching "please acknowledge" notifications (this version and older) stop nagging too.
     await run(env, "UPDATE notifications SET ack_at = ?, read_at = COALESCE(read_at, ?) WHERE user_id = ? AND ack = 1 AND ack_at IS NULL AND ref LIKE 'rules:%'", Date.now(), Date.now(), me.u);

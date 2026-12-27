@@ -20,11 +20,18 @@
     const by = Object.fromEntries(AREAS.map(([k]) => [k, (D.items || []).filter((x) => x.area === k)]));
     return `<div class="hb-accs">${AREAS.map(([k, ic, l, sub], i) => `<details class="hb-acc" id="hb-${k}"${(i === 0 && by[k].length) ? ' open' : ''}><summary><span class="hb-ic">${ic}</span><span><b>${l}</b><small class="muted">${sub}</small></span><span class="pill">${by[k].length}</span></summary><div class="hb-body">${by[k].length ? by[k].map(item).join('') : '<p class="muted small">Nothing written here yet.</p>'}</div></details>`).join('')}</div>`;
   };
-  const loadDocs = () => { M?.skeleton(docsEl, 5); A.call('/api/docs').then((r) => { D = r; clipSync(); put(docsEl, docsHtml(), openHash); }).catch((e) => { docsEl.removeAttribute('aria-busy'); docsEl.innerHTML = failBox('the club docs', e); M?.toast(e.message || 'Could not load the docs', { kind: 'err' }); }); };
+  const loadDocs = () => { M?.skeleton(docsEl, 5); return A.call('/api/docs').then((r) => { D = r; clipSync(); put(docsEl, docsHtml(), openHash); }).catch((e) => { if (!D) window.NorexClip?.offline(e?.status ? e.message : 'The club server did not answer.'); docsEl.removeAttribute('aria-busy'); docsEl.innerHTML = failBox('the club docs', e); M?.toast(e.message || 'Could not load the docs', { kind: 'err' }); }); };
   // the clipboard (clipboard.js) ticks the rules one by one; the last tick acknowledges the current version
-  const ackCall = () => A.call('/api/docs/ack', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}' });
+  const ackCall = () => A.call('/api/docs/ack', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ version: D?.rules?.version }) });
   const clipSync = () => { const C = window.NorexClip; if (!C || !D) return; const rules = (D.items || []).filter((x) => x.area === 'rules'); C.sync(D.rules, rules, md);
-    C.onDone = async () => { if (D.rules?.acked || !D.rules?.version) return; try { D = await ackCall(); C.markAcked(D.rules); M?.toast('Thanks, rules acknowledged', { kind: 'ok' }); } catch (er) { M?.toast(er.message || 'Could not save that', { kind: 'err' }); } }; };
+  };
+  const wireClip = () => { const C = window.NorexClip; if (!C) return;
+    C.onDone = async () => {
+      if (!D) { await loadDocs(); return !!D?.rules?.version && !!D.rules.acked; }
+      let r; try { r = await ackCall(); } catch (er) { if (er?.status === 409) { await loadDocs(); M?.toast(er.message, { kind: 'err' }); } throw er; }
+      D = r; if (!D.rules?.acked) return false;
+      clipSync(); $$('.rules-due').forEach((a) => a.classList.remove('rules-due')); M?.toast('Thanks, rules acknowledged', { kind: 'ok' }); return true;
+    }; };
 
   // ---------- play style (League ⇄ Rush) ----------
   const PS = [['philosophy', '🧭', 'Philosophy', ['What our football looks like, in one line', 'In possession: how we build, where we attack', 'Out of possession: when we press, when we drop', 'The non-negotiables everyone sticks to'], ['What our Rush looks like, in one line', 'How the small pitch changes our game', 'Risk vs control: when to go for it', 'The non-negotiables everyone sticks to']],
@@ -53,5 +60,5 @@
   }
   addEventListener('hashchange', openHash);
   d.addEventListener('click', (e) => { if (!e.target.closest('[data-hbretry]')) return; const box = e.target.closest('#hbdocs,#hbps'); box === docsEl ? loadDocs() : loadPs(); });
-  (A.ready || Promise.resolve()).then(() => { loadDocs(); loadPs(); });
+  (A.ready || Promise.resolve()).then(() => { wireClip(); loadDocs(); loadPs(); });
 })();

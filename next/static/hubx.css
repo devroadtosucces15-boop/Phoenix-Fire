@@ -203,6 +203,8 @@ html[data-motion="off"] .mx-md .mx-fx i,html[data-motion="calm"] .mx-md .mx-fx i
 @keyframes clipNudge{50%{box-shadow:0 0 0 7px rgba(200,53,44,.1)}}
 .clip-f{margin-top:12px;min-height:44px}.clip-f p{color:#6b5f44!important}
 .clip-stamp{display:inline-grid;gap:0;padding:8px 18px;border:3px solid #2f6b3a;border-radius:10px;color:#2f6b3a;transform:rotate(-4deg);animation:clipStamp .5s var(--spring) both}.clip-stamp b{font:700 20px Oswald!important;letter-spacing:.2em;text-transform:uppercase;color:#2f6b3a!important}.clip-stamp small{font:600 11px Inter;letter-spacing:.08em}
+.clip-ask{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;align-items:center}.clip-ask b{font:600 18px Oswald;letter-spacing:.03em;color:#8a1f18}.clip-ask p{margin:2px 0 0;font:500 14px/1.45 Inter;color:#4a4130!important}.clip-ask .btn{min-height:48px;width:100%}
+@media (min-width:640px){.clip-ask{grid-template-columns:minmax(0,1fr) auto}.clip-ask .btn{width:auto;min-width:200px}}
 @keyframes clipStamp{from{transform:rotate(-14deg) scale(1.8);opacity:0}}
 .clip.sealed{animation:clipThud .5s ease-out}@keyframes clipThud{30%{transform:translateY(3px) scale(.995)}}
 @media (max-width:520px){.clip{padding:30px 8px 8px}.clip-sheet{padding:26px 12px 14px 42px}.clip-sheet:before{left:30px}.clip-r{grid-template-columns:26px minmax(0,1fr) 48px;gap:8px}.clip-n{font-size:22px}}
