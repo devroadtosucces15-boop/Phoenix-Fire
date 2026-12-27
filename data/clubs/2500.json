@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-27T19:40:44.029Z",
+ "fetchedAt": "2026-12-27T19:50:43.883Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -765,6 +765,42 @@
    "favoritePosition": "midfielder"
   },
   {
+   "name": "YUN-_-817",
+   "gamesPlayed": "5",
+   "winRate": "100",
+   "goals": "0",
+   "assists": "0",
+   "cleanSheetsDef": "0",
+   "cleanSheetsGK": "0",
+   "shotSuccessRate": "0",
+   "passesMade": "110",
+   "passSuccessRate": "89",
+   "ratingAve": "7.6",
+   "tacklesMade": "4",
+   "tackleSuccessRate": "80",
+   "proName": "Y. Yuma",
+   "proPos": "14",
+   "proStyle": "0",
+   "proHeight": "172",
+   "proNationality": "27",
+   "proOverall": "89",
+   "proOverallStr": "89",
+   "manOfTheMatch": "0",
+   "redCards": "0",
+   "prevGoals": "0",
+   "prevGoals1": "0",
+   "prevGoals2": "0",
+   "prevGoals3": "0",
+   "prevGoals4": "0",
+   "prevGoals5": "0",
+   "prevGoals6": "0",
+   "prevGoals7": "0",
+   "prevGoals8": "0",
+   "prevGoals9": "0",
+   "prevGoals10": "0",
+   "favoritePosition": "midfielder"
+  },
+  {
    "name": "Glekke-93",
    "gamesPlayed": "1",
    "winRate": "0",
@@ -981,7 +1017,7 @@
    "prevGoals10": "0"
   },
   {
-   "name": "FREDDYshifterPRO",
+   "name": "rza-94",
    "gamesPlayed": "0",
    "favoritePosition": "",
    "winRate": "0",
@@ -1017,7 +1053,7 @@
    "prevGoals10": "0"
   },
   {
-   "name": "Shadow Luca",
+   "name": "FREDDYshifterPRO",
    "gamesPlayed": "0",
    "favoritePosition": "",
    "winRate": "0",
@@ -1414,42 +1450,6 @@
   },
   {
    "name": "Zorg7",
-   "gamesPlayed": "0",
-   "favoritePosition": "",
-   "winRate": "0",
-   "goals": "0",
-   "assists": "0",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "0",
-   "passesMade": "0",
-   "passSuccessRate": "0",
-   "ratingAve": "0.0",
-   "tacklesMade": "0",
-   "tackleSuccessRate": "0",
-   "proName": "",
-   "proPos": "",
-   "proStyle": "",
-   "proHeight": "",
-   "proNationality": "",
-   "proOverall": "0",
-   "proOverallStr": "",
-   "manOfTheMatch": "0",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0"
-  },
-  {
-   "name": "stramm-King0",
    "gamesPlayed": "0",
    "favoritePosition": "",
    "winRate": "0",
@@ -1774,7 +1774,7 @@
   }
  ],
  "positionCount": {
-  "midfielder": 5,
+  "midfielder": 6,
   "goalkeeper": 7,
   "forward": 9,
   "defender": 3
@@ -1803,6 +1803,17 @@
    "favoritePosition": "forward"
   },
   {
+   "name": "rza-94",
+   "proPos": "25",
+   "gamesPlayed": "1152",
+   "goals": "529",
+   "assists": "635",
+   "manOfTheMatch": "186",
+   "ratingAve": "7.9",
+   "prevGoals": "2",
+   "favoritePosition": "forward"
+  },
+  {
    "name": "FREDDYshifterPRO",
    "proPos": "",
    "gamesPlayed": "0",
@@ -1823,17 +1834,6 @@
    "ratingAve": "6.1",
    "prevGoals": "0",
    "favoritePosition": "goalkeeper"
-  },
-  {
-   "name": "Shadow Luca",
-   "proPos": "14",
-   "gamesPlayed": "13",
-   "goals": "16",
-   "assists": "10",
-   "manOfTheMatch": "2",
-   "ratingAve": "8.4",
-   "prevGoals": "0",
-   "favoritePosition": "midfielder"
   },
   {
    "name": "SkinnerLAYDD",
@@ -1926,10 +1926,10 @@
   {
    "name": "MattEchecs",
    "proPos": "14",
-   "gamesPlayed": "460",
+   "gamesPlayed": "461",
    "goals": "156",
    "assists": "240",
-   "manOfTheMatch": "60",
+   "manOfTheMatch": "61",
    "ratingAve": "7.8",
    "prevGoals": "0",
    "favoritePosition": "midfielder"
@@ -2054,17 +2054,6 @@
    "ratingAve": "7.2",
    "prevGoals": "0",
    "favoritePosition": "forward"
-  },
-  {
-   "name": "stramm-King0",
-   "proPos": "14",
-   "gamesPlayed": "42",
-   "goals": "3",
-   "assists": "6",
-   "manOfTheMatch": "1",
-   "ratingAve": "6.9",
-   "prevGoals": "0",
-   "favoritePosition": "midfielder"
   },
   {
    "name": "khytEN_Prodige",
@@ -2210,6 +2199,17 @@
    "favoritePosition": ""
   },
   {
+   "name": "YUN-_-817",
+   "proPos": "14",
+   "gamesPlayed": "364",
+   "goals": "104",
+   "assists": "124",
+   "manOfTheMatch": "55",
+   "ratingAve": "7.9",
+   "prevGoals": "0",
+   "favoritePosition": "midfielder"
+  },
+  {
    "name": "Glekke-93",
    "proPos": "14",
    "gamesPlayed": "202",
@@ -2316,6 +2316,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-27T19:40:44.029Z"
+  "fetchedAt": "2026-12-27T19:50:43.883Z"
  }
 }
