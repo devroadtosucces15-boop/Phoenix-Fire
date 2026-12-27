@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-12-27T20:40:42.396Z",
+ "fetchedAt": "2026-12-27T20:50:46.596Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -187,42 +187,6 @@
    "prevGoals9": "0",
    "prevGoals10": "0",
    "favoritePosition": "defender"
-  },
-  {
-   "name": "Doonan_94",
-   "gamesPlayed": "5",
-   "winRate": "60",
-   "goals": "9",
-   "assists": "5",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "47",
-   "passesMade": "79",
-   "passSuccessRate": "75",
-   "ratingAve": "8.8",
-   "tacklesMade": "1",
-   "tackleSuccessRate": "12",
-   "proName": "Doonan",
-   "proPos": "25",
-   "proStyle": "0",
-   "proHeight": "182",
-   "proNationality": "42",
-   "proOverall": "86",
-   "proOverallStr": "86",
-   "manOfTheMatch": "3",
-   "redCards": "0",
-   "prevGoals": "1",
-   "prevGoals1": "1",
-   "prevGoals2": "0",
-   "prevGoals3": "2",
-   "prevGoals4": "4",
-   "prevGoals5": "2",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "forward"
   },
   {
    "name": "KOEN WIE",
@@ -696,7 +660,7 @@
  "positionCount": {
   "midfielder": 7,
   "goalkeeper": 2,
-  "forward": 5,
+  "forward": 4,
   "defender": 2
  },
  "career": [
@@ -732,17 +696,6 @@
    "ratingAve": "7.3",
    "prevGoals": "0",
    "favoritePosition": "defender"
-  },
-  {
-   "name": "Doonan_94",
-   "proPos": "14",
-   "gamesPlayed": "350",
-   "goals": "220",
-   "assists": "256",
-   "manOfTheMatch": "70",
-   "ratingAve": "7.8",
-   "prevGoals": "1",
-   "favoritePosition": "midfielder"
   },
   {
    "name": "KOEN WIE",
@@ -906,6 +859,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-27T20:40:42.396Z"
+  "fetchedAt": "2026-12-27T20:50:46.596Z"
  }
 }
