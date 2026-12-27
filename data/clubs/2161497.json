@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-12-27T20:10:42.131Z",
+ "fetchedAt": "2026-12-27T20:20:44.469Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -148,42 +148,6 @@
    "prevGoals6": "0",
    "prevGoals7": "1",
    "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "forward"
-  },
-  {
-   "name": "MV33xChris",
-   "gamesPlayed": "49",
-   "winRate": "53",
-   "goals": "59",
-   "assists": "22",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "1",
-   "shotSuccessRate": "51",
-   "passesMade": "871",
-   "passSuccessRate": "80",
-   "ratingAve": "7.9",
-   "tacklesMade": "48",
-   "tackleSuccessRate": "51",
-   "proName": "Raphinha",
-   "proPos": "25",
-   "proStyle": "0",
-   "proHeight": "170",
-   "proNationality": "54",
-   "proOverall": "83",
-   "proOverallStr": "83",
-   "manOfTheMatch": "11",
-   "redCards": "1",
-   "prevGoals": "4",
-   "prevGoals1": "4",
-   "prevGoals2": "1",
-   "prevGoals3": "2",
-   "prevGoals4": "1",
-   "prevGoals5": "6",
-   "prevGoals6": "1",
-   "prevGoals7": "0",
-   "prevGoals8": "1",
    "prevGoals9": "0",
    "prevGoals10": "0",
    "favoritePosition": "forward"
@@ -732,7 +696,7 @@
  "positionCount": {
   "midfielder": 7,
   "goalkeeper": 2,
-  "forward": 6,
+  "forward": 5,
   "defender": 2
  },
  "career": [
@@ -756,17 +720,6 @@
    "manOfTheMatch": "1",
    "ratingAve": "7.3",
    "prevGoals": "1",
-   "favoritePosition": "forward"
-  },
-  {
-   "name": "MV33xChris",
-   "proPos": "25",
-   "gamesPlayed": "390",
-   "goals": "308",
-   "assists": "203",
-   "manOfTheMatch": "65",
-   "ratingAve": "7.7",
-   "prevGoals": "4",
    "favoritePosition": "forward"
   },
   {
@@ -953,6 +906,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-27T20:10:42.131Z"
+  "fetchedAt": "2026-12-27T20:20:44.469Z"
  }
 }

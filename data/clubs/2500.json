@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-27T20:10:42.131Z",
+ "fetchedAt": "2026-12-27T20:20:44.469Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -223,6 +223,42 @@
    "prevGoals9": "1",
    "prevGoals10": "0",
    "favoritePosition": "goalkeeper"
+  },
+  {
+   "name": "MV33xChris",
+   "gamesPlayed": "62",
+   "winRate": "79",
+   "goals": "36",
+   "assists": "24",
+   "cleanSheetsDef": "5",
+   "cleanSheetsGK": "1",
+   "shotSuccessRate": "48",
+   "passesMade": "770",
+   "passSuccessRate": "82",
+   "ratingAve": "7.4",
+   "tacklesMade": "57",
+   "tackleSuccessRate": "47",
+   "proName": "Raphinha",
+   "proPos": "25",
+   "proStyle": "0",
+   "proHeight": "170",
+   "proNationality": "54",
+   "proOverall": "82",
+   "proOverallStr": "82",
+   "manOfTheMatch": "9",
+   "redCards": "0",
+   "prevGoals": "0",
+   "prevGoals1": "0",
+   "prevGoals2": "1",
+   "prevGoals3": "1",
+   "prevGoals4": "0",
+   "prevGoals5": "2",
+   "prevGoals6": "0",
+   "prevGoals7": "8",
+   "prevGoals8": "6",
+   "prevGoals9": "2",
+   "prevGoals10": "2",
+   "favoritePosition": "forward"
   },
   {
    "name": "Pgaazus",
@@ -1848,7 +1884,7 @@
  "positionCount": {
   "midfielder": 6,
   "goalkeeper": 7,
-  "forward": 10,
+  "forward": 11,
   "defender": 3
  },
  "career": [
@@ -1941,6 +1977,17 @@
    "favoritePosition": "goalkeeper"
   },
   {
+   "name": "MV33xChris",
+   "proPos": "25",
+   "gamesPlayed": "390",
+   "goals": "308",
+   "assists": "203",
+   "manOfTheMatch": "65",
+   "ratingAve": "7.7",
+   "prevGoals": "4",
+   "favoritePosition": "forward"
+  },
+  {
    "name": "Th3BadGones_USC_",
    "proPos": "14",
    "gamesPlayed": "288",
@@ -2019,14 +2066,14 @@
   },
   {
    "name": "MattEchecs",
-   "proPos": "14",
-   "gamesPlayed": "462",
+   "proPos": "5",
+   "gamesPlayed": "463",
    "goals": "156",
    "assists": "240",
    "manOfTheMatch": "61",
    "ratingAve": "7.8",
    "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "defender"
   },
   {
    "name": "TackyMaple33433",
@@ -2410,6 +2457,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-27T20:10:42.131Z"
+  "fetchedAt": "2026-12-27T20:20:44.469Z"
  }
 }
