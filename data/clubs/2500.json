@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-27T20:20:44.469Z",
+ "fetchedAt": "2026-12-27T20:30:44.587Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -2067,7 +2067,7 @@
   {
    "name": "MattEchecs",
    "proPos": "5",
-   "gamesPlayed": "463",
+   "gamesPlayed": "464",
    "goals": "156",
    "assists": "240",
    "manOfTheMatch": "61",
@@ -2457,6 +2457,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-27T20:20:44.469Z"
+  "fetchedAt": "2026-12-27T20:30:44.587Z"
  }
 }
