@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-27T22:00:56.563Z",
+ "fetchedAt": "2026-12-27T22:10:46.030Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1891,21 +1891,21 @@
   {
    "name": "kingmitch93",
    "proPos": "14",
-   "gamesPlayed": "277",
+   "gamesPlayed": "278",
    "goals": "46",
    "assists": "106",
    "manOfTheMatch": "36",
    "ratingAve": "7.8",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
    "name": "rza-94",
    "proPos": "5",
-   "gamesPlayed": "1156",
+   "gamesPlayed": "1157",
    "goals": "530",
    "assists": "635",
-   "manOfTheMatch": "186",
+   "manOfTheMatch": "187",
    "ratingAve": "7.9",
    "prevGoals": "0",
    "favoritePosition": "defender"
@@ -1957,7 +1957,7 @@
   {
    "name": "Bantu Vikng",
    "proPos": "5",
-   "gamesPlayed": "76",
+   "gamesPlayed": "77",
    "goals": "3",
    "assists": "3",
    "manOfTheMatch": "1",
@@ -2001,7 +2001,7 @@
   {
    "name": "Th3BadGones_USC_",
    "proPos": "0",
-   "gamesPlayed": "292",
+   "gamesPlayed": "293",
    "goals": "86",
    "assists": "65",
    "manOfTheMatch": "32",
@@ -2100,7 +2100,7 @@
   {
    "name": "KOEN WIE",
    "proPos": "14",
-   "gamesPlayed": "200",
+   "gamesPlayed": "201",
    "goals": "16",
    "assists": "14",
    "manOfTheMatch": "5",
@@ -2298,7 +2298,7 @@
   {
    "name": "Jaliens45",
    "proPos": "14",
-   "gamesPlayed": "254",
+   "gamesPlayed": "255",
    "goals": "38",
    "assists": "39",
    "manOfTheMatch": "23",
@@ -2331,12 +2331,12 @@
   {
    "name": "YUN-_-817",
    "proPos": "25",
-   "gamesPlayed": "368",
+   "gamesPlayed": "369",
    "goals": "105",
    "assists": "124",
    "manOfTheMatch": "55",
    "ratingAve": "7.9",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-27T22:00:56.563Z"
+  "fetchedAt": "2026-12-27T22:10:46.030Z"
  }
 }
