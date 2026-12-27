@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-27T22:50:44.795Z",
+ "fetchedAt": "2026-12-27T23:00:48.298Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1171,9 +1171,9 @@
   {
    "name": "kingmitch93",
    "proPos": "14",
-   "gamesPlayed": "280",
+   "gamesPlayed": "281",
    "goals": "46",
-   "assists": "111",
+   "assists": "113",
    "manOfTheMatch": "36",
    "ratingAve": "7.8",
    "prevGoals": "0",
@@ -1204,23 +1204,23 @@
   {
    "name": "MV33xChris",
    "proPos": "25",
-   "gamesPlayed": "395",
-   "goals": "316",
-   "assists": "205",
-   "manOfTheMatch": "67",
+   "gamesPlayed": "396",
+   "goals": "317",
+   "assists": "207",
+   "manOfTheMatch": "68",
    "ratingAve": "7.7",
-   "prevGoals": "4",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
    "name": "ed44ed",
    "proPos": "25",
-   "gamesPlayed": "271",
-   "goals": "325",
+   "gamesPlayed": "272",
+   "goals": "328",
    "assists": "185",
    "manOfTheMatch": "55",
    "ratingAve": "7.8",
-   "prevGoals": "0",
+   "prevGoals": "3",
    "favoritePosition": "forward"
   },
   {
@@ -1325,7 +1325,7 @@
   {
    "name": "HristoNL",
    "proPos": "5",
-   "gamesPlayed": "410",
+   "gamesPlayed": "411",
    "goals": "217",
    "assists": "329",
    "manOfTheMatch": "14",
@@ -1336,7 +1336,7 @@
   {
    "name": "schivera",
    "proPos": "5",
-   "gamesPlayed": "346",
+   "gamesPlayed": "347",
    "goals": "86",
    "assists": "67",
    "manOfTheMatch": "31",
@@ -1380,7 +1380,7 @@
   {
    "name": "ManiManolo88",
    "proPos": "14",
-   "gamesPlayed": "102",
+   "gamesPlayed": "103",
    "goals": "8",
    "assists": "9",
    "manOfTheMatch": "7",
@@ -1402,7 +1402,7 @@
   {
    "name": "YUN-_-817",
    "proPos": "25",
-   "gamesPlayed": "371",
+   "gamesPlayed": "372",
    "goals": "105",
    "assists": "124",
    "manOfTheMatch": "55",
@@ -1517,6 +1517,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-27T22:50:44.795Z"
+  "fetchedAt": "2026-12-27T23:00:48.298Z"
  }
 }

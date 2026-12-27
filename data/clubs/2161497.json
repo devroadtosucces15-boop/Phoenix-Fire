@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-12-27T22:50:44.795Z",
+ "fetchedAt": "2026-12-27T23:00:48.298Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -700,7 +700,7 @@
   {
    "name": "KOEN WIE",
    "proPos": "14",
-   "gamesPlayed": "203",
+   "gamesPlayed": "204",
    "goals": "16",
    "assists": "14",
    "manOfTheMatch": "5",
@@ -733,7 +733,7 @@
   {
    "name": "HristoNL",
    "proPos": "5",
-   "gamesPlayed": "410",
+   "gamesPlayed": "411",
    "goals": "217",
    "assists": "329",
    "manOfTheMatch": "14",
@@ -744,7 +744,7 @@
   {
    "name": "schivera",
    "proPos": "5",
-   "gamesPlayed": "346",
+   "gamesPlayed": "347",
    "goals": "86",
    "assists": "67",
    "manOfTheMatch": "31",
@@ -799,7 +799,7 @@
   {
    "name": "ManiManolo88",
    "proPos": "14",
-   "gamesPlayed": "102",
+   "gamesPlayed": "103",
    "goals": "8",
    "assists": "9",
    "manOfTheMatch": "7",
@@ -831,14 +831,14 @@
   },
   {
    "name": "Nona_JB",
-   "proPos": "14",
-   "gamesPlayed": "165",
+   "proPos": "25",
+   "gamesPlayed": "166",
    "goals": "34",
    "assists": "37",
    "manOfTheMatch": "18",
    "ratingAve": "7.7",
    "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "forward"
   }
  ],
  "leaderboard": {
@@ -859,6 +859,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-27T22:50:44.795Z"
+  "fetchedAt": "2026-12-27T23:00:48.298Z"
  }
 }
