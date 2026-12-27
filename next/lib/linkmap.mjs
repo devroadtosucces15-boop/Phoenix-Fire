@@ -11,8 +11,8 @@ export const HASH_MAP = {
   ideas: 'hub-clubhouse.html#ch-ideas', suggestions: 'hub-clubhouse.html#ch-ideas', feedback: 'hub-clubhouse.html#ch-feedback', clubhouse: 'hub-clubhouse.html',
   docs: 'hub-handbook.html#hb-docs', handbook: 'hub-handbook.html', manager: 'staff-controlcenter.html', portal: 'staff-controlcenter.html', 'portal-reports': 'staff-controlcenter.html#reports', trials: 'staff-controlcenter.html#desk',
 };
-// members.html#<prefix>-<id> (matches by prefix: schedule-12 → the week view)
-export const HASH_PREFIX = { schedule: 'hub-matchnight.html#mn-week', event: 'hub-matchnight.html#mn-week' };
+// members.html#<prefix>-<id> (matches by prefix: schedule-12 → the next match card, with the answer and Check in)
+export const HASH_PREFIX = { schedule: 'hub-matchnight.html#mnhero', event: 'hub-matchnight.html#mnhero' };
 
 // the forwarder's table: HASH_MAP plus '~prefix' keys (a hash like schedule-12 matches '~schedule')
 export const HASH_TABLE = { ...HASH_MAP, ...Object.fromEntries(Object.entries(HASH_PREFIX).map(([k, v]) => ['~' + k, v])) };

@@ -35,7 +35,7 @@ import { routeNotification } from './routing.js';
 import { recommendRoute } from './lineuprec.js';
 import { hex } from './media.js';
 import { once } from './once.js';
-import { phaseOf, checkinOpen, inLineup, canPostLineup, hasLineupPosted, lineupOf, unconfirmed, nudgeDue, timelineLine, whyNotOpen, checkinClosesAt, openedByManager, CHECKIN_CLOSE_MIN, CHECKIN_NUDGE_MIN } from './matchflow.js';
+import { phaseOf, checkinOpen, inLineup, canPostLineup, hasLineupPosted, lineupOf, unconfirmed, nudgeDue, timelineLine, whyNotOpen, checkinClosesAt, lineupOpensAt, openedByManager, CHECKIN_CLOSE_MIN, CHECKIN_NUDGE_MIN } from './matchflow.js';
 
 import { cleanPref, parsePref, savePref, prefTags } from './prefpos.js';
 import { ic, it } from './icons.js';
@@ -115,7 +115,9 @@ const eventOut = (r, rs, cs, profiles, manager, people = new Map(), plays = new 
   // P3.4: names for lineup players who haven't answered / checked in (e.g. withdrew after being picked)
   lineupPeople: Object.fromEntries(Object.keys(parse(r.lineup, {})).filter((id) => !rs.some((x) => x.user_id === id) && !cs.some((x) => x.user_id === id) && people.has(id)).map((id) => [id, people.get(id)])),
   ready: manager ? readyCheck(parse(r.lineup, {}), r.formation, rs, cs, people) : undefined, // BE3 – managers only
-  reportAt: opt(r.report_at), remind: r.remind ?? 'dm', formation: opt(r.formation), lineupAt: opt(r.lineup_at), ...(manager ? { posted: !!r.discord_msg } : {}),
+  reportAt: opt(r.report_at), remind: r.remind ?? 'dm', formation: opt(r.formation), lineupAt: opt(r.lineup_at),
+  checkin: r.status === 'scheduled' ? { phase: phaseOf(r), opensAt: lineupOpensAt(r), closesAt: checkinClosesAt(r) } : undefined,
+  ...(manager ? { posted: !!r.discord_msg } : {}),
   reportPoster: opt(r.report_poster), // BE11 – R2 key of the uploaded report poster, if any
   plays: parse(r.plays, []).map((id) => plays.get(id)).filter(Boolean), // board 08 – plays for tonight (managers also get who's assigned/learned)
 });

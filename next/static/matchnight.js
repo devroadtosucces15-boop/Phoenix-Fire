@@ -1,5 +1,5 @@
 // Hub › Match Night (#50): one hero card instead of the same card per date and per player.
-//   RSVP     – the next match night as a hero (countdown, who is in) with one three-way switch
+//   RSVP     – the next match night as a hero (countdown, who is in) with one three-way switch, your spot in the lineup and Check in
 //   Week     – seven day tiles, one tap cycles in → maybe → out → clear (no row of buttons per date)
 //   MOTM     – one match at a time, swipeable player tiles, one tap votes
 //   Ratings  – one teammate at a time, big stars, the deck advances itself
@@ -22,7 +22,7 @@
 
   // ---------- RSVP hero ----------
   const SW = [['yes', '✅', "I'm in"], ['maybe', '❔', 'Maybe'], ['no', '❌', "Can't"]];
-  let EV = null, tick = null;
+  let EV = null, tick = null, CAN = false, poll = null, busy = false, luOpen = null;
   const count = (e, s) => (e.rsvps || []).filter((r) => r.s === s).length;
   const mine = (e) => (e.rsvps || []).find((r) => r.id === me())?.s || '';
   const switchHtml = (e, cur) => `<div class="mn-sw" role="radiogroup" aria-label="Your answer" data-pos="${Math.max(0, SW.findIndex((x) => x[0] === cur))}"${cur ? '' : ' data-none'}><i class="mn-thumb" aria-hidden="true"></i>${SW.map(([v, ic, l]) => `<button type="button" role="radio" aria-checked="${cur === v}" class="${cur === v ? 'on ' : ''}s-${v}" data-ev="${e.id}" data-v="${v}"><span>${ic}</span><b>${l}</b></button>`).join('')}</div>`;
@@ -31,28 +31,86 @@
   const PREF = ['GK', 'CB', 'LB/RB', 'CDM', 'CM', 'CAM', 'LW/RW', 'ST'];
   const prefOf = (e) => ((e.rsvps || []).find((r) => r.id === me()) || {}).pref || [];
   const prefHtml = (e, cur) => (cur === 'yes' || cur === 'maybe') ? `<div class="mn-pref"><div class="tiny muted">POSITION YOU WANT (OPTIONAL, UP TO 2)</div><div class="chips" role="group" aria-label="Preferred position">${PREF.map((p) => `<button type="button" class="chip${prefOf(e).includes(p) ? ' on' : ''}" aria-pressed="${prefOf(e).includes(p)}" data-pref="${esc(p)}" data-evp="${e.id}">${esc(p)}</button>`).join('')}</div></div>` : '';
+  const LINES = [['Goalkeeper', /GK/], ['Defence', /B$/], ['Midfield', /M$/], ['Attack', /./]];
+  const lineOf = (slot) => LINES.findIndex(([, re]) => re.test(slot));
+  const clock = (ms) => new Date(ms).toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' });
+  const isIn = (e) => (e.checkins || []).some((c) => c.id === me());
+  const nameIn = (e, id) => ((e.checkins || []).find((x) => x.id === id) || (e.rsvps || []).find((x) => x.id === id) || (e.lineupPeople || {})[id] || {}).n || 'Member';
+  const lineupHtml = (e) => {
+    const L = Object.entries(e.lineup || {}); if (!L.length) return '';
+    const on = new Set((e.checkins || []).map((c) => c.id)), done = L.filter(([id]) => on.has(id)).length;
+    const lines = LINES.map(([name], i) => [name, L.filter(([, slot]) => lineOf(slot) === i)]).filter(([, l]) => l.length);
+    return `<details class="mn-lu"${luOpen ?? matchMedia('(min-width:900px)').matches ? ' open' : ''}><summary><span><b class="num">${done}</b> of <b class="num">${L.length}</b> checked in</span><span class="mn-lb" aria-hidden="true"><i style="--w:${(done / L.length).toFixed(3)}"></i></span><em aria-hidden="true">▾</em></summary>
+<div class="mn-lines" style="--n:${lines.length}">${lines.map(([name, l]) => `<section><h4>${name}</h4><ul>${l.map(([id, slot]) => `<li class="${on.has(id) ? 'on' : ''}${id === me() ? ' me' : ''}"><i>${esc(slot)}</i><span>${esc(nameIn(e, id))}${id === me() ? ' (you)' : ''}</span><em>${on.has(id) ? '✅<span class="sr"> checked in</span>' : '<small>waiting</small>'}</em></li>`).join('')}</ul></section>`).join('')}</div></details>`;
+  };
+  const checkinHtml = (e) => {
+    const c = e.checkin; if (!CAN || !c) return '';
+    const slot = e.lineupAt ? (e.lineup || {})[me()] : null, inn = isIn(e), row = (k, icon, title, text, btn = '') => `<div class="mn-ci is-${k}" id="mnci" tabindex="-1"><span class="mn-cs">${icon}</span><div class="mn-ct"><b>${title}</b><small>${text}</small></div>${btn}</div>`;
+    const leave = `<button type="button" class="btn ghost" data-ci="${e.id}" data-on="0">Undo check-in</button>`, spot = slot ? `<b class="num">${esc(slot)}</b>` : '';
+    const ends = `Closes at ${esc(clock(c.closesAt))}, in <span class="num" data-cd="${c.closesAt}">${left(c.closesAt)}</span>`;
+    let top;
+    if (c.phase === 'live') top = inn || slot ? row('quiet', spot || '✅', inn ? "You're checked in" : 'Check-in is closed', 'The match is under way.') : '';
+    else if (inn) top = row('done', spot || '✅', "You're checked in", c.phase === 'checkin' ? ends : 'Cannot make it any more? Tell a manager.', c.phase === 'checkin' ? leave : '');
+    else if (c.phase === 'checkin' && slot) top = row('open', spot, 'You are in the lineup', ends, `<button type="button" class="btn gold big" data-ci="${e.id}" data-on="1">Check in</button>`);
+    else if (c.phase === 'checkin') top = row('quiet', '🧩', 'The lineup is posted and you are not in it', 'Ask a manager if you should be.');
+    else if (c.phase === 'lineup') top = row('quiet', '🧩', 'The lineup is on its way', `Check-in opens here as soon as it is posted. ${ends}`);
+    else if (c.phase === 'waiting') top = row('quiet', '⏳', 'Check-in is not open yet', `It opens with the lineup, from ${esc(clock(c.opensAt))} on match day.`);
+    else top = row('quiet', spot || '🔒', 'Check-in is closed', !e.lineupAt ? 'No lineup was posted before it had to close.' : `It closed at ${esc(clock(c.closesAt))}.${slot ? ' Tell a manager if you are still playing.' : ''}`);
+    return top + (e.lineupAt ? lineupHtml(e) : '');
+  };
   const heroHtml = () => {
     const now = Date.now(), list = (EV || []).filter((e) => e.status === 'scheduled' && e.end > now).slice(0, 6);
     if (!list.length) return `<div class="mn-none"><span class="mn-bigi" aria-hidden="true">🗓️</span><div><b>No match night scheduled</b><p class="muted small">When the managers schedule one you answer right here, and you get an alert.</p></div></div>`;
     const e = list[0], cur = mine(e), yes = count(e, 'yes'), mb = count(e, 'maybe'), who = (e.rsvps || []).filter((r) => r.s === 'yes').slice(0, 7);
     return `<div class="mn-top"><div><div class="eyebrow">🗓️ Next up</div><h3 class="mn-t fit">${esc(evName(e))}</h3><p class="mn-when">${esc(whenTxt(e.start))}</p></div><div class="mn-cd" role="timer" aria-live="off"><small>${e.start > now ? 'kick-off in' : 'under way'}</small><b class="num" id="mncd">${e.start > now ? left(e.start) : 'LIVE'}</b></div></div>
-<div class="mn-who"><div class="mn-av">${who.map((r) => r.a ? `<img${r.id ? ` data-uid="${esc(r.id)}"` : ''} src="${esc(r.a)}" alt="" title="${esc(r.n || '')}">` : `<span title="${esc(r.n || '')}">${esc((r.n || '?')[0])}</span>`).join('')}</div><span><b class="num">${yes}</b> in${mb ? ` · <b class="num">${mb}</b> maybe` : ''}${(e.plays || []).length ? ` · <a class="tp-pill" href="#mn-plays">📋 ${e.plays.length} play${e.plays.length === 1 ? '' : 's'}</a>` : ''}</span></div>
+${checkinHtml(e)}<div class="mn-who"><div class="mn-av">${who.map((r) => r.a ? `<img${r.id ? ` data-uid="${esc(r.id)}"` : ''} src="${esc(r.a)}" alt="" title="${esc(r.n || '')}">` : `<span title="${esc(r.n || '')}">${esc((r.n || '?')[0])}</span>`).join('')}</div><span><b class="num">${yes}</b> in${mb ? ` · <b class="num">${mb}</b> maybe` : ''}${(e.plays || []).length ? ` · <a class="tp-pill" href="#mn-plays">📋 ${e.plays.length} play${e.plays.length === 1 ? '' : 's'}</a>` : ''}</span></div>
 ${switchHtml(e, cur)}${prefHtml(e, cur)}<p class="muted small mn-msg" id="mnmsg">${cur ? 'Saved. Tap your answer again to clear it.' : 'Tap one. You can change it any time before kick-off.'}</p>
 ${list.length > 1 ? `<div class="mn-more"><div class="tiny muted">ALSO COMING UP</div>${list.slice(1).map((x) => `<div class="mn-row"><span><b>${esc(evName(x))}</b><small class="muted"> ${esc(new Date(x.start).toLocaleString(undefined, { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }))}</small></span><button type="button" class="mn-cyc s-${mine(x) || 'none'}" data-evc="${x.id}" aria-label="${esc(evName(x))}: ${mine(x) || 'not answered'}. Tap to change">${{ yes: '✅', maybe: '❔', no: '❌' }[mine(x)] || '＋'}</button></div>`).join('')}</div>` : ''}`;
   };
-  const drawHero = () => { hero.innerHTML = heroHtml(); clearInterval(tick); const c = $('#mncd'); const e = (EV || []).find((x) => x.status === 'scheduled' && x.end > Date.now()); if (c && e && e.start > Date.now()) tick = setInterval(() => { if (!c.isConnected) return clearInterval(tick); c.textContent = e.start > Date.now() ? left(e.start) : 'LIVE'; }, 1000); };
+  const nextUp = () => (EV || []).find((x) => x.status === 'scheduled' && x.end > Date.now());
+  const drawHero = () => {
+    hero.innerHTML = heroHtml(); clearInterval(tick); clearTimeout(poll);
+    const lu = $('.mn-lu', hero); if (lu) lu.addEventListener('toggle', () => { luOpen = lu.open; });
+    const e = nextUp(); if (!e) return;
+    const c = $('#mncd'), cd = $('[data-cd]', hero);
+    if (c && e.start > Date.now()) tick = setInterval(() => { if (!c.isConnected) return clearInterval(tick); c.textContent = e.start > Date.now() ? left(e.start) : 'LIVE'; if (cd) cd.textContent = left(+cd.dataset.cd); }, 1000);
+    plan();
+  };
+  const plan = () => {
+    clearTimeout(poll); const e = nextUp(), c = e?.checkin; if (!live || !CAN || !c) return;
+    const now = Date.now(), turn = [c.opensAt, c.closesAt, e.start, e.end].find((t) => t > now);
+    const every = now > e.start + 120e3 ? Infinity : now > c.opensAt || c.phase === 'checkin' ? 30e3 : e.start - now < 6 * 3600e3 ? 300e3 : Infinity;
+    const wait = Math.min(every, turn ? turn - now + 1500 : Infinity);
+    if (wait < 86400e3) poll = setTimeout(refresh, wait);
+  };
+  const take = (L) => { EV = L.events || EV || []; CAN = !!L.matchNight; };
+  const refresh = async () => {
+    clearTimeout(poll); if (d.hidden) return;
+    if (busy) { poll = setTimeout(refresh, 5e3); return; }
+    const was = JSON.stringify(EV);
+    try { const L = await A.call('/api/events'); if (busy) return refresh(); take(L); if (JSON.stringify(EV) !== was) return drawHero(); } catch {}
+    plan();
+  };
+  const checkin = async (btn, id, on) => {
+    if (busy) return; busy = true; btn.disabled = true;
+    const job = () => post('/api/events/checkin', { id, on });
+    try { take(await (M?.submit ? M.submit(btn, job, { burst: on }) : job())); toast(on ? "You're checked in. The managers can see it." : 'Check-in undone. Tell a manager if you cannot play.'); busy = false; drawHero(); $('#mnci')?.focus({ preventScroll: true }); }
+    catch (err) { busy = false; btn.disabled = false; toast(err?.status ? err.message : 'Could not reach the club server. Try again.', 'err'); if (err?.status) refresh(); }
+  };
   const rsvp = async (btn, id, v) => {
     const e = EV.find((x) => x.id === id); const cur = mine(e); btn.disabled = true;
     const job = () => post('/api/events/rsvp', { id, status: cur === v ? 'clear' : v });
-    try { const L = await (M?.submit ? M.submit(btn, job) : job()); EV = L.events || EV; toast(cur === v ? 'Answer cleared' : 'Saved. The managers can see your answer.'); drawHero(); }
+    try { const L = await (M?.submit ? M.submit(btn, job) : job()); take(L); toast(cur === v ? 'Answer cleared' : 'Saved. The managers can see your answer.'); drawHero(); }
     catch { btn.disabled = false; toast('Could not save that. Try again.', 'err'); }
   };
+  if (live) d.addEventListener('visibilitychange', () => { if (!d.hidden && EV) refresh(); });
   hero.addEventListener('click', (ev) => {
+    const ci = ev.target.closest('[data-ci]'); if (ci && live) return checkin(ci, +ci.dataset.ci, ci.dataset.on === '1');
     const b = ev.target.closest('[data-ev]'); if (b && live) return rsvp(b, +b.dataset.ev, b.dataset.v);
     const pb = ev.target.closest('[data-pref]'); if (pb && live) { const e = EV.find((x) => x.id === +pb.dataset.evp), has = prefOf(e), v = pb.dataset.pref; const next = has.includes(v) ? has.filter((x) => x !== v) : [...has, v].slice(-2); pb.disabled = true;
-      return post('/api/events/rsvp', { id: e.id, pref: next }).then((L) => { EV = L.events || EV; drawHero(); }).catch(() => { pb.disabled = false; toast('Could not save that. Try again.', 'err'); }); }
+      return post('/api/events/rsvp', { id: e.id, pref: next }).then((L) => { take(L); drawHero(); }).catch(() => { pb.disabled = false; toast('Could not save that. Try again.', 'err'); }); }
     const c = ev.target.closest('[data-evc]'); if (c && live) { const e = EV.find((x) => x.id === +c.dataset.evc), cur = mine(e), nx = { '': 'yes', yes: 'maybe', maybe: 'no', no: 'clear' }[cur] || 'yes'; c.disabled = true;
-      post('/api/events/rsvp', { id: e.id, status: nx }).then((L) => { EV = L.events || EV; drawHero(); }).catch(() => { c.disabled = false; toast('Could not save that. Try again.', 'err'); }); }
+      post('/api/events/rsvp', { id: e.id, status: nx }).then((L) => { take(L); drawHero(); }).catch(() => { c.disabled = false; toast('Could not save that. Try again.', 'err'); }); }
   });
 
   // ---------- week strip ----------
@@ -123,7 +181,7 @@ ${mineL.length ? `<p class="tiny muted" style="margin-top:12px">YOUR RECENT RESU
     hero.insertAdjacentHTML('afterbegin', '<span class="pill s mn-sample">SAMPLE</span>'); return;
   }
   skel(hero, 3);
-  const loadHero = () => A.call('/api/events').then((L) => { EV = L.events || []; drawHero(); }).catch(() => fail(hero, 'match nights', loadHero));
+  const loadHero = () => A.call('/api/events').then((L) => { take(L); drawHero(); }).catch(() => fail(hero, 'match nights', loadHero));
   loadHero();
   run(mount.week, 'availability', () => A.call('/api/availability'), (r) => { AV = r; mount.week.innerHTML = weekHtml(); });
   run(mount.motm, 'the vote', () => A.call('/api/vote'), (r) => { VT = r; mount.motm.innerHTML = motmHtml(); });
