@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-27T23:10:53.186Z",
+ "fetchedAt": "2026-12-27T23:21:00.418Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1891,7 +1891,7 @@
   {
    "name": "kingmitch93",
    "proPos": "14",
-   "gamesPlayed": "281",
+   "gamesPlayed": "282",
    "goals": "46",
    "assists": "113",
    "manOfTheMatch": "36",
@@ -1902,7 +1902,7 @@
   {
    "name": "rza-94",
    "proPos": "5",
-   "gamesPlayed": "1160",
+   "gamesPlayed": "1161",
    "goals": "531",
    "assists": "635",
    "manOfTheMatch": "187",
@@ -1957,7 +1957,7 @@
   {
    "name": "Bantu Vikng",
    "proPos": "5",
-   "gamesPlayed": "80",
+   "gamesPlayed": "81",
    "goals": "3",
    "assists": "3",
    "manOfTheMatch": "1",
@@ -1979,10 +1979,10 @@
   {
    "name": "MV33xChris",
    "proPos": "25",
-   "gamesPlayed": "396",
-   "goals": "317",
-   "assists": "207",
-   "manOfTheMatch": "68",
+   "gamesPlayed": "397",
+   "goals": "318",
+   "assists": "208",
+   "manOfTheMatch": "69",
    "ratingAve": "7.7",
    "prevGoals": "1",
    "favoritePosition": "forward"
@@ -2001,7 +2001,7 @@
   {
    "name": "Th3BadGones_USC_",
    "proPos": "0",
-   "gamesPlayed": "296",
+   "gamesPlayed": "297",
    "goals": "86",
    "assists": "65",
    "manOfTheMatch": "32",
@@ -2100,7 +2100,7 @@
   {
    "name": "KOEN WIE",
    "proPos": "14",
-   "gamesPlayed": "204",
+   "gamesPlayed": "205",
    "goals": "16",
    "assists": "14",
    "manOfTheMatch": "5",
@@ -2331,7 +2331,7 @@
   {
    "name": "YUN-_-817",
    "proPos": "25",
-   "gamesPlayed": "372",
+   "gamesPlayed": "373",
    "goals": "105",
    "assists": "124",
    "manOfTheMatch": "55",
@@ -2419,12 +2419,12 @@
   {
    "name": "Morpho Vs All",
    "proPos": "25",
-   "gamesPlayed": "527",
-   "goals": "269",
+   "gamesPlayed": "528",
+   "goals": "270",
    "assists": "241",
    "manOfTheMatch": "65",
    "ratingAve": "7.5",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-27T23:10:53.186Z"
+  "fetchedAt": "2026-12-27T23:21:00.418Z"
  }
 }
