@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-27T22:40:45.481Z",
+ "fetchedAt": "2026-12-27T22:50:44.795Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1171,9 +1171,9 @@
   {
    "name": "kingmitch93",
    "proPos": "14",
-   "gamesPlayed": "279",
+   "gamesPlayed": "280",
    "goals": "46",
-   "assists": "109",
+   "assists": "111",
    "manOfTheMatch": "36",
    "ratingAve": "7.8",
    "prevGoals": "0",
@@ -1204,10 +1204,10 @@
   {
    "name": "MV33xChris",
    "proPos": "25",
-   "gamesPlayed": "394",
-   "goals": "312",
+   "gamesPlayed": "395",
+   "goals": "316",
    "assists": "205",
-   "manOfTheMatch": "66",
+   "manOfTheMatch": "67",
    "ratingAve": "7.7",
    "prevGoals": "4",
    "favoritePosition": "forward"
@@ -1215,12 +1215,12 @@
   {
    "name": "ed44ed",
    "proPos": "25",
-   "gamesPlayed": "270",
+   "gamesPlayed": "271",
    "goals": "325",
    "assists": "185",
    "manOfTheMatch": "55",
    "ratingAve": "7.8",
-   "prevGoals": "2",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -1325,9 +1325,9 @@
   {
    "name": "HristoNL",
    "proPos": "5",
-   "gamesPlayed": "409",
+   "gamesPlayed": "410",
    "goals": "217",
-   "assists": "328",
+   "assists": "329",
    "manOfTheMatch": "14",
    "ratingAve": "7.2",
    "prevGoals": "0",
@@ -1336,7 +1336,7 @@
   {
    "name": "schivera",
    "proPos": "5",
-   "gamesPlayed": "345",
+   "gamesPlayed": "346",
    "goals": "86",
    "assists": "67",
    "manOfTheMatch": "31",
@@ -1380,7 +1380,7 @@
   {
    "name": "ManiManolo88",
    "proPos": "14",
-   "gamesPlayed": "101",
+   "gamesPlayed": "102",
    "goals": "8",
    "assists": "9",
    "manOfTheMatch": "7",
@@ -1402,7 +1402,7 @@
   {
    "name": "YUN-_-817",
    "proPos": "25",
-   "gamesPlayed": "370",
+   "gamesPlayed": "371",
    "goals": "105",
    "assists": "124",
    "manOfTheMatch": "55",
@@ -1517,6 +1517,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-27T22:40:45.481Z"
+  "fetchedAt": "2026-12-27T22:50:44.795Z"
  }
 }
