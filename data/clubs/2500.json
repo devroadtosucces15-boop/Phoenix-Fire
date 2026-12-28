@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-28T14:00:43.162Z",
+ "fetchedAt": "2026-12-28T14:10:47.297Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -2105,11 +2105,11 @@
   {
    "name": "Strohkopf1903",
    "proPos": "0",
-   "gamesPlayed": "45",
+   "gamesPlayed": "46",
    "goals": "3",
    "assists": "0",
    "manOfTheMatch": "1",
-   "ratingAve": "5.8",
+   "ratingAve": "5.9",
    "prevGoals": "0",
    "favoritePosition": "goalkeeper"
   },
@@ -2363,6 +2363,6 @@
   "promotions": 4,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-28T14:00:43.162Z"
+  "fetchedAt": "2026-12-28T14:10:47.297Z"
  }
 }
