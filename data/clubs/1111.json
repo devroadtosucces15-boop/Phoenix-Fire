@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-28T02:50:49.118Z",
+ "fetchedAt": "2026-12-28T03:00:48.008Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1890,14 +1890,14 @@
  "career": [
   {
    "name": "kingmitch93",
-   "proPos": "14",
-   "gamesPlayed": "289",
+   "proPos": "5",
+   "gamesPlayed": "290",
    "goals": "46",
    "assists": "116",
-   "manOfTheMatch": "36",
+   "manOfTheMatch": "37",
    "ratingAve": "7.8",
    "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "defender"
   },
   {
    "name": "rza-94",
@@ -1924,7 +1924,7 @@
   {
    "name": "NTRS-Y",
    "proPos": "25",
-   "gamesPlayed": "60",
+   "gamesPlayed": "61",
    "goals": "38",
    "assists": "24",
    "manOfTheMatch": "7",
@@ -2067,9 +2067,9 @@
   {
    "name": "Dimantu_",
    "proPos": "25",
-   "gamesPlayed": "311",
-   "goals": "178",
-   "assists": "143",
+   "gamesPlayed": "312",
+   "goals": "179",
+   "assists": "144",
    "manOfTheMatch": "52",
    "ratingAve": "7.6",
    "prevGoals": "1",
@@ -2099,14 +2099,14 @@
   },
   {
    "name": "KOEN WIE",
-   "proPos": "5",
-   "gamesPlayed": "212",
+   "proPos": "14",
+   "gamesPlayed": "213",
    "goals": "16",
    "assists": "14",
    "manOfTheMatch": "5",
    "ratingAve": "7.1",
    "prevGoals": "0",
-   "favoritePosition": "defender"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "zZ_zid",
@@ -2265,9 +2265,9 @@
   {
    "name": "GUYR-1999",
    "proPos": "25",
-   "gamesPlayed": "84",
+   "gamesPlayed": "85",
    "goals": "13",
-   "assists": "12",
+   "assists": "13",
    "manOfTheMatch": "6",
    "ratingAve": "7.8",
    "prevGoals": "0",
@@ -2331,7 +2331,7 @@
   {
    "name": "YUN-_-817",
    "proPos": "14",
-   "gamesPlayed": "380",
+   "gamesPlayed": "381",
    "goals": "108",
    "assists": "127",
    "manOfTheMatch": "57",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-28T02:50:49.118Z"
+  "fetchedAt": "2026-12-28T03:00:48.008Z"
  }
 }
