@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-28T16:20:43.838Z",
+ "fetchedAt": "2026-12-28T16:30:47.633Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1665,42 +1665,6 @@
    "prevGoals10": "0"
   },
   {
-   "name": "BIICHOT-A",
-   "gamesPlayed": "0",
-   "favoritePosition": "",
-   "winRate": "0",
-   "goals": "0",
-   "assists": "0",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "0",
-   "passesMade": "0",
-   "passSuccessRate": "0",
-   "ratingAve": "0.0",
-   "tacklesMade": "0",
-   "tackleSuccessRate": "0",
-   "proName": "",
-   "proPos": "",
-   "proStyle": "",
-   "proHeight": "",
-   "proNationality": "",
-   "proOverall": "0",
-   "proOverallStr": "",
-   "manOfTheMatch": "0",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0"
-  },
-  {
    "name": "Axhelousz",
    "gamesPlayed": "0",
    "favoritePosition": "",
@@ -1901,14 +1865,14 @@
   },
   {
    "name": "rza-94",
-   "proPos": "25",
-   "gamesPlayed": "1173",
+   "proPos": "5",
+   "gamesPlayed": "1174",
    "goals": "534",
    "assists": "637",
    "manOfTheMatch": "188",
    "ratingAve": "7.9",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "defender"
   },
   {
    "name": "OH-912",
@@ -1968,12 +1932,12 @@
   {
    "name": "zouz94230",
    "proPos": "5",
-   "gamesPlayed": "411",
+   "gamesPlayed": "412",
    "goals": "272",
    "assists": "189",
    "manOfTheMatch": "61",
    "ratingAve": "7.6",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "defender"
   },
   {
@@ -2111,7 +2075,7 @@
   {
    "name": "zZ_zid",
    "proPos": "14",
-   "gamesPlayed": "460",
+   "gamesPlayed": "461",
    "goals": "434",
    "assists": "452",
    "manOfTheMatch": "62",
@@ -2155,12 +2119,12 @@
   {
    "name": "MejMech",
    "proPos": "14",
-   "gamesPlayed": "1166",
+   "gamesPlayed": "1167",
    "goals": "938",
    "assists": "1001",
    "manOfTheMatch": "196",
    "ratingAve": "7.3",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
@@ -2351,17 +2315,6 @@
    "favoritePosition": "goalkeeper"
   },
   {
-   "name": "BIICHOT-A",
-   "proPos": "25",
-   "gamesPlayed": "213",
-   "goals": "331",
-   "assists": "159",
-   "manOfTheMatch": "47",
-   "ratingAve": "8.0",
-   "prevGoals": "2",
-   "favoritePosition": "forward"
-  },
-  {
    "name": "Superdaddysi",
    "proPos": "5",
    "gamesPlayed": "94",
@@ -2457,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-28T16:20:43.838Z"
+  "fetchedAt": "2026-12-28T16:30:47.633Z"
  }
 }

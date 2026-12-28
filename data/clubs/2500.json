@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-28T16:20:43.838Z",
+ "fetchedAt": "2026-12-28T16:30:47.633Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1871,10 +1871,10 @@
   {
    "name": "Pgaazus",
    "proPos": "14",
-   "gamesPlayed": "952",
+   "gamesPlayed": "953",
    "goals": "441",
-   "assists": "379",
-   "manOfTheMatch": "200",
+   "assists": "380",
+   "manOfTheMatch": "201",
    "ratingAve": "8.0",
    "prevGoals": "0",
    "favoritePosition": "midfielder"
@@ -2069,12 +2069,12 @@
   {
    "name": "D__Zoff",
    "proPos": "25",
-   "gamesPlayed": "637",
-   "goals": "193",
-   "assists": "129",
+   "gamesPlayed": "638",
+   "goals": "195",
+   "assists": "130",
    "manOfTheMatch": "39",
    "ratingAve": "6.8",
-   "prevGoals": "1",
+   "prevGoals": "2",
    "favoritePosition": "forward"
   },
   {
@@ -2234,12 +2234,12 @@
   {
    "name": "lI__B4NANA__Il",
    "proPos": "25",
-   "gamesPlayed": "193",
-   "goals": "131",
+   "gamesPlayed": "194",
+   "goals": "132",
    "assists": "88",
    "manOfTheMatch": "24",
    "ratingAve": "6.9",
-   "prevGoals": "2",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2316,6 +2316,6 @@
   "promotions": 4,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-28T16:20:43.838Z"
+  "fetchedAt": "2026-12-28T16:30:47.633Z"
  }
 }
