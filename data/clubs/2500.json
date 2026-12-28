@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-28T18:01:08.680Z",
+ "fetchedAt": "2026-12-28T18:10:48.958Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -2047,12 +2047,12 @@
   {
    "name": "Voro2rt",
    "proPos": "25",
-   "gamesPlayed": "451",
-   "goals": "624",
-   "assists": "236",
-   "manOfTheMatch": "125",
+   "gamesPlayed": "452",
+   "goals": "626",
+   "assists": "238",
+   "manOfTheMatch": "126",
    "ratingAve": "8.0",
-   "prevGoals": "1",
+   "prevGoals": "2",
    "favoritePosition": "forward"
   },
   {
@@ -2316,6 +2316,6 @@
   "promotions": 4,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-28T18:01:08.680Z"
+  "fetchedAt": "2026-12-28T18:10:48.958Z"
  }
 }
