@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-28T16:40:45.665Z",
+ "fetchedAt": "2026-12-28T16:50:55.902Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1865,14 +1865,14 @@
   },
   {
    "name": "rza-94",
-   "proPos": "5",
-   "gamesPlayed": "1174",
+   "proPos": "14",
+   "gamesPlayed": "1175",
    "goals": "534",
    "assists": "637",
    "manOfTheMatch": "188",
    "ratingAve": "7.9",
    "prevGoals": "0",
-   "favoritePosition": "defender"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "OH-912",
@@ -1910,12 +1910,12 @@
   {
    "name": "MB_North",
    "proPos": "25",
-   "gamesPlayed": "504",
+   "gamesPlayed": "505",
    "goals": "261",
-   "assists": "282",
+   "assists": "283",
    "manOfTheMatch": "53",
    "ratingAve": "7.1",
-   "prevGoals": "3",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -1932,9 +1932,9 @@
   {
    "name": "zouz94230",
    "proPos": "5",
-   "gamesPlayed": "412",
+   "gamesPlayed": "413",
    "goals": "272",
-   "assists": "189",
+   "assists": "190",
    "manOfTheMatch": "61",
    "ratingAve": "7.6",
    "prevGoals": "0",
@@ -2074,14 +2074,14 @@
   },
   {
    "name": "zZ_zid",
-   "proPos": "14",
-   "gamesPlayed": "461",
-   "goals": "434",
+   "proPos": "5",
+   "gamesPlayed": "462",
+   "goals": "436",
    "assists": "452",
    "manOfTheMatch": "62",
    "ratingAve": "7.3",
-   "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "prevGoals": "2",
+   "favoritePosition": "defender"
   },
   {
    "name": "I-RJM-96-",
@@ -2118,14 +2118,14 @@
   },
   {
    "name": "MejMech",
-   "proPos": "14",
-   "gamesPlayed": "1167",
+   "proPos": "0",
+   "gamesPlayed": "1168",
    "goals": "938",
    "assists": "1001",
    "manOfTheMatch": "196",
    "ratingAve": "7.3",
    "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "goalkeeper"
   },
   {
    "name": "L o l i yey",
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-28T16:40:45.665Z"
+  "fetchedAt": "2026-12-28T16:50:55.902Z"
  }
 }
