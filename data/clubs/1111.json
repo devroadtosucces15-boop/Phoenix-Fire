@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-28T02:20:46.716Z",
+ "fetchedAt": "2026-12-28T02:30:42.870Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1891,7 +1891,7 @@
   {
    "name": "kingmitch93",
    "proPos": "14",
-   "gamesPlayed": "288",
+   "gamesPlayed": "289",
    "goals": "46",
    "assists": "116",
    "manOfTheMatch": "36",
@@ -1902,12 +1902,12 @@
   {
    "name": "rza-94",
    "proPos": "5",
-   "gamesPlayed": "1167",
+   "gamesPlayed": "1168",
    "goals": "533",
    "assists": "635",
    "manOfTheMatch": "188",
    "ratingAve": "7.9",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "defender"
   },
   {
@@ -1924,7 +1924,7 @@
   {
    "name": "NTRS-Y",
    "proPos": "25",
-   "gamesPlayed": "59",
+   "gamesPlayed": "60",
    "goals": "38",
    "assists": "24",
    "manOfTheMatch": "7",
@@ -2067,10 +2067,10 @@
   {
    "name": "Dimantu_",
    "proPos": "25",
-   "gamesPlayed": "310",
-   "goals": "177",
+   "gamesPlayed": "311",
+   "goals": "178",
    "assists": "143",
-   "manOfTheMatch": "51",
+   "manOfTheMatch": "52",
    "ratingAve": "7.6",
    "prevGoals": "1",
    "favoritePosition": "forward"
@@ -2100,7 +2100,7 @@
   {
    "name": "KOEN WIE",
    "proPos": "5",
-   "gamesPlayed": "211",
+   "gamesPlayed": "212",
    "goals": "16",
    "assists": "14",
    "manOfTheMatch": "5",
@@ -2265,12 +2265,12 @@
   {
    "name": "GUYR-1999",
    "proPos": "25",
-   "gamesPlayed": "83",
+   "gamesPlayed": "84",
    "goals": "13",
-   "assists": "11",
+   "assists": "12",
    "manOfTheMatch": "6",
    "ratingAve": "7.8",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -2331,9 +2331,9 @@
   {
    "name": "YUN-_-817",
    "proPos": "14",
-   "gamesPlayed": "379",
+   "gamesPlayed": "380",
    "goals": "108",
-   "assists": "126",
+   "assists": "127",
    "manOfTheMatch": "57",
    "ratingAve": "7.9",
    "prevGoals": "0",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-28T02:20:46.716Z"
+  "fetchedAt": "2026-12-28T02:30:42.870Z"
  }
 }

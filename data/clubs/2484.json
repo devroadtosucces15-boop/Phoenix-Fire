@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-28T02:20:46.716Z",
+ "fetchedAt": "2026-12-28T02:30:42.870Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1171,7 +1171,7 @@
   {
    "name": "kingmitch93",
    "proPos": "14",
-   "gamesPlayed": "288",
+   "gamesPlayed": "289",
    "goals": "46",
    "assists": "116",
    "manOfTheMatch": "36",
@@ -1193,7 +1193,7 @@
   {
    "name": "NTRS-Y",
    "proPos": "25",
-   "gamesPlayed": "59",
+   "gamesPlayed": "60",
    "goals": "38",
    "assists": "24",
    "manOfTheMatch": "7",
@@ -1226,10 +1226,10 @@
   {
    "name": "Dimantu_",
    "proPos": "25",
-   "gamesPlayed": "310",
-   "goals": "177",
+   "gamesPlayed": "311",
+   "goals": "178",
    "assists": "143",
-   "manOfTheMatch": "51",
+   "manOfTheMatch": "52",
    "ratingAve": "7.6",
    "prevGoals": "1",
    "favoritePosition": "forward"
@@ -1248,12 +1248,12 @@
   {
    "name": "itsjay030",
    "proPos": "25",
-   "gamesPlayed": "45",
-   "goals": "12",
+   "gamesPlayed": "46",
+   "goals": "13",
    "assists": "6",
    "manOfTheMatch": "1",
    "ratingAve": "7.4",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -1402,9 +1402,9 @@
   {
    "name": "YUN-_-817",
    "proPos": "14",
-   "gamesPlayed": "379",
+   "gamesPlayed": "380",
    "goals": "108",
-   "assists": "126",
+   "assists": "127",
    "manOfTheMatch": "57",
    "ratingAve": "7.9",
    "prevGoals": "0",
@@ -1517,6 +1517,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-28T02:20:46.716Z"
+  "fetchedAt": "2026-12-28T02:30:42.870Z"
  }
 }
