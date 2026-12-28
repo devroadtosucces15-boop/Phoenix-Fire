@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-28T01:40:45.512Z",
+ "fetchedAt": "2026-12-28T01:50:52.858Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1891,7 +1891,7 @@
   {
    "name": "kingmitch93",
    "proPos": "14",
-   "gamesPlayed": "286",
+   "gamesPlayed": "287",
    "goals": "46",
    "assists": "116",
    "manOfTheMatch": "36",
@@ -1902,10 +1902,10 @@
   {
    "name": "rza-94",
    "proPos": "5",
-   "gamesPlayed": "1165",
+   "gamesPlayed": "1166",
    "goals": "532",
    "assists": "635",
-   "manOfTheMatch": "187",
+   "manOfTheMatch": "188",
    "ratingAve": "7.9",
    "prevGoals": "0",
    "favoritePosition": "defender"
@@ -1923,14 +1923,14 @@
   },
   {
    "name": "NTRS-Y",
-   "proPos": "25",
-   "gamesPlayed": "57",
+   "proPos": "14",
+   "gamesPlayed": "58",
    "goals": "38",
    "assists": "24",
    "manOfTheMatch": "7",
    "ratingAve": "7.6",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "GOODIEx10",
@@ -2067,12 +2067,12 @@
   {
    "name": "Dimantu_",
    "proPos": "25",
-   "gamesPlayed": "308",
+   "gamesPlayed": "309",
    "goals": "176",
    "assists": "142",
    "manOfTheMatch": "50",
    "ratingAve": "7.6",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -2100,7 +2100,7 @@
   {
    "name": "KOEN WIE",
    "proPos": "5",
-   "gamesPlayed": "209",
+   "gamesPlayed": "210",
    "goals": "16",
    "assists": "14",
    "manOfTheMatch": "5",
@@ -2243,7 +2243,7 @@
   {
    "name": "khytEN_Prodige",
    "proPos": "25",
-   "gamesPlayed": "137",
+   "gamesPlayed": "138",
    "goals": "50",
    "assists": "60",
    "manOfTheMatch": "9",
@@ -2331,12 +2331,12 @@
   {
    "name": "YUN-_-817",
    "proPos": "25",
-   "gamesPlayed": "377",
+   "gamesPlayed": "378",
    "goals": "108",
    "assists": "125",
    "manOfTheMatch": "57",
    "ratingAve": "7.9",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-28T01:40:45.512Z"
+  "fetchedAt": "2026-12-28T01:50:52.858Z"
  }
 }
