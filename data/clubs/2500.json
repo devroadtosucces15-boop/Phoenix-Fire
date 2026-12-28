@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-28T20:50:43.050Z",
+ "fetchedAt": "2026-12-28T21:00:44.643Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -2003,11 +2003,11 @@
   {
    "name": "YAMI-_-77",
    "proPos": "14",
-   "gamesPlayed": "427",
+   "gamesPlayed": "428",
    "goals": "184",
    "assists": "114",
    "manOfTheMatch": "52",
-   "ratingAve": "7.6",
+   "ratingAve": "7.7",
    "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
@@ -2047,12 +2047,12 @@
   {
    "name": "Voro2rt",
    "proPos": "25",
-   "gamesPlayed": "459",
+   "gamesPlayed": "460",
    "goals": "634",
    "assists": "239",
    "manOfTheMatch": "127",
    "ratingAve": "8.0",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -2316,6 +2316,6 @@
   "promotions": 4,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-28T20:50:43.050Z"
+  "fetchedAt": "2026-12-28T21:00:44.643Z"
  }
 }
