@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-28T20:21:02.107Z",
+ "fetchedAt": "2026-12-28T20:30:45.492Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -223,42 +223,6 @@
    "prevGoals9": "1",
    "prevGoals10": "1",
    "favoritePosition": "forward"
-  },
-  {
-   "name": "Th3BadGones_USC_",
-   "gamesPlayed": "13",
-   "winRate": "61",
-   "goals": "0",
-   "assists": "0",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "4",
-   "shotSuccessRate": "0",
-   "passesMade": "42",
-   "passSuccessRate": "79",
-   "ratingAve": "6.4",
-   "tacklesMade": "0",
-   "tackleSuccessRate": "0",
-   "proName": "T. Toxic JR",
-   "proPos": "0",
-   "proStyle": "0",
-   "proHeight": "197",
-   "proNationality": "0",
-   "proOverall": "95",
-   "proOverallStr": "95",
-   "manOfTheMatch": "0",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "goalkeeper"
   },
   {
    "name": "Pgaazus",
@@ -1775,7 +1739,7 @@
  ],
  "positionCount": {
   "midfielder": 6,
-  "goalkeeper": 6,
+  "goalkeeper": 5,
   "forward": 11,
   "defender": 6
  },
@@ -1858,17 +1822,6 @@
    "favoritePosition": "forward"
   },
   {
-   "name": "Th3BadGones_USC_",
-   "proPos": "0",
-   "gamesPlayed": "301",
-   "goals": "86",
-   "assists": "65",
-   "manOfTheMatch": "32",
-   "ratingAve": "7.5",
-   "prevGoals": "0",
-   "favoritePosition": "goalkeeper"
-  },
-  {
    "name": "Pgaazus",
    "proPos": "5",
    "gamesPlayed": "956",
@@ -1881,14 +1834,14 @@
   },
   {
    "name": "O Jokerz Ace O",
-   "proPos": "14",
-   "gamesPlayed": "439",
-   "goals": "132",
+   "proPos": "25",
+   "gamesPlayed": "440",
+   "goals": "133",
    "assists": "189",
    "manOfTheMatch": "53",
    "ratingAve": "7.5",
    "prevGoals": "1",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "forward"
   },
   {
    "name": "ed44ed",
@@ -2316,6 +2269,6 @@
   "promotions": 4,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-28T20:21:02.107Z"
+  "fetchedAt": "2026-12-28T20:30:45.492Z"
  }
 }
