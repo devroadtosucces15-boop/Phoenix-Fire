@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-28T13:50:44.410Z",
+ "fetchedAt": "2026-12-28T14:00:43.162Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -114,42 +114,6 @@
    "prevGoals8": "1",
    "prevGoals9": "0",
    "prevGoals10": "1",
-   "favoritePosition": "defender"
-  },
-  {
-   "name": "rza-94",
-   "gamesPlayed": "16",
-   "winRate": "62",
-   "goals": "4",
-   "assists": "0",
-   "cleanSheetsDef": "6",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "44",
-   "passesMade": "146",
-   "passSuccessRate": "81",
-   "ratingAve": "8.0",
-   "tacklesMade": "13",
-   "tackleSuccessRate": "56",
-   "proName": "J. Misugi",
-   "proPos": "5",
-   "proStyle": "0",
-   "proHeight": "192",
-   "proNationality": "163",
-   "proOverall": "89",
-   "proOverallStr": "89",
-   "manOfTheMatch": "2",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "1",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "1",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
    "favoritePosition": "defender"
   },
   {
@@ -1849,7 +1813,7 @@
   "midfielder": 6,
   "goalkeeper": 7,
   "forward": 11,
-  "defender": 7
+  "defender": 6
  },
  "career": [
   {
@@ -1873,17 +1837,6 @@
    "ratingAve": "8.2",
    "prevGoals": "4",
    "favoritePosition": "forward"
-  },
-  {
-   "name": "rza-94",
-   "proPos": "5",
-   "gamesPlayed": "1168",
-   "goals": "533",
-   "assists": "635",
-   "manOfTheMatch": "188",
-   "ratingAve": "7.9",
-   "prevGoals": "0",
-   "favoritePosition": "defender"
   },
   {
    "name": "FREDDYshifterPRO",
@@ -2163,7 +2116,7 @@
   {
    "name": "D__Zoff",
    "proPos": "0",
-   "gamesPlayed": "630",
+   "gamesPlayed": "631",
    "goals": "191",
    "assists": "125",
    "manOfTheMatch": "38",
@@ -2328,12 +2281,12 @@
   {
    "name": "lI__B4NANA__Il",
    "proPos": "25",
-   "gamesPlayed": "186",
-   "goals": "114",
-   "assists": "85",
-   "manOfTheMatch": "20",
+   "gamesPlayed": "187",
+   "goals": "118",
+   "assists": "86",
+   "manOfTheMatch": "21",
    "ratingAve": "6.8",
-   "prevGoals": "3",
+   "prevGoals": "4",
    "favoritePosition": "forward"
   },
   {
@@ -2410,6 +2363,6 @@
   "promotions": 4,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-28T13:50:44.410Z"
+  "fetchedAt": "2026-12-28T14:00:43.162Z"
  }
 }
