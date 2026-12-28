@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-28T21:10:55.682Z",
+ "fetchedAt": "2026-12-28T21:21:03.228Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1860,12 +1860,12 @@
   {
    "name": "Pgaazus",
    "proPos": "25",
-   "gamesPlayed": "957",
+   "gamesPlayed": "958",
    "goals": "442",
    "assists": "380",
    "manOfTheMatch": "202",
    "ratingAve": "8.0",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -1937,9 +1937,9 @@
   {
    "name": "MattEchecs",
    "proPos": "25",
-   "gamesPlayed": "467",
-   "goals": "157",
-   "assists": "242",
+   "gamesPlayed": "468",
+   "goals": "158",
+   "assists": "245",
    "manOfTheMatch": "62",
    "ratingAve": "7.8",
    "prevGoals": "1",
@@ -2003,11 +2003,11 @@
   {
    "name": "YAMI-_-77",
    "proPos": "14",
-   "gamesPlayed": "428",
+   "gamesPlayed": "429",
    "goals": "184",
    "assists": "114",
    "manOfTheMatch": "52",
-   "ratingAve": "7.7",
+   "ratingAve": "7.6",
    "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
@@ -2316,6 +2316,6 @@
   "promotions": 4,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-28T21:10:55.682Z"
+  "fetchedAt": "2026-12-28T21:21:03.228Z"
  }
 }
