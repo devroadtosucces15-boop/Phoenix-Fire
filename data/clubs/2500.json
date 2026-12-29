@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-29T22:50:44.600Z",
+ "fetchedAt": "2026-12-29T23:00:48.368Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -225,42 +225,6 @@
    "favoritePosition": "defender"
   },
   {
-   "name": "MV33xChris",
-   "gamesPlayed": "79",
-   "winRate": "78",
-   "goals": "55",
-   "assists": "35",
-   "cleanSheetsDef": "5",
-   "cleanSheetsGK": "1",
-   "shotSuccessRate": "48",
-   "passesMade": "1024",
-   "passSuccessRate": "82",
-   "ratingAve": "7.4",
-   "tacklesMade": "69",
-   "tackleSuccessRate": "45",
-   "proName": "Raphinha",
-   "proPos": "25",
-   "proStyle": "0",
-   "proHeight": "182",
-   "proNationality": "54",
-   "proOverall": "88",
-   "proOverallStr": "88",
-   "manOfTheMatch": "14",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "2",
-   "prevGoals3": "1",
-   "prevGoals4": "1",
-   "prevGoals5": "1",
-   "prevGoals6": "0",
-   "prevGoals7": "9",
-   "prevGoals8": "6",
-   "prevGoals9": "2",
-   "prevGoals10": "3",
-   "favoritePosition": "forward"
-  },
-  {
    "name": "Pgaazus",
    "gamesPlayed": "14",
    "winRate": "71",
@@ -366,42 +330,6 @@
    "prevGoals8": "0",
    "prevGoals9": "0",
    "prevGoals10": "0",
-   "favoritePosition": "forward"
-  },
-  {
-   "name": "Dimantu_",
-   "gamesPlayed": "52",
-   "winRate": "78",
-   "goals": "25",
-   "assists": "22",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "25",
-   "passesMade": "1010",
-   "passSuccessRate": "88",
-   "ratingAve": "7.3",
-   "tacklesMade": "56",
-   "tackleSuccessRate": "22",
-   "proName": "Dimantu",
-   "proPos": "25",
-   "proStyle": "0",
-   "proHeight": "162",
-   "proNationality": "21",
-   "proOverall": "85",
-   "proOverallStr": "85",
-   "manOfTheMatch": "7",
-   "redCards": "0",
-   "prevGoals": "1",
-   "prevGoals1": "1",
-   "prevGoals2": "2",
-   "prevGoals3": "0",
-   "prevGoals4": "1",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "1",
-   "prevGoals8": "2",
-   "prevGoals9": "1",
-   "prevGoals10": "2",
    "favoritePosition": "forward"
   },
   {
@@ -547,42 +475,6 @@
    "prevGoals9": "0",
    "prevGoals10": "0",
    "favoritePosition": "forward"
-  },
-  {
-   "name": "Peru-Chocolate",
-   "gamesPlayed": "13",
-   "winRate": "76",
-   "goals": "0",
-   "assists": "0",
-   "cleanSheetsDef": "8",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "0",
-   "passesMade": "145",
-   "passSuccessRate": "86",
-   "ratingAve": "7.5",
-   "tacklesMade": "16",
-   "tackleSuccessRate": "32",
-   "proName": "sad rodeo",
-   "proPos": "5",
-   "proStyle": "0",
-   "proHeight": "196",
-   "proNationality": "59",
-   "proOverall": "88",
-   "proOverallStr": "88",
-   "manOfTheMatch": "2",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "defender"
   },
   {
    "name": "Voro2rt",
@@ -1848,8 +1740,8 @@
  "positionCount": {
   "midfielder": 5,
   "goalkeeper": 5,
-  "forward": 12,
-  "defender": 9
+  "forward": 10,
+  "defender": 8
  },
  "career": [
   {
@@ -1930,17 +1822,6 @@
    "favoritePosition": "defender"
   },
   {
-   "name": "MV33xChris",
-   "proPos": "25",
-   "gamesPlayed": "407",
-   "goals": "327",
-   "assists": "214",
-   "manOfTheMatch": "70",
-   "ratingAve": "7.7",
-   "prevGoals": "0",
-   "favoritePosition": "forward"
-  },
-  {
    "name": "Pgaazus",
    "proPos": "14",
    "gamesPlayed": "981",
@@ -1971,17 +1852,6 @@
    "manOfTheMatch": "55",
    "ratingAve": "7.8",
    "prevGoals": "3",
-   "favoritePosition": "forward"
-  },
-  {
-   "name": "Dimantu_",
-   "proPos": "25",
-   "gamesPlayed": "319",
-   "goals": "182",
-   "assists": "147",
-   "manOfTheMatch": "52",
-   "ratingAve": "7.6",
-   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2113,17 +1983,6 @@
    "assists": "75",
    "manOfTheMatch": "28",
    "ratingAve": "7.6",
-   "prevGoals": "0",
-   "favoritePosition": "defender"
-  },
-  {
-   "name": "Peru-Chocolate",
-   "proPos": "5",
-   "gamesPlayed": "310",
-   "goals": "39",
-   "assists": "32",
-   "manOfTheMatch": "54",
-   "ratingAve": "7.8",
    "prevGoals": "0",
    "favoritePosition": "defender"
   },
@@ -2410,6 +2269,6 @@
   "promotions": 5,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-29T22:50:44.600Z"
+  "fetchedAt": "2026-12-29T23:00:48.368Z"
  }
 }
