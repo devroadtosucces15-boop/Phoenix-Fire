@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-29T18:20:49.760Z",
+ "fetchedAt": "2026-12-29T18:30:41.921Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2042,12 +2042,12 @@
   {
    "name": "Cash711Money",
    "proPos": "5",
-   "gamesPlayed": "22",
-   "goals": "7",
-   "assists": "7",
+   "gamesPlayed": "25",
+   "goals": "9",
+   "assists": "8",
    "manOfTheMatch": "1",
-   "ratingAve": "7.0",
-   "prevGoals": "1",
+   "ratingAve": "6.9",
+   "prevGoals": "0",
    "favoritePosition": "defender"
   },
   {
@@ -2075,12 +2075,12 @@
   {
    "name": "zZ_zid",
    "proPos": "14",
-   "gamesPlayed": "469",
-   "goals": "442",
-   "assists": "458",
-   "manOfTheMatch": "66",
+   "gamesPlayed": "472",
+   "goals": "444",
+   "assists": "462",
+   "manOfTheMatch": "68",
    "ratingAve": "7.3",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "midfielder"
   },
   {
@@ -2196,12 +2196,12 @@
   {
    "name": "LaPassionnn",
    "proPos": "14",
-   "gamesPlayed": "37",
-   "goals": "33",
-   "assists": "25",
-   "manOfTheMatch": "12",
-   "ratingAve": "8.0",
-   "prevGoals": "2",
+   "gamesPlayed": "40",
+   "goals": "34",
+   "assists": "27",
+   "manOfTheMatch": "13",
+   "ratingAve": "7.9",
+   "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-29T18:20:49.760Z"
+  "fetchedAt": "2026-12-29T18:30:41.921Z"
  }
 }
