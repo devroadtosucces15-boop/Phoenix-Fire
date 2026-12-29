@@ -103,8 +103,7 @@
   });
 
   // ---------- account chip + dropdown ----------
-  const viewAs = () => { try { return localStorage.getItem('phoenix.viewas') || ''; } catch { return ''; } };
-  const setViewAs = (v) => { try { if (v) { localStorage.setItem('phoenix.viewas', v); localStorage.setItem('phoenix.viewas.t', String(Date.now())); } else { localStorage.removeItem('phoenix.viewas'); localStorage.removeItem('phoenix.viewas.t'); } } catch {} location.reload(); };
+  const viewAs = () => A?.viewAs || '', homeRole = () => (A?.role === 'manager' ? 'manager' : 'owner');
   const realOwner = () => !!(A && A.session && A.realAs === 'owner');
   const since = (t) => { const m = Math.max(1, Math.round((Date.now() - t) / 60e3)); return m < 60 ? `${m} min ago` : '1 h ago'; };
   const person = (u, sub) => `<li><span class="pav">${u.a ? `<img src="${esc(u.a)}" alt="" width="28" height="28" loading="lazy">` : esc((u.n || '?')[0].toUpperCase())}</span><span class="pn">${esc(u.n || 'Member')}</span><small>${esc(sub)}</small></li>`;
@@ -117,7 +116,7 @@ ${state.ok ? `<div class="ps"><h4>🟢 ${state.online} online now</h4>${on.lengt
 ${state.recent.length ? `<h4>🕐 Earlier this hour</h4><ul class="pl">${state.recent.slice(0, 4).map((u) => person(u, since(u.at))).join('')}</ul>` : ''}
 </div>` : ''}
 <div class="pa"><a href="hub.html"><span aria-hidden="true">🔑</span>My Locker</a><button type="button" data-motion-settings><span aria-hidden="true">🎬</span>Motion &amp; effects</button>
-${realOwner() ? `<div class="pv" role="group" aria-label="Preview as"><span>👁️ Preview as</span><button type="button" data-va="" class="${va ? '' : 'on'}">Owner</button><button type="button" data-va="member" class="${va === 'member' ? 'on' : ''}">Member</button><button type="button" data-va="guest" class="${va === 'guest' ? 'on' : ''}">Guest</button></div>` : ''}
+${realOwner() ? `<div class="pv" role="group" aria-label="Preview as"><span>👁️ Preview as</span><button type="button" data-va="" class="${va ? '' : 'on'}">${homeRole() === 'manager' ? 'Manager' : 'Owner'}</button>${A.views?.includes('manager') ? `<button type="button" data-va="manager" class="${va === 'manager' ? 'on' : ''}">Manager</button>` : ''}<button type="button" data-va="member" class="${va === 'member' ? 'on' : ''}">Member</button><button type="button" data-va="guest" class="${va === 'guest' ? 'on' : ''}">Guest</button></div>` : ''}
 <button type="button" data-out class="pout"><span aria-hidden="true">🚪</span>Sign out</button></div>`;
   };
   const closeMenu = () => { if (!panel || panel.hidden) return; panel.hidden = true; box?.querySelector('.ac')?.setAttribute('aria-expanded', 'false'); };
@@ -127,7 +126,7 @@ ${realOwner() ? `<div class="pv" role="group" aria-label="Preview as"><span>👁
       d.body.appendChild(panel);
       panel.addEventListener('click', (e) => {
         if (e.target.closest('[data-out]')) { e.preventDefault(); A.logout(); }
-        const va = e.target.closest('[data-va]'); if (va) setViewAs(va.dataset.va);
+        const va = e.target.closest('[data-va]'); if (va) A.setView(va.dataset.va);
         if (e.target.closest('[data-motion-settings]')) closeMenu();
       });
       d.addEventListener('click', (e) => { if (panel && !panel.hidden && !panel.contains(e.target) && !box.contains(e.target)) closeMenu(); });
@@ -153,14 +152,14 @@ ${realOwner() ? `<div class="pv" role="group" aria-label="Preview as"><span>👁
   const banner = (n) => {
     if (d.querySelector(`.nx-note[data-id="${n.id}"]`) || d.querySelectorAll('.nx-note').length >= 2) return;
     const b = d.createElement('div'); b.className = 'nx-note'; b.dataset.id = n.id; b.setAttribute('role', 'status');
-    b.innerHTML = `<span class="ni" aria-hidden="true">${esc(n.icon || '🔔')}</span><a href="${esc(room(n.link))}"><b>${esc(n.title)}</b>${n.body ? `<span>${esc(String(n.body).slice(0, 90))}</span>` : ''}</a><button type="button" class="x" aria-label="Dismiss">✕</button>`;
+    b.innerHTML = `<span class="ni" aria-hidden="true">${esc(n.icon || '🔔')}</span><a href="${esc(n.ack === 'due' ? '#bell' : room(n.link))}"><b>${esc(n.title)}</b>${n.body ? `<span>${esc(String(n.body).slice(0, 90))}</span>` : ''}</a><button type="button" class="x" aria-label="Dismiss">✕</button>`;
     const out = () => { b.classList.add('out'); setTimeout(() => b.remove(), 300); };
     b.querySelector('.x').onclick = out; setTimeout(out, 9000); d.body.appendChild(b);
   };
   const pollAlerts = () => {
     if (!A?.session || d.hidden) return;
     A.call('/api/notify/count').then((c) => {
-      bell.hidden = false; dot(bell, c.unread | 0); hashBell();
+      bell.hidden = false; dot(bell, c.unread | 0 || (c.ack ? 1 : 0)); hashBell();
       if (!(c.unread > 0)) return;
       A.call('/api/notify').then((r) => {
         const fresh = (r.items || []).filter((n) => !n.read && !n.readAt && n.id > seenId() && Date.now() - n.at < 15 * 60e3).sort((a, b) => a.id - b.id);
@@ -174,32 +173,42 @@ ${realOwner() ? `<div class="pv" role="group" aria-label="Preview as"><span>👁
 
 
   // ---------- 🔔 bell dropdown: the inbox lives here, nowhere else (settings stay in My Locker) ----------
-  let bp = null, bl = [], bu = 0;
+  let bp = null, bl = [], bu = 0, bo = 0;
+  const owed = () => bl.filter((n) => n.ack === 'due').length, tally = () => dot(bell, bu || owed());
   const ago = (t) => { const m = Math.max(0, Math.round((Date.now() - t) / 60e3)); return m < 1 ? 'now' : m < 60 ? m + 'm' : m < 1440 ? Math.round(m / 60) + 'h' : Math.round(m / 1440) + 'd'; };
   const bpost = (path, body) => A.call(path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
   const paintBell = () => {
     if (!bp) return;
-    const rows = bl.slice(0, 30).map((n) => { const to = n.link ? window.PhoenixLinks.resolve(n.link) : '';
-      const inner = `<span class="ni" aria-hidden="true">${esc(n.icon || '🔔')}</span><span class="nt"><b>${esc(n.title)}</b>${n.body ? `<span>${esc(String(n.body).slice(0, 110))}</span>` : ''}</span><small>${ago(n.at)}</small>`;
-      return `<li class="${n.read ? '' : 'new'}">${to ? `<a href="${esc(to)}" data-nid="${n.id}"${/^https:/.test(to) ? ' target="_blank" rel="noopener"' : ''}>${inner}</a>` : `<button type="button" data-nid="${n.id}">${inner}</button>`}</li>`; }).join('');
-    bp.innerHTML = `<div class="bh"><h4>Notifications</h4>${bu ? '<button type="button" data-all>Mark all read</button>' : '<span class="pm">All caught up</span>'}</div>${rows ? `<ul class="bl">${rows}</ul>` : '<p class="pm bempty">Nothing yet. Approvals, RSVPs, mentions and replies land here.</p>'}`;
+    const list = [...bl].sort((a, b) => (b.ack === 'due') - (a.ack === 'due')), due = owed();
+    const rows = list.slice(0, Math.max(30, due)).map((n) => { const to = n.link ? window.PhoenixLinks.resolve(n.link) : '', text = String(n.body || ''), need = n.ack === 'due', folds = need || n.ack === 'done' || !to || text.length > 110, on = folds && bo === n.id, tab = /^https:/.test(to) ? ' target="_blank" rel="noopener"' : '';
+      const inner = `<span class="ni" aria-hidden="true">${esc(n.icon || '🔔')}</span><span class="nt"><b>${esc(n.title)}</b>${text && !on ? `<span>${esc(text.length > 110 ? text.slice(0, 109) + '…' : text)}</span>` : ''}${need && !on ? '<em>Needs your OK</em>' : ''}</span><small>${ago(n.at)}</small>`;
+      const more = on ? `<div class="bx">${text ? `<p>${esc(text)}</p>` : ''}<div class="ba">${need ? `<button type="button" class="btn gold" data-ack="${n.id}">👍 Got it</button>` : n.ack === 'done' ? '<span class="pm">✅ Acknowledged</span>' : ''}${to ? `<a class="btn ghost" href="${esc(to)}" data-goto${tab}>Open ›</a>` : ''}</div></div>` : '';
+      return `<li class="${n.read ? '' : 'new'}${need ? ' due' : ''}">${folds ? `<button type="button" class="bi" data-nid="${n.id}" aria-expanded="${on}">${inner}</button>${more}` : `<a class="bi" href="${esc(to)}" data-nid="${n.id}"${tab}>${inner}</a>`}</li>`; }).join('');
+    bp.innerHTML = `<div class="bh"><h4>Notifications</h4>${due ? `<span class="pm">${due} need${due === 1 ? 's' : ''} your OK</span>` : ''}${bu ? '<button type="button" data-all>Mark all read</button>' : due ? '' : '<span class="pm">All caught up</span>'}</div>${rows ? `<ul class="bl">${rows}</ul>` : '<p class="pm bempty">Nothing yet. Approvals, RSVPs, mentions and replies land here.</p>'}`;
   };
-  const loadBell = () => A.call('/api/notify').then((r) => { bl = r.items || []; bu = r.unread | 0; paintBell(); dot(bell, bu); }).catch(() => { if (bp) bp.innerHTML = '<div class="bh"><h4>Notifications</h4></div><p class="pm bempty">Could not load. Try again in a moment.</p>'; });
+  const loadBell = () => A.call('/api/notify').then((r) => { bl = r.items || []; bu = r.unread | 0; paintBell(); tally(); }).catch(() => { if (bp) bp.innerHTML = '<div class="bh"><h4>Notifications</h4></div><p class="pm bempty">Could not load. Try again in a moment.</p>'; });
   const closeBell = () => { if (!bp || bp.hidden) return; bp.hidden = true; bell?.setAttribute('aria-expanded', 'false'); };
   const toggleBell = (e) => {
     e && e.preventDefault();
     if (!bp) {
       bp = d.createElement('div'); bp.className = 'hdr-menu hdr-bellp'; bp.hidden = true; bp.setAttribute('role', 'dialog'); bp.setAttribute('aria-label', 'Notifications'); d.body.appendChild(bp);
       bp.addEventListener('click', (ev) => {
-        if (ev.target.closest('[data-all]')) { bl = bl.map((n) => ({ ...n, read: true })); bu = 0; paintBell(); dot(bell, 0); bpost('/api/notify/read', { all: true }).catch(loadBell); return; }
+        if (ev.target.closest('[data-all]')) { bl = bl.map((n) => ({ ...n, read: true })); bu = 0; paintBell(); tally(); bpost('/api/notify/read', { all: true }).catch(loadBell); return; }
+        const ak = ev.target.closest('[data-ack]');
+        if (ak) { if (ak.disabled) return; ak.disabled = true; const M = window.NorexMotion, send = () => bpost('/api/notify/ack', { id: +ak.dataset.ack });
+          (M?.submit ? M.submit(ak, send) : send()).then((r) => { bl = r.items || []; bu = r.unread | 0; tally(); M?.toast('Thanks, noted', { kind: 'ok', icon: '👍' }); setTimeout(paintBell, M?.off?.() ? 0 : 500); })
+            .catch((er) => { if (er.status === 409) return loadBell(); ak.disabled = false; M?.toast(er.status ? er.message : 'Not saved: the club server did not answer. Try again.', { kind: 'err' }); });
+          return; }
+        if (ev.target.closest('[data-goto]')) return closeBell();
         const it = ev.target.closest('[data-nid]'); if (!it) return; const id = +it.dataset.nid, n = bl.find((x) => x.id === id);
-        if (n && !n.read) { n.read = true; bu = Math.max(0, bu - 1); dot(bell, bu); bpost('/api/notify/read', { ids: [id] }).catch(() => {}); }
-        if (it.tagName === 'BUTTON') paintBell(); else closeBell();
+        if (n && !n.read) { n.read = true; bu = Math.max(0, bu - 1); tally(); bpost('/api/notify/read', { ids: [id] }).catch(() => {}); }
+        if (it.tagName !== 'BUTTON') return closeBell();
+        bo = bo === id ? 0 : id; paintBell(); bp.querySelector(`[data-nid="${id}"]`)?.focus({ preventScroll: true });
       });
       d.addEventListener('click', (ev) => { if (bp && !bp.hidden && !bp.contains(ev.target) && !bell.contains(ev.target)) closeBell(); });
     }
     if (!bp.hidden) return closeBell();
-    closeMenu(); closePal(); const bb = box.getBoundingClientRect(); bp.style.top = Math.round(bb.bottom + 8) + 'px'; bp.style.maxHeight = `calc(100dvh - ${Math.round(bb.bottom + 8)}px - 12px)`; bp.hidden = false; bell.setAttribute('aria-expanded', 'true'); paintBell(); loadBell();
+    closeMenu(); closePal(); const bb = box.getBoundingClientRect(); bp.style.top = Math.round(bb.bottom + 8) + 'px'; bp.style.maxHeight = `calc(100dvh - ${Math.round(bb.bottom + 8)}px - 12px)`; bp.hidden = false; bell.setAttribute('aria-expanded', 'true'); bo = 0; paintBell(); loadBell();
   };
   const hashBell = () => { if (location.hash === '#bell' && bell && !bell.hidden) { window.PhoenixBell.open(); try { history.replaceState(null, '', location.pathname + location.search); } catch {} } };
   window.addEventListener('hashchange', hashBell);
@@ -228,7 +237,7 @@ ${realOwner() ? `<div class="pv" role="group" aria-label="Preview as"><span>👁
       bell = d.createElement('button'); bell.type = 'button'; bell.className = 'hdr-i hdr-bell'; bell.hidden = true; bell.setAttribute('aria-haspopup', 'dialog'); bell.setAttribute('aria-expanded', 'false'); bell.setAttribute('aria-label', 'Alerts'); bell.onclick = toggleBell; bell.title = 'Alerts'; bell.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7.5 2.5 7.5h-17S6 15 6 9Z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg><i class="hdr-n" hidden></i>';
       chat = d.createElement('a'); chat.className = 'hdr-i hdr-chat'; chat.href = 'hub-clubhouse.html#ch-chat'; chat.hidden = true; chat.setAttribute('aria-label', 'Clubhouse feed and messages'); chat.title = 'Clubhouse feed & messages'; chat.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.6A8 8 0 1 1 21 12Z"/></svg><i class="hdr-n" hidden></i>';
       box.append(live, pill, bell, chat); paintLive(); (A.ready || Promise.resolve()).then(paintLive); ac.onclick = toggleMenu; box.appendChild(ac);
-      if (viewAs() && realOwner()) { const ribbon = d.createElement('div'); ribbon.className = 'hdr-va'; ribbon.innerHTML = '👁️ Viewing the site as a <b>' + (viewAs() === 'guest' ? 'guest' : 'member') + '</b> <button type="button">Back to owner</button>'; ribbon.querySelector('button').onclick = () => setViewAs(''); d.body.insertBefore(ribbon, d.body.firstChild); }
+      if (viewAs() && realOwner()) { const ribbon = d.createElement('div'); ribbon.className = 'hdr-va'; ribbon.innerHTML = `👁️ Viewing the site as a <b>${viewAs()}</b> <button type="button">${homeRole() === 'manager' ? 'Back to manager' : 'Back to owner'}</button>`; ribbon.querySelector('button').onclick = () => A.setView(''); d.body.insertBefore(ribbon, d.body.firstChild); }
       poll(); pollAlerts(); timer = setInterval(poll, 120e3); setInterval(pollAlerts, 60e3); d.addEventListener('visibilitychange', () => { if (!d.hidden) { poll(); pollAlerts(); } });
     } else if (API) {
       const a = d.createElement('a'); a.className = 'btn ghost hdr-in'; a.href = A?.loginUrl ? A.loginUrl() : '#'; a.setAttribute('data-login', ''); a.textContent = 'Sign in'; box.appendChild(a);

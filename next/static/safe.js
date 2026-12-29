@@ -6,14 +6,16 @@
   const d = document, H = d.documentElement;
   const ls = { get: (k) => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch {} } };
   const ss = { get: (k) => { try { return sessionStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { v == null ? sessionStorage.removeItem(k) : sessionStorage.setItem(k, v); } catch {} } };
-  const VIEW_KEYS = ['phoenix.viewas', 'phoenix.viewas.t', 'phoenix.motion', 'phoenix.mx', 'phoenix.insights', 'phoenix.fx', 'phoenix.entrance', 'phoenix.gyro', 'phoenix_tx_vert', 'phoenix.stack', 'phoenix.orbit', 'phoenix.fxcfg'];
+  const VIEW_KEYS = ['phoenix.viewas', 'phoenix.viewas.t', 'phoenix.cc.viewas', 'phoenix.motion', 'phoenix.mx', 'phoenix.insights', 'phoenix.fx', 'phoenix.entrance', 'phoenix.gyro', 'phoenix_tx_vert', 'phoenix.stack', 'phoenix.orbit', 'phoenix.fxcfg'];
   const VIEW_MS = 3 * 36e5;
 
   // ---- "view as" never outlives the visit it was set for ----
-  try {
+  const tidyView = () => {
+    ls.set('phoenix.cc.viewas', null);
     if (ls.get('phoenix.viewas')) { const t = +ls.get('phoenix.viewas.t') || 0; if (!t) ls.set('phoenix.viewas.t', String(Date.now())); else if (Date.now() - t > VIEW_MS) { ls.set('phoenix.viewas', null); ls.set('phoenix.viewas.t', null); } }
     else if (ls.get('phoenix.viewas.t')) ls.set('phoenix.viewas.t', null);
-  } catch {}
+  };
+  tidyView();
 
   // ---- free the page: remove overlays, locks and flags that only make sense while something is actually open ----
   const openDialog = () => !!d.querySelector('.mx-sheet:not(.out),.br-modal,.wtp-modal,[role=dialog][aria-modal=true]:not([hidden]),.hdr-pal:not([hidden]),#awardfx');
@@ -27,7 +29,7 @@
     } catch {}
   }
   let wd = 0; const later = (why) => { clearTimeout(wd); wd = setTimeout(() => unstick(why), 900); };
-  addEventListener('pageshow', () => unstick('pageshow'));
+  addEventListener('pageshow', () => { tidyView(); unstick('pageshow'); });
   d.addEventListener('visibilitychange', () => { if (!d.hidden) later('visible'); });
   d.addEventListener('focusout', () => later('focusout'), true);
   addEventListener('orientationchange', () => later('rotate'));

@@ -21,7 +21,7 @@
   const when = (t) => new Date(t).toLocaleString('en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
   const act = async (fn) => { try { await fn(); } catch (e) { toast(e.message || 'That did not work', true); } };
   const css = (f) => { if (!d.querySelector(`link[href="${f}"]`)) d.head.appendChild(Object.assign(d.createElement('link'), { rel: 'stylesheet', href: f })); };
-  const js = (f) => new Promise((ok) => { if (d.querySelector(`script[src="${f}"]`)) return ok(); d.head.appendChild(Object.assign(d.createElement('script'), { src: f, onload: ok, onerror: ok })); });
+  const js = (f) => new Promise((ok) => { if (d.querySelector(`script[src="${f}"],script[src^="${f}?"]`)) return ok(); d.head.appendChild(Object.assign(d.createElement('script'), { src: f, onload: ok, onerror: ok })); });
   // two taps for anything destructive: the first arms the button, the second does it
   const two = (key, label, attrs = '') => `<button class="chip danger" type="button" ${attrs} data-two="${esc(key)}">${S.ask === key ? 'Sure? Tap again' : label}</button>`;
   const S = { tab: 'emojis', emojis: null, media: null, board: null, season: null, err: {}, ask: '', look: {}, sv: 'people', fl: '', by: 'vp', draft: null, boardTab: 'ladder' };

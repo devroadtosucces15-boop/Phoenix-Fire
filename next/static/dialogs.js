@@ -130,7 +130,7 @@
     return new Promise(function (res) {
       var b = d.createElement('div'), row = d.createElement('div'), y = d.createElement('button'), n = d.createElement('button'), t = d.createElement('p'), api;
       t.className = 'ph-dialog-msg'; t.textContent = msg; row.className = 'ph-dialog-row';
-      y.type = 'button'; y.className = 'ph-dialog-btn' + (o.danger === false ? '' : ' danger'); y.textContent = o.yes || 'Remove'; y.setAttribute('data-focus', '');
+      y.type = 'button'; y.className = 'ph-dialog-btn' + (o.danger === false ? '' : ' danger'); y.textContent = o.yes || 'Remove'; (o.safe ? n : y).setAttribute('data-focus', '');
       n.type = 'button'; n.className = 'ph-dialog-btn'; n.textContent = o.no || 'Cancel';
       row.appendChild(n); row.appendChild(y); b.appendChild(t); b.appendChild(row);
       api = open({ title: o.title || '', node: b, onClose: function (v) { res(v === true); } });
@@ -139,5 +139,22 @@
     });
   }
 
-  w.PhoenixDialog = { open: open, confirm: confirm, trapIndex: trapIndex, dragCloses: dragCloses, count: function () { return stack.filter(function (r) { return r.el.isConnected; }).length; } };
+  var editors = {}, guarded = false, asking = false;
+  function dirty(name) {
+    return (name ? [name] : Object.keys(editors)).some(function (k) { try { return !!(editors[k] && editors[k]()); } catch (e) { return false; } });
+  }
+  function guard(name, isDirty) {
+    editors[name] = isDirty;
+    if (guarded) return; guarded = true;
+    w.addEventListener('beforeunload', function (e) { if (dirty()) { e.preventDefault(); e.returnValue = ''; } });
+  }
+  function leave(name, go) {
+    if (!dirty(name)) { go(); return Promise.resolve(true); }
+    if (asking) return Promise.resolve(false);
+    asking = true;
+    return api.confirm('Your changes are not saved yet. If you leave now, they are lost.', { title: 'Discard your changes?', yes: 'Discard', no: 'Keep editing', safe: true })
+      .then(function (ok) { asking = false; if (ok) go(); return ok; });
+  }
+
+  var api = w.PhoenixDialog = { open: open, confirm: confirm, guard: guard, dirty: dirty, leave: leave, trapIndex: trapIndex, dragCloses: dragCloses, count: function () { return stack.filter(function (r) { return r.el.isConnected; }).length; } };
 })();

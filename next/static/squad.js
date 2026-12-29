@@ -173,7 +173,7 @@ ${pub.bench?.length ? `<p class="muted small" style="margin-top:10px">🪑 Bench
   const scoutHtml = (mine, trials) => {
     const counts = trials && FUNNEL.map((k) => [k, trials.filter((t) => t.status === k).length]), max = counts ? Math.max(1, ...counts.map((c) => c[1])) : 1;
     return `${mine.length ? `<div class="sq-tips">${mine.map((t) => `<div class="sq-tip"><div><b class="fit">${esc(t.ea)}</b><small class="muted">${esc([t.platform, (t.positions || []).join('/')].filter(Boolean).join(' · '))} · ${day(t.at)}</small>${t.note ? `<p class="small">“${esc(t.note)}”</p>` : ''}</div><span class="pill ${t.status === 'signed' ? 'w' : ['released', 'declined'].includes(t.status) ? 'l' : 's'}">${STAGE[t.status]?.[0] ?? '•'} ${esc(STAGE[t.status]?.[1] ?? t.status)}</span></div>`).join('')}</div>`
-      : empty('🔭', 'No tips from you yet', 'Know a player who would fit the club? Recommend them in the live Hub and follow their trial here.')}
+      : empty('🔭', 'No tips from you yet', 'Know a player who would fit the club? Recommend them on the Scouting page and follow their trial here.')}
 <p class="muted tiny" style="margin-top:8px">Your tips stay between you and the managers.</p>
 ${counts ? `<h3 class="sq-sub">🛡️ Staff · trials pipeline</h3><div class="sq-funnel">${counts.map(([k, n]) => `<div><span>${STAGE[k][0]}</span><small class="muted">${STAGE[k][1]}</small><i style="--w:${(n / max) * 100}%"></i><b class="num">${n}</b></div>`).join('')}</div><p class="muted tiny">Counts only. Names and contact details stay in the Dugout.</p>` : ''}`;
   };

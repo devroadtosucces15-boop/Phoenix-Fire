@@ -131,7 +131,7 @@ ${flagOn('badges') ? `<fieldset class="panel pf-f pf-wide"><legend>🏷️ My ta
         M?.toast(`Profile saved · ${keys.map((k) => LABEL[k]).join(', ')}`, { kind: 'ok', icon: '💾' }); achP = null; loadMedals(); }
       catch (er) { oops(er); } }
   });
-  addEventListener('beforeunload', (e) => { if (P0 && changed().length) { e.preventDefault(); e.returnValue = ''; } });
+  window.PhoenixDialog?.guard('profile', () => !!P0 && changed().length > 0);
 
   // ================= 📊 MY STATS =================
   const full = N.full || [];

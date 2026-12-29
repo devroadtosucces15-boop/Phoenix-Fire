@@ -86,13 +86,16 @@ ${Object.entries(NUM).map(([k, [l, u, st]]) => { const [lo, hi] = T.CAT.NUM_TOKE
     const paint = () => { if (!panel.querySelector('.tse-stage')) build(); const bd = panel.querySelector('.tse-body'), y = bd.scrollTop; panel.querySelector('.tse-hd').innerHTML = head(); bd.innerHTML = body(); panel.querySelector('.tse-ft').innerHTML = footHtml(); bd.scrollTop = y; if (S.pin) { S.pin = false; const o = bd.querySelector('.tse-pc.open'); if (o) bd.scrollTop += o.getBoundingClientRect().top - bd.getBoundingClientRect().top - 6; } panel.querySelector('.tse-stage').toggleAttribute('data-off', !S.stageOn); panel.querySelectorAll('.tse-tile iframe').forEach((fr) => fr.addEventListener('load', () => { const [k, x] = fr.dataset.look.split(':'); send(fr, lookFor({ [k]: x }), k); })); demo(); };
     const loadFx = () => { if (S.fx) return; A.call('/api/controlcenter/settings').then((r) => { const v = r?.areas?.effects?.value; if (v) { S.fx = clone(v); S.fxDraft = clone(v); if (S.open && S.tab === 'effects') paint(); } }).catch(() => { S.fxFail = true; if (S.open && S.tab === 'effects') paint(); }); };
     const setOpen = (on) => { if (!on && S.open && S.onpage) T.preview(T.config); S.open = on; panel.hidden = !on; btn.setAttribute('aria-expanded', String(on)); root.classList.toggle('on', on); if (on) { S.draft = clone(T.config); S.dirty = false; S.msg = ''; paint(); loadFx(); } };
-    btn.addEventListener('click', () => setOpen(!S.open));
-    d.addEventListener('keydown', (e) => { if (e.key === 'Escape' && S.open) { setOpen(false); btn.focus(); } });
+    const drop = () => { S.dirty = false; if (S.fxDirty) { S.fxDraft = clone(S.fx); S.fxDirty = false; } };
+    const close = () => { const go = () => { drop(); setOpen(false); btn.focus(); }; return w.PhoenixDialog ? w.PhoenixDialog.leave('theme', go) : go(); };
+    w.PhoenixDialog?.guard('theme', () => S.open && (S.dirty || S.fxDirty));
+    btn.addEventListener('click', () => (S.open ? close() : setOpen(true)));
+    d.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !e.defaultPrevented && S.open) close(); });
     addEventListener('hashchange', () => { if (S.open && S.scope !== '*' && !scopes().some(([k]) => k === S.scope)) S.scope = '*'; if (S.open) paint(); });
 
     panel.addEventListener('click', (e) => {
       const t = e.target.closest('button'); if (!t) return; const ds = t.dataset;
-      if ('x' in ds) return setOpen(false);
+      if ('x' in ds) return close();
       if (ds.scope) { S.scope = ds.scope; return paint(); }
       if (ds.tab) { S.tab = ds.tab; if (ds.tab === 'effects') loadFx(); return paint(); }
       if (ds.unset) { const k = ds.unset; delete cur().tokens[k]; live(); return paint(); }

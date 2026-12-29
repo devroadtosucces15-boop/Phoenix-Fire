@@ -19,7 +19,7 @@
   const STATUS = [['open', '💭 Open'], ['planned', '🗓️ Planned'], ['done', '✅ Done'], ['declined', '🚫 Not for now']];
   const isOwner = () => A.role === 'owner';
   const TABS = () => [['docs', '📄 Club docs'], ['ideas', '💡 Ideas'], ['week', '📅 Squad week'], ...(isOwner() ? [['store', '🗄️ Storage']] : [])];
-  const S = { tab: 'docs', docs: null, form: null, hist: null, acks: null, ideas: null, filter: 'all', week: null, store: null, ask: null, busy: false, err: {} };
+  const S = { tab: 'docs', docs: null, form: null, base: null, replies: {}, hist: null, acks: null, ideas: null, filter: 'all', week: null, store: null, ask: null, busy: false, err: {} };
   // two taps for anything destructive: the first arms the button (it says so), the second does it
   const two = (key, label, cls = 'chip danger', attrs = '') => `<button class="${cls}" type="button" ${attrs} data-two="${esc(key)}">${S.ask === key ? 'Sure? Tap again' : label}</button>`;
   const plain = (s) => String(s ?? '').replace(/[#*_`>\[\]()!]/g, '').replace(/\s+/g, ' ').trim();
@@ -61,7 +61,7 @@
 <div class="grid g2"><div class="panel"><h4>✋ Still to accept <em>${a.missing.length}</em></h4>${a.missing.length ? `<ul class="ct-ul">${a.missing.map((u) => row(u, `last seen ${ago(u.last)}`)).join('')}</ul>` : '<p class="muted small">Everyone active has accepted. 🎉</p>'}</div>
 <div class="panel"><h4>✅ Accepted <em>${a.acked.length}</em></h4>${a.acked.length ? `<ul class="ct-ul">${a.acked.map((u) => row(u, ago(u.at))).join('')}</ul>` : '<p class="muted small">Nobody yet.</p>'}</div></div>`;
   }
-  const readForm = (f) => ({ id: S.form.id, area: S.form.id ? S.form.area : f.area.value, title: f.title.value.trim(), body: f.body.value, pinned: !!f.pinned?.checked, ack: !!f.ack?.checked, notify: !!f.notify?.checked });
+  const readForm = ({ elements: f }) => ({ id: S.form.id, area: S.form.id ? S.form.area : f.area.value, title: f.title.value.trim(), body: f.body.value, pinned: !!f.pinned?.checked, ack: !!f.ack?.checked, notify: !!f.notify?.checked });
 
   // ---------- Ideas ----------
   function ideas() {
@@ -69,8 +69,8 @@
     const rows = I.items.filter((x) => S.filter === 'all' || x.status === S.filter);
     const cnt = (k) => (k === 'all' ? I.items.length : I.items.filter((x) => x.status === k).length);
     return `<div class="chips dk-row">${[['all', 'All'], ...STATUS].map(([k, n]) => `<button class="chip${S.filter === k ? ' on' : ''}" type="button" data-if="${k}">${n} <span class="dk-n">${cnt(k)}</span></button>`).join('')}</div>
-${rows.length ? `<div class="ct-list">${rows.map((x) => `<form class="panel ct-item" data-idea="${x.id}"><div class="ct-top"><b>${esc(x.title)}</b><span class="muted tiny">▲ ${x.up} · ${x.by ? esc(x.by.n) : 'Anonymous'}${x.anon ? ' (hidden from members)' : ''} · ${ago(x.at)}</span></div>${x.body ? `<p class="muted small">${esc(x.body)}</p>` : ''}
-<div class="chips dk-row"><select name="status" aria-label="Status">${STATUS.map(([k, n]) => `<option value="${k}"${k === x.status ? ' selected' : ''}>${n}</option>`).join('')}</select><input name="reply" maxlength="500" value="${esc(x.reply || '')}" placeholder="Reply to the author (optional)" aria-label="Reply" style="flex:1;min-width:180px"><button class="btn sm" type="submit">Save</button>${two('idearm:' + x.id, '🗑 Remove', 'chip danger', `data-idea-rm="${x.id}"`)}</div>${x.repliedBy ? `<p class="muted tiny">Last answered by ${esc(x.repliedBy)} ${x.repliedAt ? ago(x.repliedAt) : ''}</p>` : ''}</form>`).join('')}</div>` : empty('💡', 'Nothing here', 'No ideas with that status.')}`;
+${rows.length ? `<div class="ct-list">${rows.map((x) => ({ ...x, now: S.replies[x.id] || x })).map((x) => `<form class="panel ct-item" data-idea="${x.id}"><div class="ct-top"><b>${esc(x.title)}</b><span class="muted tiny">▲ ${x.up} · ${x.by ? esc(x.by.n) : 'Anonymous'}${x.anon ? ' (hidden from members)' : ''} · ${ago(x.at)}</span></div>${x.body ? `<p class="muted small">${esc(x.body)}</p>` : ''}
+<div class="chips dk-row"><select name="status" aria-label="Status">${STATUS.map(([k, n]) => `<option value="${k}"${k === x.now.status ? ' selected' : ''}>${n}</option>`).join('')}</select><input name="reply" maxlength="500" value="${esc(x.now.reply || '')}" placeholder="Reply to the author (optional)" aria-label="Reply" style="flex:1;min-width:180px"><button class="btn sm" type="submit">Save</button>${two('idearm:' + x.id, '🗑 Remove', 'chip danger', `data-idea-rm="${x.id}"`)}</div>${x.repliedBy ? `<p class="muted tiny">Last answered by ${esc(x.repliedBy)} ${x.repliedAt ? ago(x.repliedAt) : ''}</p>` : ''}</form>`).join('')}</div>` : empty('💡', 'Nothing here', 'No ideas with that status.')}`;
   }
 
   // ---------- Squad week ----------
@@ -96,9 +96,11 @@ ${rows.length ? `<div class="ct-list">${rows.map((x) => `<form class="panel ct-i
   // ---------- shell ----------
   function paint() {
     if (!root.isConnected) return;
-    const focus = d.activeElement?.name ? { n: d.activeElement.name } : null;
+    const was = root.contains(d.activeElement) && d.activeElement.name ? d.activeElement : null, idea = was?.closest('[data-idea]')?.dataset.idea;
+    const focus = was ? { q: `${idea ? `[data-idea="${idea}"] ` : ''}[name="${was.name}"]`, from: was.selectionStart, to: was.selectionEnd } : null;
     root.innerHTML = `<div class="chips dk-tabs">${TABS().map(([k, n]) => `<button class="chip${S.tab === k ? ' on' : ''}" type="button" data-tab="${k}" data-dl="${k}" data-dl-to=".ct-body">${n}</button>`).join('')}</div><div class="ct-body">${{ docs, ideas, week, store }[S.tab]()}</div>`;
-    if (focus) root.querySelector(`[name="${focus.n}"]`)?.focus({ preventScroll: true });
+    const now = focus && root.querySelector(focus.q);
+    if (now) { now.focus({ preventScroll: true }); if (focus.from != null) try { now.setSelectionRange(focus.from, focus.to); } catch {} }
   }
   const guard = async (k, fn) => { try { const r = await fn(); S.err[k] = null; return r; } catch (e) { S.err[k] = e.message; return null; } };
   const need = async (tab) => {
@@ -109,6 +111,11 @@ ${rows.length ? `<div class="ct-list">${rows.map((x) => `<form class="panel ct-i
     if (S.tab === tab) paint();
   };
   const act = async (fn) => { try { await fn(); } catch (e) { S.busy = false; paint(); toast(e.message, true); } };
+  const docChanged = () => !!S.form && !!S.base && ['area', 'title', 'body', 'pinned', 'ack', 'notify'].some((k) => S.form[k] !== S.base[k]);
+  const replyChanged = () => Object.entries(S.replies).some(([id, v]) => { const x = S.ideas?.items.find((i) => i.id === Number(id)); return !!x && (v.status !== x.status || v.reply.trim() !== (x.reply || '')); });
+  window.PhoenixDialog?.guard('doc', docChanged); window.PhoenixDialog?.guard('ideas', replyChanged);
+  const leave = (go) => (window.PhoenixDialog ? window.PhoenixDialog.leave('doc', go) : go());
+  const openForm = (f) => { S.form = f; S.base = { ...f }; paint(); root.querySelector('[name=title]')?.focus(); };
   const item = (id) => S.docs?.items.find((x) => x.id === Number(id));
 
   root.addEventListener('click', (ev) => {
@@ -117,15 +124,15 @@ ${rows.length ? `<div class="ct-list">${rows.map((x) => `<form class="panel ct-i
     S.ask = null;
     if (k.tab) { S.tab = k.tab; paint(); need(k.tab); }
     else if (k.if) { S.filter = k.if; paint(); }
-    else if (k.doc === 'new') { S.form = blank(); paint(); root.querySelector('[name=title]')?.focus(); }
-    else if (k.doc === 'edit') { const x = item(k.id); if (!x) return; S.form = { id: x.id, area: x.area, title: x.title, body: x.body, pinned: x.pinned, ack: false, notify: false }; paint(); root.querySelector('[name=title]')?.focus(); }
-    else if (k.doc === 'cancel' || k.doc === 'back') { S.form = null; S.hist = null; S.acks = null; paint(); }
+    else if (k.doc === 'new') openForm(blank());
+    else if (k.doc === 'edit') { const x = item(k.id); if (!x) return; openForm({ id: x.id, area: x.area, title: x.title, body: x.body, pinned: !!x.pinned, ack: false, notify: false }); }
+    else if (k.doc === 'cancel' || k.doc === 'back') leave(() => { S.form = null; S.base = null; S.hist = null; S.acks = null; paint(); });
     else if (k.doc === 'hist') act(async () => { S.hist = 'loading'; paint(); S.hist = await call(`/api/docs/history?id=${encodeURIComponent(k.id)}`).catch((e) => ({ error: e.message })); S.histId = Number(k.id); paint(); });
     else if (k.doc === 'restore') act(async () => { S.docs = await call('/api/docs/restore', { id: S.histId, version: Number(k.v) }); S.hist = null; paint(); toast(`Restored version ${k.v} – saved as a new version`); });
     else if (k.doc === 'rm') act(async () => { S.docs = await call('/api/docs/remove', { id: Number(k.id) }); paint(); toast('Removed – its history is kept'); });
     else if (k.doc === 'acks') act(async () => { S.acks = 'loading'; paint(); S.acks = await call('/api/docs/acks').catch((e) => ({ error: e.message })); paint(); });
     else if (k.doc === 'remind') act(async () => { const r = await call('/api/docs/remind', {}); S.acks = r; paint(); toast(r.sent ? `Reminder sent to ${r.sent}` : 'Nobody could be reminded (their notifications may be off)'); });
-    else if (k.ideaRm) act(async () => { S.ideas = await call('/api/suggestions/remove', { id: Number(k.ideaRm) }); paint(); toast('Idea removed'); });
+    else if (k.ideaRm) act(async () => { S.ideas = await call('/api/suggestions/remove', { id: Number(k.ideaRm) }); delete S.replies[k.ideaRm]; paint(); toast('Idea removed'); });
     else if (k.media) act(async () => { S.store = await call('/api/feed/media/delete', { key: k.media }); paint(); toast('File deleted'); });
   });
   root.addEventListener('submit', (ev) => {
@@ -133,10 +140,15 @@ ${rows.length ? `<div class="ct-list">${rows.map((x) => `<form class="panel ct-i
     if (f.matches('[data-doc-form]')) act(async () => {
       const v = readForm(f); S.form = { ...S.form, ...v }; S.busy = true; paint();
       const r = await call('/api/docs', { id: v.id || undefined, area: v.area, title: v.title, body: v.body, pinned: v.pinned, ack: v.ack, notify: v.notify });
-      S.docs = r; S.form = null; S.busy = false; paint(); toast(v.id ? 'Saved' : 'Published' + (r.notified ? ` · ${r.notified} notified` : ''));
+      S.docs = r; S.form = null; S.base = null; S.busy = false; paint(); toast(v.id ? 'Saved' : 'Published' + (r.notified ? ` · ${r.notified} notified` : ''));
     });
-    else if (f.matches('[data-idea]')) act(async () => { S.ideas = await call('/api/suggestions/decide', { id: Number(f.dataset.idea), status: f.status.value, reply: f.reply.value.trim() }); paint(); toast('Saved – the author is told'); });
+    else if (f.matches('[data-idea]')) act(async () => { const id = f.dataset.idea, sent = S.replies[id]; S.ideas = await call('/api/suggestions/decide', { id: Number(id), status: f.elements.status.value, reply: f.elements.reply.value.trim() }); if (S.replies[id] === sent) delete S.replies[id]; paint(); toast('Saved – the author is told'); });
   });
+  const keep = (ev) => {
+    const f = ev.target.closest?.('[data-idea]'); if (f) S.replies[f.dataset.idea] = { status: f.elements.status.value, reply: f.elements.reply.value };
+    const g = ev.target.closest?.('[data-doc-form]'); if (g && S.form && ev.target.name !== 'area') S.form = { ...S.form, ...readForm(g), title: g.elements.title.value };
+  };
+  root.addEventListener('input', keep); root.addEventListener('change', keep);
   // the options depend on the section (rules: ask everyone to accept · announcements: notify) – repaint when it changes, keeping what was typed
   root.addEventListener('change', (ev) => {
     const f = ev.target.closest?.('[data-doc-form]'); if (!f || ev.target.name !== 'area' || S.form?.id) return;

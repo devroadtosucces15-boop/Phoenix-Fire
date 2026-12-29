@@ -36,7 +36,9 @@
   w.NorexDock = { cleanPins, pinsNav, pinsStaff };
 
   // ---------- who is here ----------
-  const role = () => (A?.token ? (A.ccView || A.role) : w.NorexAs === 'owner' ? 'owner' : 'guest');
+  const role = () => (A?.token ? (A.viewAs || A.role) : w.NorexAs === 'owner' ? 'owner' : 'guest');
+  const viewNow = () => A?.viewAs || w.NorexAs || role();
+  const viewChips = () => ['guest', 'member', ...(A?.views?.includes('manager') ? ['manager'] : []), 'owner'].map((r) => `<button type="button" class="dk-chip${viewNow() === r ? ' on' : ''}" data-as="${r}">${r === 'owner' && A?.role === 'manager' ? 'manager' : r}</button>`).join('');
   const isStaff = () => role() === 'owner' || role() === 'manager';
   const isOwner = () => role() === 'owner' && !A?.viewAs;
   // the real owner keeps the Preview-as chips while previewing as member or guest, so there is always a way back
@@ -83,7 +85,7 @@
     }
     const here = heads.length ? `<section class="dk-s"><h3>On this page</h3><div class="dk-chips dk-j">${heads.map(([id, t]) => `<a class="dk-ch" href="#${esc(id)}" data-jump>${esc(t)}</a>`).join('')}</div></section>` : '';
     // R47: shown only when the report button exists in this page (web/report.js mounts it for the owner only), so no dead card
-    const prev = canPreview() && !isOwner() ? `<section class="dk-s"><h3>Preview</h3><div class="dk-acts"><span class="dk-as">Preview as ${['guest', 'member', 'owner'].map((r) => `<button type="button" class="dk-chip${(w.NorexAs || role()) === r ? ' on' : ''}" data-as="${r}">${r}</button>`).join('')}</span></div></section>` : '';
+    const prev = canPreview() && !isOwner() ? `<section class="dk-s"><h3>Preview</h3><div class="dk-acts"><span class="dk-as">Preview as ${viewChips()}</span></div></section>` : '';
     const rep = d.querySelector('.nxr-fab') ? '<section class="dk-s"><h3>Report</h3><p class="dk-none">Something wrong on this page? Tell the club.</p><div class="dk-lk"><div class="rm-w"><button type="button" class="rm rm-mini" data-issue><span class="rm-ic" aria-hidden="true">🐞</span><b class="rm-t">Report a problem</b></button></div></div></section>' : '';
     return { where, html: `${pinned(pinsNav)}${main}${here}${prev}${rep}` };
   };
@@ -99,8 +101,8 @@
   const staffGroup = ([g, items]) => `<section class="dk-s"><h3>${esc(g)}</h3><div class="dk-lk">${items.map(([h, e, l]) => mini(pinsStaff, h, e, l, 'rm-staff')).join('')}</div></section>`;
   const managerBody = () => { const n = waiting();
     return `<a class="dk-top" href="staff-controlcenter.html"><span aria-hidden="true">🎛️</span><b>Control Center</b><small>${n ? n + ' waiting for a decision' : 'every manager control, one place'}</small></a>${pinned(pinsStaff, 'rm-staff')}${STAFF.map(staffGroup).join('')}${d.querySelector('.nxr-fab') ? '<section class="dk-s"><h3>Report</h3><div class="dk-lk"><div class="rm-w"><button type="button" class="rm rm-mini rm-staff" data-issue><span class="rm-ic" aria-hidden="true">🐞</span><b class="rm-t">Report an issue</b></button></div></div></section>' : ''}`; };
-  const adminBody = () => { const asNow = w.NorexAs || role();
-    return `${OWNER.map(staffGroup).join('')}<section class="dk-s"><h3>This page</h3><div class="dk-acts">${d.querySelector('.gr-fab') ? '<button type="button" class="dk-b" data-edit>✏️ Edit this page</button>' : ''}${isOwner() || w.NorexAs ? `<span class="dk-as">Preview as ${['guest', 'member', 'owner'].map((r) => `<button type="button" class="dk-chip${asNow === r ? ' on' : ''}" data-as="${r}">${r}</button>`).join('')}</span>` : ''}</div></section>`; };
+  const adminBody = () => {
+    return `${OWNER.map(staffGroup).join('')}<section class="dk-s"><h3>This page</h3><div class="dk-acts">${d.querySelector('.gr-fab') ? '<button type="button" class="dk-b" data-edit>✏️ Edit this page</button>' : ''}${isOwner() || w.NorexAs ? `<span class="dk-as">Preview as ${viewChips()}</span>` : ''}</div></section>`; };
   const slicer = () => { const vs = VIEWS(); return vs.length > 1 ? `<div class="dk-slice" role="group" aria-label="Menu view">${vs.map((v) => `<button type="button" class="dk-chip${v === view ? ' on' : ''}" data-view="${v}" aria-pressed="${v === view}">${LABEL[v]}</button>`).join('')}</div>` : ''; };
   const bigBody = () => {
     const vs = VIEWS(); if (!vs.includes(view)) view = 'member';
@@ -307,7 +309,7 @@
       if (e.target.closest('[data-issue]')) { closeR(); const f = d.querySelector('.nxr-fab button, .nxr-fab'); if (f) f.click(); return; }
       if (e.target.closest('[data-edit]')) { closeR(); d.querySelector('.gr-fab')?.click(); return; }
       const as = e.target.closest('.dk-chip[data-as]');
-      if (as && canPreview()) { try { localStorage.setItem(API && !w.PF_MOCK ? 'phoenix.viewas' : 'phoenix.as', as.dataset.as); if (API && !w.PF_MOCK) localStorage.setItem('phoenix.viewas.t', String(Date.now())); } catch {} location.reload(); return; }
+      if (as && canPreview()) { if (API && !w.PF_MOCK) return A.setView(as.dataset.as); try { localStorage.setItem('phoenix.as', as.dataset.as); } catch {} location.reload(); return; }
       const j = e.target.closest('[data-jump]'); if (j) { e.preventDefault(); const t = d.getElementById(j.getAttribute('href').slice(1)); if (t) { const y = scrollY + t.getBoundingClientRect().top - 90; goto(y); } closeR(); return; }
       const p = e.target.closest('[data-pin]'); if (p) { (p.dataset.ps === 's' ? pinsStaff : pinsNav).toggle(p.dataset.pin, p.dataset.l, p.dataset.e); paint(`[data-pin="${CSS.escape(p.dataset.pin)}"]`); }
     });

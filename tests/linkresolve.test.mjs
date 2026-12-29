@@ -57,7 +57,7 @@ for (const f of ['alerts.js', 'header.js', 'pages.js']) {
 
 // 5. built output: every page has the resolver; members.html and the legacy stubs forward the new keys
 const hub = page('hub-alerts.html') ?? '';
-t('page shell loads links.js before header.js', hub.includes('<script src="links.js">') && hub.indexOf('links.js') < hub.indexOf('header.js'));
+t('page shell loads links.js before header.js', /<script src="links\.js(\?v=[0-9a-f]{8})?">/.test(hub) && hub.indexOf('links.js') < hub.indexOf('header.js'));
 const claim = page('members.html') ?? '';
 t('members.html forwarder carries cards and the schedule prefix', claim.includes('"cards":"hub-cardstudio.html#lk-cards"') && claim.includes('"~schedule"'));
 for (const f of ['feed.html', 'messages.html', 'docs.html', 'builder.html', 'compare.html', 'apply.html']) t(`legacy ${f} stub exists and forwards`, /location\.replace/.test(page(f) ?? ''));

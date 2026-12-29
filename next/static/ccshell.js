@@ -88,8 +88,8 @@
   // ---------- the moved pages (Schedule, Dugout, Desk, Content, Insights, Card artwork): their own scripts, loaded the first time the tool opens ----------
   const PG = { schedule: { js: ['schedule.js'] }, dugout: { css: ['tactics.css'], js: ['pitch.js', 'dugout.js'] }, desk: { js: ['desk.js'] }, content: { css: ['content.css'], js: ['content.js'] }, insights: { js: ['intel.js'] }, artwork: { js: ['cardstudio.js'] } };
   const loadedPg = {};
-  const addCss = (f) => new Promise((ok) => { if (d.querySelector(`link[href="${f}"]`)) return ok(); const l = d.createElement('link'); l.rel = 'stylesheet'; l.href = f; l.onload = l.onerror = ok; d.head.appendChild(l); });
-  const addJs = (f) => new Promise((ok) => { if (d.querySelector(`script[src="${f}"]`)) return ok(); const s = d.createElement('script'); s.src = f; s.onload = s.onerror = ok; d.head.appendChild(s); });
+  const addCss = (f) => new Promise((ok) => { if (d.querySelector(`link[href="${f}"],link[href^="${f}?"]`)) return ok(); const l = d.createElement('link'); l.rel = 'stylesheet'; l.href = f; l.onload = l.onerror = ok; d.head.appendChild(l); });
+  const addJs = (f) => new Promise((ok) => { if (d.querySelector(`script[src="${f}"],script[src^="${f}?"]`)) return ok(); const s = d.createElement('script'); s.src = f; s.onload = s.onerror = ok; d.head.appendChild(s); });
   function openPage(id) {
     const host = $('#pgLive'); if (!host) return; host.hidden = !ready;
     const box = $(`.cx-pg[data-pg="${id}"]`, host); $$('.cx-pg', host).forEach((e) => { e.hidden = e !== box; }); if (!box) return;
@@ -234,7 +234,15 @@ ${who.length ? `<div class="cx-chips" style="margin-top:10px">${who.map(([n, c])
 
   // ---------- boot: staff only, after the session is known ----------
   let ready = false;
-  w.addEventListener('hashchange', () => { const { id, q } = hashOf(); if (id === 'home') fromQuery(q); if (ready) show(id); });
+  let at = location.hash;
+  const tidyHash = (to, n = 0) => { if (n < 40 && history.state?.phDlg) return setTimeout(() => tidyHash(to, n + 1), 50); history.replaceState(null, '', to || location.pathname + location.search); };
+  const route = () => { at = location.hash; const { id, q } = hashOf(); if (id === 'home') fromQuery(q); if (ready) show(id); };
+  w.addEventListener('hashchange', () => {
+    const to = location.hash; if (to === at || to === '#bell') return;
+    if (!w.PhoenixDialog?.dirty('output')) return route();
+    history.replaceState(null, '', at || location.pathname + location.search);
+    w.PhoenixDialog.leave('output', () => { w.PFCC.drop(); at = to; const id = to.slice(1).split('?')[0] || 'home'; if (ready) show(id); tidyHash(to); });
+  });
   // ---------- sign-in, wrong role and View as (PF-022 step 9) ----------
   const gate = $('#cxGate'), viewBar = $('#cxView');
   const showGate = (state) => { // out = signed out, role = signed in but not staff, preview = the owner looking as a member
@@ -250,12 +258,12 @@ ${who.length ? `<div class="cx-chips" style="margin-top:10px">${who.map(([n, c])
   };
   const paintView = () => { // the owner's View as strip: real owners only, always reachable so there is a way back
     if (!viewBar || !A?.session || A.role !== 'owner') return;
-    viewBar.hidden = false; const cur = A.ccView || 'owner';
+    viewBar.hidden = false; const cur = A.viewAs || 'owner';
     $$('[data-view]', viewBar).forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.view === cur)));
-    $('#cxViewN').textContent = cur === 'owner' ? 'Preview what a manager or a member sees. Requests are answered as that role; your real permissions do not change.' : `Previewing as ${cur === 'manager' ? 'a manager' : 'a member'}: the Worker answers as that role. Your real permissions do not change.`;
+    $('#cxViewN').textContent = cur === 'owner' ? 'Preview what a manager or a member sees. Requests are answered as that role; your real permissions do not change.' : `Previewing as a ${cur} on the whole site, for up to 3 hours. The Control Center answers as that role. Your real permissions do not change.`;
     viewBar.classList.toggle('on', cur !== 'owner');
   };
-  viewBar?.addEventListener('click', (ev) => { const b = ev.target.closest('[data-view]'); if (b) A.setCcView(b.dataset.view === 'owner' ? '' : b.dataset.view); });
+  viewBar?.addEventListener('click', (ev) => { const b = ev.target.closest('[data-view]'); if (b) A.setView(b.dataset.view === 'owner' ? '' : b.dataset.view); });
   (async () => {
     await A?.ready?.catch?.(() => {});
     paintView();
@@ -266,6 +274,6 @@ ${who.length ? `<div class="cx-chips" style="margin-top:10px">${who.map(([n, c])
     $$('.cx-deck', root).forEach((a) => { a.hidden = a.dataset.deck !== 'overview' && !deckTools(a.dataset.deck).length; }); // Organization has nothing for a manager
     if (!API || !A?.token) return;
     ready = true;
-    const { id, q } = hashOf(); fromQuery(q); show(id); loadAll();
+    const { id, q } = hashOf(); at = location.hash; fromQuery(q); show(id); loadAll();
   })();
 })();

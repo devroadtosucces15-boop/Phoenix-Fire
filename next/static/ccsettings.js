@@ -15,7 +15,13 @@
   const STREAM_WHAT = [['both', 'Live and posts'], ['live', 'Live only'], ['posts', 'Posts only (YouTube)']];
 
   window.PFCCSettings = ({ root, call, toast, esc, ago, empty, skel, act, repaint, active }) => {
-    const S = { data: null, dc: null, err: null, rdraft: null, busy: false, fold: null };
+    const S = { data: null, dc: null, err: null, rdraft: null, rdirty: 0, fold: null };
+    const drafts = new Map();
+    const formOf = (area) => root.querySelector(`[data-cs-form="${area}"]`);
+    const touch = (el) => { const f = el?.closest?.('[data-cs-form]'); if (f) drafts.set(f.dataset.csForm, { form: f, rev: (drafts.get(f.dataset.csForm)?.rev || 0) + 1 }); };
+    const restore = (at) => { drafts.forEach((v, area) => { const now = formOf(area); if (now && now !== v.form) now.replaceWith(v.form); }); if (at && at !== document.activeElement && [...drafts.values()].some((v) => v.form.isConnected && v.form.contains(at))) at.focus({ preventScroll: true }); };
+    const hold = (b) => { if (!b) return () => {}; const label = b.textContent; b.disabled = true; b.setAttribute('aria-busy', 'true'); b.textContent = 'Saving…'; return () => { b.disabled = false; b.removeAttribute('aria-busy'); b.textContent = label; }; };
+    window.PhoenixDialog?.guard('settings', () => drafts.size > 0 || S.rdirty > 0);
     const sel = (list, cur) => list.map(([v, l]) => `<option value="${esc(v)}"${String(v) === String(cur) ? ' selected' : ''}>${esc(l)}</option>`).join('');
     const chs = () => S.dc?.channels || [], roles = () => S.dc?.roles || [];
     // a channel picker from the server's channel list; an id the list does not know stays selectable (nothing is dropped silently)
@@ -25,7 +31,7 @@
     const UI = window.PFCCUI, ICON = { bot: '🤖', routes: '🔀', rush: '⚡', tools: '🛠️', profanity: '🧼', stream_sources: '📡', recruitment: '📋', matchAlert: '🚨', streams: '📺', effects: '✨', points: '🏅' };
     let ci = 0;
     const lock = (A) => (A.canWrite ? '' : ' disabled');
-    const save = (A) => `<div class="cc-actions"><button class="chip on" type="submit"${A.canWrite && !S.busy ? '' : ' disabled'}>Save</button>${A.canWrite ? '' : '<span class="muted small">Only the owner changes this; you can see it.</span>'}</div>`;
+    const save = (A) => `<div class="cc-actions"><button class="chip on" type="submit"${A.canWrite ? '' : ' disabled'}>Save</button>${A.canWrite ? '' : '<span class="muted small">Only the owner changes this; you can see it.</span>'}</div>`;
     const card = (key, A, body, swHtml = '') => UI.card({ id: 's:' + key, icon: ICON[key] || '⚙️', title: esc(A.label), sub: esc(A.summary), plain: true, i: ci++, attrs: `data-area="${esc(key)}"`, sw: swHtml,
       chips: [UI.pill(A.level === 'owner' ? 'Owner only' : 'Managers', A.level === 'owner' ? 'hot' : ''), A.canWrite ? '' : UI.pill('View only', 'bad')], body });
 
@@ -61,7 +67,7 @@ ${A.canWrite ? `<form data-cs-form="points_spend" class="cc-form"><h4>Record a s
         const list = Array.isArray(A.value) ? A.value : [];
         return `${list.length ? `<div class="tablewrap"><table class="tbl cc-tbl cu-rows"><caption class="sr">Announcement channels</caption><thead><tr><th scope="col">Channel</th><th scope="col">Platform</th><th scope="col">Announces</th><th scope="col">Posts in</th><th scope="col"></th></tr></thead><tbody>${list.map((r) => `<tr><td><b>${esc(r.label || r.handle)}</b><div class="muted small">${esc(r.scope)}</div></td><td>${esc(r.platform)}</td><td class="small">${[r.want_live ? 'live' : '', r.want_posts ? 'posts' : ''].filter(Boolean).join(' + ')}</td><td class="small">${esc(chs().find((c) => c.id === r.channel_id)?.name ? '#' + chs().find((c) => c.id === r.channel_id).name : 'ID ' + r.channel_id)}</td><td class="r">${A.canWrite ? `<button type="button" class="chip danger" data-cs-rmsrc="${esc(r.id)}">Remove</button>` : ''}</td></tr>`).join('')}</tbody></table></div>` : '<p class="muted small">No sources yet.</p>'}
 ${A.canWrite ? `<form data-cs-form="stream_sources" class="cc-form"><h4>Add a source</h4><div class="cc-cols"><label class="small">Channel link <input name="link" required placeholder="Twitch, YouTube (@handle) or Kick link"></label><label class="small">Name <input name="name" maxlength="40"></label>
-<label class="small">Announces <select name="what">${sel(STREAM_WHAT, 'both')}</select></label><label class="small">Post in ${chSel('channel', '', 'The live alerts channel from the Organization config')}</label><label class="small">Whose <select name="source"><option value="main">The club</option><option value="contributor">A member</option></select></label></div><div class="cc-actions"><button class="chip on" type="submit"${S.busy ? ' disabled' : ''}>Add source</button></div></form>` : ''}`;
+<label class="small">Announces <select name="what">${sel(STREAM_WHAT, 'both')}</select></label><label class="small">Post in ${chSel('channel', '', 'The live alerts channel from the Organization config')}</label><label class="small">Whose <select name="source"><option value="main">The club</option><option value="contributor">A member</option></select></label></div><div class="cc-actions"><button class="chip on" type="submit">Add source</button></div></form>` : ''}`;
       },
     };
     const routing = (A) => {
@@ -74,7 +80,7 @@ ${A.canWrite ? `<form data-cs-form="stream_sources" class="cc-form"><h4>Add a so
 <td>${A.canWrite ? `<button class="chip danger" type="button" data-cs-rtdel="${i}" aria-label="Remove rule ${i + 1}">✕</button>` : ''}</td></tr>`; }).join('');
       return card('routes', A, `<p class="muted small">One table for where alerts go: <b>what happens</b> → <b>who</b> is told → <b>how</b> (Discord DM, a channel post, tagging a group or @everyone) → <b>where</b>. An action with no rules keeps its built-in behaviour; once it has rules, only those rules run for it. Members’ own alert settings still apply to DMs.</p>
 ${rows ? `<div class="tablewrap"><table class="tbl cc-tbl cu-rows"><caption class="sr">Notification rules</caption><thead><tr><th scope="col">On</th><th scope="col">When this happens</th><th scope="col">Tell</th><th scope="col">How</th><th scope="col">Where</th><th scope="col"></th></tr></thead><tbody>${rows}</tbody></table></div>` : empty('🔀', 'No rules yet', 'Everything uses its built-in behaviour. Add a rule to take control of one action.')}
-<div class="cc-actions">${A.canWrite ? `<button class="chip" type="button" data-cs-rtadd>➕ Add rule</button><button class="chip on" type="button" data-cs-rtsave${S.busy ? ' disabled' : ''}>Save routing</button>` : '<span class="muted small">Managers and the owner change this.</span>'}</div>`);
+<div class="cc-actions">${A.canWrite ? `<button class="chip" type="button" data-cs-rtadd>➕ Add rule</button><button class="chip on" type="button" data-cs-rtsave>Save routing</button>` : '<span class="muted small">Managers and the owner change this.</span>'}</div>`);
     };
     function html() {
       if (S.err) return empty('⚠️', 'Could not load the bot settings', S.err);
@@ -83,16 +89,26 @@ ${rows ? `<div class="tablewrap"><table class="tbl cc-tbl cu-rows"><caption clas
       const fold = S.fold ? `<pre class="muted small cs-fold">${esc(JSON.stringify(S.fold, null, 1))}</pre>` : '';
       return `<p class="muted small">Every bot setting in one place. Open a card to change it.  The owner keeps the bot’s look and the Organization; managers run the rest. Every save is recorded in the Audit log. Command rules are in <b>Bot commands</b>.</p>
 <div class="cu-grid">${order.filter((k) => A[k]).map((k) => (k === 'routes' ? routing(A[k]) : card(k, A[k], FORMS[k](A[k]), k === 'recruitment' ? UI.sw('name="open" form="cs-recruitment" data-cs-auto' + (A[k].canWrite ? '' : ' disabled'), !!(A[k].value || {}).open, 'Trials are open') : ''))).join('')}</div>
-${UI.card({ id: 's:fold', icon: '🧳', title: 'Bring the old settings across', sub: 'Copies the old channel and ping-role settings into the Organization config so nothing reads two places. Safe to run again.', plain: true, i: ci++, body: `<div class="cc-actions"><button type="button" class="chip" data-cs-fold${S.busy ? ' disabled' : ''}>Fold in the old settings</button></div>${fold}` })}`;
+${UI.card({ id: 's:fold', icon: '🧳', title: 'Bring the old settings across', sub: 'Copies the old channel and ping-role settings into the Organization config so nothing reads two places. Safe to run again.', plain: true, i: ci++, body: `<div class="cc-actions"><button type="button" class="chip" data-cs-fold>Fold in the old settings</button></div>${fold}` })}`;
     }
     async function load() {
       try {
         const [data, dc] = await Promise.all([call('/api/controlcenter/settings'), call('/api/controlcenter/discord').catch((er) => ({ ready: false, error: er.message }))]);
-        S.data = data; S.dc = dc; S.err = null; S.rdraft = (data.areas.routes?.value?.rules || []).map((r) => ({ ...r }));
+        S.data = data; S.dc = dc; S.err = null; if (!S.rdirty) S.rdraft = (data.areas.routes?.value?.rules || []).map((r) => ({ ...r }));
       } catch (er) { S.err = er.message; }
       if (active()) repaint();
     }
-    const post = async (area, body, msg) => { S.busy = true; repaint(); try { const r = await call(`/api/controlcenter/settings/${area}`, body); S.data.areas[area].value = r.value; if (area === 'routes') S.rdraft = (r.value.rules || []).map((x) => ({ ...x })); toast(r.unchanged ? 'Nothing changed' : msg || 'Saved: applies now'); } finally { S.busy = false; repaint(); } };
+    const post = async (area, body, msg, btn, form = area) => {
+      const rev = drafts.get(form)?.rev, rrev = S.rdirty, free = hold(btn);
+      try {
+        const r = await call(`/api/controlcenter/settings/${area}`, body); S.data.areas[area].value = r.value;
+        if (area === 'routes') { if (S.rdirty === rrev) { S.rdirty = 0; S.rdraft = (r.value.rules || []).map((x) => ({ ...x })); } } else if (form && drafts.get(form)?.rev === rev) drafts.delete(form);
+        toast(r.unchanged ? 'Nothing changed' : msg || 'Saved: applies now');
+      } finally { free(); }
+      if (active()) repaint();
+    };
+    const tracks = async (area, body, btn) => { const free = hold(btn); try { await call('/api/points/admin/' + area.slice(7), body); drafts.delete(area); toast({ points_spend: 'Spend recorded', points_gift: 'Gift recorded', points_refund: 'Refund recorded' }[area]); } finally { free(); } await load(); };
+    const unswitch = () => { const sw = root.querySelector('[data-cs-auto]'), on = !!S.data.areas.recruitment?.value?.open; if (sw && sw.checked !== on) { sw.checked = on; sw.closest('.cu-card')?.classList.toggle('is-on', on); } };
     const readRoutes = () => root.querySelectorAll('tr[data-rt]').forEach((tr) => {
       const g = (f) => tr.querySelector(`[data-rf="${f}"]`), r = S.rdraft[+tr.dataset.rt]; if (!r) return;
       r.on = g('on').checked; r.action = g('action').value; r.group = g('group').value; r.method = g('method').value; r.role = g('role')?.value ?? '';
@@ -116,21 +132,23 @@ ${UI.card({ id: 's:fold', icon: '🧳', title: 'Bring the old settings across', 
     };
     root.addEventListener('submit', (ev) => {
       const f = ev.target.closest('[data-cs-form]'); if (!f || !active()) return; ev.preventDefault();
-      const area = f.dataset.csForm; act(() => (/^points_(spend|gift|refund)$/.test(area) ? call('/api/points/admin/' + area.slice(7), body[area](new FormData(f))).then(() => { toast({ points_spend: 'Spend recorded', points_gift: 'Gift recorded', points_refund: 'Refund recorded' }[area]); return load(); }) : post(area, body[area](new FormData(f)), area === 'stream_sources' ? 'Source added' : undefined)));
+      const area = f.dataset.csForm, btn = ev.submitter || f.querySelector('[type=submit]'), data = body[area](new FormData(f)); if (btn?.disabled) return area === 'recruitment' ? unswitch() : undefined;
+      act(() => (/^points_(spend|gift|refund)$/.test(area) ? tracks(area, data, btn) : post(area, data, area === 'stream_sources' ? 'Source added' : undefined, btn).catch((er) => { if (area === 'recruitment') unswitch(); throw er; })));
     });
     root.addEventListener('click', (ev) => {
       if (!active()) return; const t = ev.target.closest('button'); if (!t) return;
-      if (t.hasAttribute('data-cs-rtadd')) { readRoutes(); S.rdraft.push({ action: Object.keys(S.data.areas.routes.value.actions)[0], group: 'everyone', method: 'channel', channel: '', on: true }); repaint(); }
-      else if (t.dataset.csRtdel !== undefined) { readRoutes(); S.rdraft.splice(+t.dataset.csRtdel, 1); repaint(); }
-      else if (t.hasAttribute('data-cs-rtsave')) act(async () => { readRoutes(); await post('routes', { rules: S.rdraft }, 'Routing saved'); });
-      else if (t.dataset.csRmsrc !== undefined) act(async () => { if (!confirm('Stop announcing this channel? You can add it again later.')) return; await post('stream_sources', { action: 'remove', id: Number(t.dataset.csRmsrc) }, 'Source removed'); });
-      else if (t.hasAttribute('data-cs-prizeadd')) { root.querySelector('[data-prizes]')?.insertAdjacentHTML('beforeend', S.prizeRow({ name: '', cost: '', status: 'placeholder', note: '' }, { canWrite: true })); }
-      else if (t.hasAttribute('data-cs-prizedel')) { t.closest('tr')?.remove(); }
+      if (t.hasAttribute('data-cs-rtadd')) { readRoutes(); S.rdraft.push({ action: Object.keys(S.data.areas.routes.value.actions)[0], group: 'everyone', method: 'channel', channel: '', on: true }); S.rdirty++; repaint(); }
+      else if (t.dataset.csRtdel !== undefined) { readRoutes(); S.rdraft.splice(+t.dataset.csRtdel, 1); S.rdirty++; repaint(); }
+      else if (t.hasAttribute('data-cs-rtsave')) act(async () => { readRoutes(); await post('routes', { rules: S.rdraft }, 'Routing saved', t); });
+      else if (t.dataset.csRmsrc !== undefined) act(async () => { if (!confirm('Stop announcing this channel? You can add it again later.')) return; await post('stream_sources', { action: 'remove', id: Number(t.dataset.csRmsrc) }, 'Source removed', t, null); });
+      else if (t.hasAttribute('data-cs-prizeadd')) { root.querySelector('[data-prizes]')?.insertAdjacentHTML('beforeend', S.prizeRow({ name: '', cost: '', status: 'placeholder', note: '' }, { canWrite: true })); touch(t); }
+      else if (t.hasAttribute('data-cs-prizedel')) { touch(t); t.closest('tr')?.remove(); }
       else if (t.hasAttribute('data-cs-season')) act(async () => { const label = prompt('Name of the new season (blank = the next number). Every member starts at 0; this season is archived.'); if (label === null) return; if (prompt('Type RESET to confirm') !== 'RESET') return; await call('/api/points/admin/reset-season', { label, confirm: 'RESET' }); toast('New season started'); await load(); });
-      else if (t.hasAttribute('data-cs-fold')) act(async () => { S.busy = true; repaint(); try { S.fold = await call('/api/controlcenter/settings/fold-legacy', {}); toast('Old settings folded in'); await load(); } finally { S.busy = false; repaint(); } });
+      else if (t.hasAttribute('data-cs-fold')) act(async () => { const free = hold(t); try { S.fold = await call('/api/controlcenter/settings/fold-legacy', {}); toast('Old settings folded in'); await load(); } finally { free(); } });
     });
-    root.addEventListener('change', (ev) => { if (active() && ev.target.matches('[data-cs-auto]')) { ev.target.closest('.cu-card')?.classList.toggle('is-on', ev.target.checked); document.getElementById(ev.target.getAttribute('form'))?.requestSubmit(); return; } if (active() && ev.target.closest('tr[data-rt]')) { readRoutes(); if (['group', 'method'].includes(ev.target.dataset.rf)) repaint(); } });
-    return { S, html, load };
+    root.addEventListener('input', (ev) => { if (active() && !ev.target.matches('[data-cs-auto]')) touch(ev.target); });
+    root.addEventListener('change', (ev) => { if (active() && !ev.target.matches('[data-cs-auto]')) touch(ev.target); if (active() && ev.target.matches('[data-cs-auto]')) { ev.target.closest('.cu-card')?.classList.toggle('is-on', ev.target.checked); document.getElementById(ev.target.getAttribute('form'))?.requestSubmit(); return; } if (active() && ev.target.closest('tr[data-rt]')) { readRoutes(); S.rdirty++; if (['group', 'method'].includes(ev.target.dataset.rf)) repaint(); } });
+    return { S, html, load, restore };
   };
 
   // ---------- Audit: one feed ----------

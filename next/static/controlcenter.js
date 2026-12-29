@@ -52,8 +52,7 @@
     const close = () => { dlg.remove(); d.removeEventListener('keydown', onKey); }, onKey = (e) => { if (e.key === 'Escape') close(); };
     dlg.addEventListener('click', (e) => {
       if (e.target === dlg || e.target.closest('[data-x]')) return close(); const b = e.target.closest('[data-v]'); if (!b) return;
-      try { if (b.dataset.v) { localStorage.setItem('phoenix.viewas', b.dataset.v); localStorage.setItem('phoenix.viewas.t', String(Date.now())); } else { localStorage.removeItem('phoenix.viewas'); localStorage.removeItem('phoenix.viewas.t'); } } catch {}
-      location.href = goTo(k);
+      A.setView(b.dataset.v, goTo(k));
     });
     d.addEventListener('keydown', onKey); d.body.appendChild(dlg); dlg.querySelector('[data-v]').focus();
   }
@@ -177,10 +176,12 @@ ${byApp.length ? `<div class="cu-groups">${byApp.map(([a, list]) => `<section><h
     else if (S.panel === 'settings') body = CS ? CS.html() : empty('⚠️', 'Bot settings', 'The settings panel did not load.');
     else if (S.panel === 'audit') body = AU ? AU.html() : auditPanel();
     else body = outputPanel(cur[3]);
+    const at = d.activeElement;
     const keep = d.activeElement?.matches?.('[data-q],[data-flagq]') ? d.activeElement.hasAttribute('data-q') ? 'data-q' : 'data-flagq' : null, pos = keep ? d.activeElement.selectionStart : 0;
     root.innerHTML = `${shell ? '' : `<nav class="cc-slicer" role="tablist" aria-label="Control Center panels">${PANELS.map(([k, e, t]) => `<button type="button" role="tab" class="chip${S.panel === k ? ' on' : ''}" aria-selected="${S.panel === k}" data-panel="${k}">${e} ${t}${counts[k] != null ? ` <small>${counts[k]}</small>` : ''}</button>`).join('')}</nav>`}
 <section class="cc-panel cu-panel${S.enter ? ' cu-enter' : ''}" id="ccPanel" role="tabpanel" aria-label="${esc(cur[2])}">${body}</section>`;
     S.enter = false; S.anim = null; S.closing = null;
+    if (S.panel === 'settings') CS?.restore(at);
     if (keep) { const el = root.querySelector(`[${keep}]`); if (el) { el.focus(); try { el.setSelectionRange(pos, pos); } catch {} } }
   }
 
@@ -192,18 +193,23 @@ ${byApp.length ? `<div class="cu-groups">${byApp.map(([a, list]) => `<section><h
   };
   const loadDiscord = async () => { if (S.discord) return; try { S.discord = await call('/api/controlcenter/discord'); } catch (er) { S.discord = { ready: false, error: er.message }; } paint(); };
   const find = (key) => S.data.items.find((i) => i.key === key);
+  const changed = () => !!S.draft && JSON.stringify(S.draft) !== S.base;
+  const drop = () => { S.edit = null; S.draft = null; };
+  const leave = (go) => (window.PhoenixDialog ? window.PhoenixDialog.leave('output', go) : go());
+  window.PhoenixDialog?.guard('output', changed);
   const closeEdit = () => { const key = S.edit, card = key && root.querySelector(`.cu-card[data-key="${CSS.escape(key)}"]`); if (!card) { S.edit = null; S.draft = null; return paint(); } card.setAttribute('data-closing', ''); card.removeAttribute('data-open'); setTimeout(() => { S.edit = null; S.draft = null; paint(); }, 230); };
-  const openEdit = (key) => { if (S.edit === key) return closeEdit(); const i = find(key); S.edit = key; S.anim = key; S.draft = { enabled: rowOf(i).enabled, rules: JSON.parse(JSON.stringify(rules(i))) }; paint(); loadDiscord(); const el = root.querySelector(`.cu-card[data-key="${CSS.escape(key)}"]`); el?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); };
+  const openEdit = (key) => { if (S.edit === key) return leave(closeEdit); if (changed()) return leave(() => { drop(); openEdit(key); }); const i = find(key); S.edit = key; S.anim = key; S.draft = { enabled: rowOf(i).enabled, rules: JSON.parse(JSON.stringify(rules(i))) }; S.base = JSON.stringify(S.draft); paint(); loadDiscord(); const el = root.querySelector(`.cu-card[data-key="${CSS.escape(key)}"]`); el?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); };
   const save = (i) => act(async () => { const res = await call('/api/controlcenter/save', { key: i.key, enabled: S.draft.enabled, rules: S.draft.rules }); const row = res.row, def = row.enabled && JSON.stringify(row.rules) === JSON.stringify(rules({ row: null })); i.row = def ? null : { enabled: row.enabled, rules: row.rules, updated_at: Date.now() }; S.edit = null; S.draft = null; toast('Saved: applies now'); await load(); });
   const toggle = (arr, v) => (arr.includes(v) ? arr.filter((x) => x !== v) : [...arr, v]);
 
   root.addEventListener('click', (ev) => {
     const t = ev.target.closest('button'); if (!t) return; const k = t.dataset;
+    if (k.panel && changed()) return leave(() => { drop(); t.click(); });
     if (k.panel) { S.panel = k.panel; S.enter = true; S.edit = null; S.draft = null; history.replaceState(null, '', `#${k.panel}`); paint(); if (k.panel === 'org' && OP && !OP.O.cfg) OP.load(); if (k.panel === 'settings' && CS && !CS.S.data) CS.load(); if (k.panel === 'audit' && AU && AU.S.items === null) AU.load(); return; }
     if (k.edit) return openEdit(k.edit);
     if (k.statebtn !== undefined) { S.state = k.statebtn; return paint(); }
     if ('sync' in k) return act(async () => { t.disabled = true; try { const r = await call('/api/bot/commands/sync', {}); toast(`Synced ${r.count} command${r.count === 1 ? '' : 's'} to Discord`); } finally { t.disabled = false; } });
-    if ('close' in k) return closeEdit();
+    if ('close' in k) return leave(closeEdit);
     if (k.lvl) { const [flag, level] = k.lvl.split(':'); if (level === 'public' && !confirm(`Show “${nice(flag)}” to everyone, signed in or not, from the next page load?`)) return; return act(async () => { const prev = S.data.flags.live[flag]; const r = await call('/api/admin/flags', { name: flag, level }); S.data.flags.live = r.flags; if (prev !== level) S.undo.push({ name: flag, level: prev }); paint(); toast(`${nice(flag)}: ${LV_SHORT[level] || level}`); }); }
     if ('undo' in k) return act(async () => { const u = S.undo.pop(); if (!u) return; const r = await call('/api/admin/flags', { name: u.name, level: u.level }); S.data.flags.live = r.flags; paint(); toast(`${u.name}: back to ${u.level}`); });
     if (k.show) return showMe(k.show);
@@ -225,7 +231,7 @@ ${byApp.length ? `<div class="cu-groups">${byApp.map(([a, list]) => `<section><h
       const card = t.closest('.cu-card'); card?.classList.toggle('is-on', on); card?.classList.toggle('is-off', !on);
       return act(async () => { try { const r = await call('/api/admin/flags', { name: flag, level }); S.data.flags.live = r.flags; } catch (er) { t.checked = !on; card?.classList.toggle('is-on', !on); card?.classList.toggle('is-off', on); throw er; } if (prev !== level) S.undo.push({ name: flag, level: prev }); toast(`${nice(flag)}: ${on ? LV_SHORT[level] || level : 'off'}`); setTimeout(paint, 320); });
     }
-    if (k.sw) { const i = find(k.sw), on = t.checked, card = t.closest('.cu-card'); card?.classList.toggle('is-on', on); card?.classList.toggle('is-off', !on); if (S.draft && S.edit === i.key) S.draft.enabled = on;
+    if (k.sw) { const i = find(k.sw), on = t.checked, card = t.closest('.cu-card'); card?.classList.toggle('is-on', on); card?.classList.toggle('is-off', !on); if (S.draft && S.edit === i.key) { S.draft.enabled = on; S.base = JSON.stringify({ ...JSON.parse(S.base), enabled: on }); }
       return act(async () => { try { await call('/api/controlcenter/save', { key: i.key, enabled: on, rules: rules(i) }); } catch (er) { t.checked = !on; card?.classList.toggle('is-on', !on); card?.classList.toggle('is-off', on); throw er; } i.row = { ...(i.row || {}), enabled: on, rules: rules(i), updated_at: Date.now() }; toast(`${i.name}: ${on ? 'on' : 'off'}`); setTimeout(paint, 320); window.dispatchEvent(new CustomEvent('pfcc:data')); }); }
     if (!S.draft) return;
     const dr = S.draft, r = dr.rules;
@@ -251,7 +257,7 @@ ${byApp.length ? `<div class="cu-groups">${byApp.map(([a, list]) => `<section><h
 
   // the shell drives the panel: PFCC.go('audit') or a #hash change; PFCC.data() hands the loaded registry and audit to the dashboard (one data layer)
   const go = (k) => { if (!PANELS.some(([p]) => p === k)) return false; S.panel = k; S.enter = true; S.edit = null; S.draft = null; paint(); if (k === 'org' && OP && S.data) OP.load(); if (k === 'settings' && CS && !CS.S.data) CS.load(); if (k === 'audit' && AU && AU.S.items === null) AU.load(); return true; };
-  window.PFCC = { go, data: () => S.data, reload: () => load(), ready: null };
+  window.PFCC = { go, drop, data: () => S.data, reload: () => load(), ready: null };
   window.addEventListener('hashchange', () => { if (!shell) go(location.hash.slice(1)); });
   (async () => {
     await A.ready?.catch?.(() => {});

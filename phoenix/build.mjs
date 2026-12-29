@@ -94,7 +94,7 @@ try {
   const htmls = fs.readdirSync(out).filter((f) => f.endsWith('.html'));
   const swap = await import(pathToFileURL(path.join(stage, 'next/lib/swap.mjs')).href); const { emitSwap } = swap;
   const api = emitSwap({ out, root: stage, classic, pages: htmls });
-  fs.writeFileSync(path.join(out, 'sw.js'), fs.readFileSync(path.join(out, 'sw.js'), 'utf8').replace(/nx-v2/g, 'pf-v2')); // pf-v2: new cache name so installed browsers drop the old smooth.js (search-palette freeze fix)
+  fs.writeFileSync(path.join(out, 'sw.js'), fs.readFileSync(path.join(out, 'sw.js'), 'utf8').replace(/nx-v2/g, 'pf-v3')); // pf-v3: new cache name so installed browsers drop the files saved before their names carried a version
   fs.rmSync(path.join(out, 'sitemap.xml'), { force: true });
   const mf = path.join(out, 'manifest.webmanifest'); fs.writeFileSync(mf, fs.readFileSync(mf, 'utf8').replace('"phoenix-fire-next"', '"phoenix-fire"').replace('"short_name":"PHOENIX"', '"short_name":"PHOENIX"'));
   console.log(`phoenix: ${api.length} api files, sw.js, offline/404`);
@@ -164,6 +164,8 @@ try {
     const stubs = emitLegacyStubs({ out, players: (data.players || []).map((p) => ({ id: p.id, k: p.k })) });
     console.log(`phoenix: ${Object.keys(stubs).length} legacy redirect stubs`);
   }
+  const { stampAssets } = await import(pathToFileURL(path.join(stage, 'next/lib/version.mjs')).href);
+  console.log(`phoenix: ${stampAssets(out)} file references carry a version`);
   console.log(`phoenix: ${pages} pages -> ${path.relative(repo, out)}`);
   // 6. guard: next/ and web/ are shared sources themed here; the output must not show another club's name or palette
   assertNoLeaks(out, (m) => { console.error(m); process.exitCode = 1; });

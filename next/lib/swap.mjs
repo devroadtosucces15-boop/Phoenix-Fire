@@ -48,6 +48,7 @@ const put = async (name, req, res) => {
   if (!res || !(res.ok || res.type === 'opaque')) return;
   const c = await caches.open(name);
   await c.put(req, res.clone());
+  if (/[?&]v=/.test(req.url)) for (const k of await c.keys()) if (k.url !== req.url && k.url.split('?')[0] === req.url.split('?')[0]) await c.delete(k);
   trim(name);
 };
 const networkFirst = async (req, fallback) => {
@@ -56,13 +57,13 @@ const networkFirst = async (req, fallback) => {
     put(PAGES, req, res);
     return res;
   } catch {
-    return (await caches.match(req)) || (fallback ? caches.match(new URL(fallback, self.registration.scope)) : Response.error());
+    return (await caches.match(req)) || (await caches.match(req, { ignoreSearch: true })) || (fallback ? caches.match(new URL(fallback, self.registration.scope)) : Response.error());
   }
 };
 const staleWhileRevalidate = async (req) => {
   const hit = await caches.match(req);
   const fresh = fetch(req).then((res) => { put(MEDIA, req, res); return res; }).catch(() => null);
-  return hit || (await fresh) || Response.error();
+  return hit || (await fresh) || (await caches.match(req, { ignoreSearch: true })) || Response.error();
 };
 
 self.addEventListener('fetch', (e) => {

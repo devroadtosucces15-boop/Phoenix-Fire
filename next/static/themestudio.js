@@ -77,4 +77,5 @@
   // the saved look from the Worker: one small public read, never blocks the page, a failure keeps what is already there
   const go = () => { if (!w.NOREX_API) return; fetch(String(w.NOREX_API).replace(/\/$/, '') + '/api/site/theme', { credentials: 'omit' }).then((r) => (r.ok ? r.json() : null)).then((j) => { if (!j || typeof j !== 'object') return; cfg = clean(j); store(cfg); apply(cfg); }).catch(() => {}); };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
+  addEventListener('pageshow', (e) => { if (!e.persisted || w.PhoenixDialog?.dirty('theme')) return; const c = cached(); if (c) cfg = clean(c); apply(cfg); go(); });
 })();

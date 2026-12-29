@@ -498,7 +498,7 @@ ${signed() ? '' : '<p class="tiny muted">🔐 Sign in to compare with your saved
   });
   bxb.addEventListener('change', (e) => { if (e.target.matches('[data-level], [data-body]')) { dragging = false; draw(); } });
   bxb.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.matches('[data-bxtitle]') && signed()) { e.preventDefault(); save(false); } });
-  addEventListener('beforeunload', (e) => { if (dirty()) { e.preventDefault(); e.returnValue = ''; } });
+  window.PhoenixDialog?.guard('build', dirty);
 
   // ---------- a build's read-only sheet (Pro build detail + My builds peek): archetype, attributes, points ----------
   function sheet(c, opts = {}) {

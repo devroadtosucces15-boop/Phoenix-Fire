@@ -20,20 +20,30 @@
   if (!session) { ls.set(KEY, null); ls.set(OLD, null); }
   const role = session ? (session.role ?? (session.adm ? 'manager' : 'member')) : 'guest';
   const realAs = role === 'guest' ? 'guest' : role === 'manager' || role === 'owner' ? 'owner' : 'member'; // the page's two member tiers; the server enforces the real rules
-  // 👁️ "Preview as" (#53): the owner can look at the site as a member or a guest (menu, gated blocks). Display only – the server still sees the owner.
-  const viewAs = realAs === 'owner' && ['member', 'guest'].includes(ls.get('phoenix.viewas')) ? ls.get('phoenix.viewas') : '';
-  const as = viewAs || realAs;
-  // PF-022 step 9 – Control Center roles: owner, manager, member (guests and members use none of it). The owner can preview the Control Center as a manager or a member
-  // (phoenix.cc.viewas): the page shows what that role sees AND the requests carry X-View-As, so the Worker answers as that role. Real permissions never change.
-  const ccView = role === 'owner' && ['manager', 'member'].includes(ls.get('phoenix.cc.viewas')) ? ls.get('phoenix.cc.viewas') : '';
+  // 👁️ "Preview as" (#53): one choice for the whole site (phoenix.viewas). The owner can look at it as a manager, a member or a guest, a manager as a member or a guest.
+  const VIEWS = role === 'owner' ? ['manager', 'member', 'guest'] : realAs === 'owner' ? ['member', 'guest'] : [];
+  const viewAs = VIEWS.includes(ls.get('phoenix.viewas')) ? ls.get('phoenix.viewas') : '';
+  const as = viewAs === 'manager' ? 'owner' : viewAs || realAs;
+  // PF-022 step 9 – Control Center roles: owner, manager, member (guests and members use none of it). While the owner previews, the Control Center
+  // shows what that role sees AND its requests carry X-View-As, so the Worker answers as that role. Real permissions never change.
+  const ccView = role !== 'owner' || !viewAs ? '' : viewAs === 'manager' ? 'manager' : 'member';
   const ccRole = !session ? null : ccView || (viewAs ? 'member' : role === 'owner' || role === 'manager' ? role : 'member'); // the role the Control Center treats you as
-  const setCcView = (v) => { ls.set('phoenix.cc.viewas', v || null); location.reload(); };
+  const setView = (v, to) => { const on = VIEWS.includes(v); ls.set('phoenix.viewas', on ? v : null); ls.set('phoenix.viewas.t', on ? String(Date.now()) : null); if (to) location.href = to; else location.reload(); };
   const loginUrl = () => { keepHash(); return `${API}/auth/login?return=${encodeURIComponent(location.href.split('#')[0])}`; };
   const logout = () => { ls.set(KEY, null); ls.set(OLD, null); ss.set('nx.me', null); location.href = 'index.html'; };
-  const call = async (path, opt = {}) => { const r = await fetch(API + path, { ...opt, headers: { ...(opt.headers || {}), ...(session ? { Authorization: 'Bearer ' + session.token } : {}), ...(ccView && /staff-controlcenter/.test(location.pathname) ? { 'X-View-As': ccView } : {}) }, cache: 'no-store' }); if (!r.ok) { let m = ''; try { m = (await r.json()).error || ''; } catch {} const e = new Error(m || path + ' ' + r.status); e.status = r.status; throw e; } return r.json(); };
+  const call = async (path, opt = {}) => { const r = await fetch(API + path, { ...opt, headers: { ...(opt.headers || {}), ...(session ? { Authorization: 'Bearer ' + session.token } : {}), ...(ccView && /staff-controlcenter/.test(location.pathname) ? { 'X-View-As': ccView } : {}) }, cache: 'no-store' }); if (!r.ok) { let m = ''; try { m = (await r.json()).error || ''; } catch {} const e = new Error(m || path + ' ' + r.status); e.status = r.status; throw e; } if (opt.method && opt.method !== 'GET') { wrote = Date.now(); ss.set('nx.wrote', String(wrote)); } return r.json(); };
+  const LOOK = () => [ls.get(KEY) || '', ls.get('phoenix.viewas') || ''].join('|');
+  const born = Date.now(), look = LOOK(); let wrote = 0;
+  addEventListener('pageshow', (e) => {
+    if (!e.persisted) return;
+    const changed = LOOK() !== look, elsewhere = (+ss.get('nx.wrote') || 0) > Math.max(born, wrote);
+    if (!changed && !elsewhere && Date.now() - born < 10 * 60e3) return;
+    if (window.PhoenixDialog?.dirty()) { if (changed) window.NorexMotion?.toast('Your sign-in or preview changed. Copy your unsaved text, then reload this page.', { kind: 'err' }); return; }
+    location.reload();
+  });
   let cached = null; try { cached = JSON.parse(ss.get('nx.me') || 'null'); } catch {}
   if (cached && (!session || cached.u !== session.u)) cached = null;
-  const Auth = window.NorexAuth = { session, token: session?.token ?? null, role, as, realAs, viewAs, ccRole, ccView, setCcView, player: cached?.player ?? null, name: session?.n ?? '', avatar: session?.a ?? '', loginUrl, logout, call };
+  const Auth = window.NorexAuth = { session, token: session?.token ?? null, role, as, realAs, viewAs, views: VIEWS, ccRole, ccView, setView, player: cached?.player ?? null, name: session?.n ?? '', avatar: session?.a ?? '', loginUrl, logout, call };
   // who is this member in the club? (approved claim = their player card)
   Auth.ready = !session ? Promise.resolve() : call('/api/me').then((m) => {
     const claim = m.claim && m.claim.status === 'approved' ? m.claim.player : null;
