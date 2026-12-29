@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-12-29T21:30:50.402Z",
+ "fetchedAt": "2026-12-29T21:40:44.218Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -220,6 +220,42 @@
    "prevGoals6": "0",
    "prevGoals7": "0",
    "prevGoals8": "0",
+   "prevGoals9": "0",
+   "prevGoals10": "0",
+   "favoritePosition": "midfielder"
+  },
+  {
+   "name": "leo77romano",
+   "gamesPlayed": "37",
+   "winRate": "54",
+   "goals": "14",
+   "assists": "12",
+   "cleanSheetsDef": "0",
+   "cleanSheetsGK": "0",
+   "shotSuccessRate": "26",
+   "passesMade": "427",
+   "passSuccessRate": "74",
+   "ratingAve": "7.3",
+   "tacklesMade": "48",
+   "tackleSuccessRate": "56",
+   "proName": "Leo",
+   "proPos": "14",
+   "proStyle": "0",
+   "proHeight": "182",
+   "proNationality": "27",
+   "proOverall": "82",
+   "proOverallStr": "82",
+   "manOfTheMatch": "3",
+   "redCards": "0",
+   "prevGoals": "0",
+   "prevGoals1": "0",
+   "prevGoals2": "0",
+   "prevGoals3": "0",
+   "prevGoals4": "0",
+   "prevGoals5": "0",
+   "prevGoals6": "1",
+   "prevGoals7": "0",
+   "prevGoals8": "1",
    "prevGoals9": "0",
    "prevGoals10": "0",
    "favoritePosition": "midfielder"
@@ -658,7 +694,7 @@
   }
  ],
  "positionCount": {
-  "midfielder": 7,
+  "midfielder": 8,
   "goalkeeper": 1,
   "forward": 4,
   "defender": 2
@@ -709,6 +745,17 @@
    "favoritePosition": "defender"
   },
   {
+   "name": "leo77romano",
+   "proPos": "25",
+   "gamesPlayed": "249",
+   "goals": "49",
+   "assists": "30",
+   "manOfTheMatch": "10",
+   "ratingAve": "7.2",
+   "prevGoals": "0",
+   "favoritePosition": "forward"
+  },
+  {
    "name": "ImVietSoWhat",
    "proPos": "14",
    "gamesPlayed": "34",
@@ -722,18 +769,18 @@
   {
    "name": "HristoNL",
    "proPos": "14",
-   "gamesPlayed": "420",
+   "gamesPlayed": "421",
    "goals": "219",
-   "assists": "333",
+   "assists": "334",
    "manOfTheMatch": "14",
    "ratingAve": "7.2",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
    "name": "schivera",
    "proPos": "5",
-   "gamesPlayed": "356",
+   "gamesPlayed": "357",
    "goals": "86",
    "assists": "67",
    "manOfTheMatch": "31",
@@ -788,10 +835,10 @@
   {
    "name": "ManiManolo88",
    "proPos": "14",
-   "gamesPlayed": "110",
+   "gamesPlayed": "111",
    "goals": "8",
    "assists": "9",
-   "manOfTheMatch": "8",
+   "manOfTheMatch": "9",
    "ratingAve": "7.4",
    "prevGoals": "0",
    "favoritePosition": "midfielder"
@@ -859,6 +906,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-29T21:30:50.402Z"
+  "fetchedAt": "2026-12-29T21:40:44.218Z"
  }
 }
