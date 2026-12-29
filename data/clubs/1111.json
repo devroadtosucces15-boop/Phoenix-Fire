@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-29T20:40:45.859Z",
+ "fetchedAt": "2026-12-29T20:50:56.136Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2042,11 +2042,11 @@
   {
    "name": "Cash711Money",
    "proPos": "5",
-   "gamesPlayed": "51",
+   "gamesPlayed": "52",
    "goals": "35",
    "assists": "24",
    "manOfTheMatch": "2",
-   "ratingAve": "6.6",
+   "ratingAve": "6.5",
    "prevGoals": "0",
    "favoritePosition": "defender"
   },
@@ -2196,11 +2196,11 @@
   {
    "name": "LaPassionnn",
    "proPos": "5",
-   "gamesPlayed": "66",
-   "goals": "51",
-   "assists": "50",
-   "manOfTheMatch": "26",
-   "ratingAve": "7.9",
+   "gamesPlayed": "67",
+   "goals": "53",
+   "assists": "51",
+   "manOfTheMatch": "27",
+   "ratingAve": "8.0",
    "prevGoals": "2",
    "favoritePosition": "defender"
   },
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-29T20:40:45.859Z"
+  "fetchedAt": "2026-12-29T20:50:56.136Z"
  }
 }
