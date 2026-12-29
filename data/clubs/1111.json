@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-29T20:50:56.136Z",
+ "fetchedAt": "2026-12-29T21:00:49.447Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1921,7 +1921,7 @@
   {
    "name": "Bantu Vikng",
    "proPos": "5",
-   "gamesPlayed": "82",
+   "gamesPlayed": "83",
    "goals": "3",
    "assists": "3",
    "manOfTheMatch": "1",
@@ -1943,12 +1943,12 @@
   {
    "name": "MV33xChris",
    "proPos": "25",
-   "gamesPlayed": "401",
+   "gamesPlayed": "402",
    "goals": "323",
    "assists": "211",
    "manOfTheMatch": "70",
    "ratingAve": "7.7",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -1965,7 +1965,7 @@
   {
    "name": "Th3BadGones_USC_",
    "proPos": "14",
-   "gamesPlayed": "304",
+   "gamesPlayed": "305",
    "goals": "86",
    "assists": "65",
    "manOfTheMatch": "32",
@@ -2009,7 +2009,7 @@
   {
    "name": "O Jokerz Ace O",
    "proPos": "5",
-   "gamesPlayed": "446",
+   "gamesPlayed": "447",
    "goals": "133",
    "assists": "194",
    "manOfTheMatch": "54",
@@ -2031,22 +2031,22 @@
   {
    "name": "Dimantu_",
    "proPos": "25",
-   "gamesPlayed": "313",
+   "gamesPlayed": "314",
    "goals": "180",
-   "assists": "144",
+   "assists": "145",
    "manOfTheMatch": "52",
    "ratingAve": "7.6",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
    "name": "Cash711Money",
    "proPos": "5",
-   "gamesPlayed": "52",
-   "goals": "35",
-   "assists": "24",
-   "manOfTheMatch": "2",
-   "ratingAve": "6.5",
+   "gamesPlayed": "57",
+   "goals": "40",
+   "assists": "28",
+   "manOfTheMatch": "5",
+   "ratingAve": "6.7",
    "prevGoals": "0",
    "favoritePosition": "defender"
   },
@@ -2064,7 +2064,7 @@
   {
    "name": "KOEN WIE",
    "proPos": "5",
-   "gamesPlayed": "214",
+   "gamesPlayed": "215",
    "goals": "16",
    "assists": "14",
    "manOfTheMatch": "5",
@@ -2196,11 +2196,11 @@
   {
    "name": "LaPassionnn",
    "proPos": "5",
-   "gamesPlayed": "67",
-   "goals": "53",
-   "assists": "51",
-   "manOfTheMatch": "27",
-   "ratingAve": "8.0",
+   "gamesPlayed": "72",
+   "goals": "56",
+   "assists": "54",
+   "manOfTheMatch": "29",
+   "ratingAve": "7.9",
    "prevGoals": "2",
    "favoritePosition": "defender"
   },
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-29T20:50:56.136Z"
+  "fetchedAt": "2026-12-29T21:00:49.447Z"
  }
 }
