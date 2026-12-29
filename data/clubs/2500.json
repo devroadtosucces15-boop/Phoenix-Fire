@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-29T19:50:45.383Z",
+ "fetchedAt": "2026-12-29T20:00:51.622Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1907,10 +1907,10 @@
   {
    "name": "Pgaazus",
    "proPos": "14",
-   "gamesPlayed": "973",
+   "gamesPlayed": "974",
    "goals": "447",
    "assists": "383",
-   "manOfTheMatch": "204",
+   "manOfTheMatch": "205",
    "ratingAve": "8.0",
    "prevGoals": "0",
    "favoritePosition": "midfielder"
@@ -1951,9 +1951,9 @@
   {
    "name": "Cash711Money",
    "proPos": "5",
-   "gamesPlayed": "39",
-   "goals": "23",
-   "assists": "15",
+   "gamesPlayed": "43",
+   "goals": "26",
+   "assists": "18",
    "manOfTheMatch": "1",
    "ratingAve": "6.6",
    "prevGoals": "0",
@@ -2363,6 +2363,6 @@
   "promotions": 4,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-29T19:50:45.383Z"
+  "fetchedAt": "2026-12-29T20:00:51.622Z"
  }
 }
