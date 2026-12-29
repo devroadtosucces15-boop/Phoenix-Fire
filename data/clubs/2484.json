@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-29T20:30:56.046Z",
+ "fetchedAt": "2026-12-29T20:40:45.859Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1204,8 +1204,8 @@
   {
    "name": "MV33xChris",
    "proPos": "25",
-   "gamesPlayed": "400",
-   "goals": "322",
+   "gamesPlayed": "401",
+   "goals": "323",
    "assists": "211",
    "manOfTheMatch": "70",
    "ratingAve": "7.7",
@@ -1226,8 +1226,8 @@
   {
    "name": "Dimantu_",
    "proPos": "25",
-   "gamesPlayed": "312",
-   "goals": "179",
+   "gamesPlayed": "313",
+   "goals": "180",
    "assists": "144",
    "manOfTheMatch": "52",
    "ratingAve": "7.6",
@@ -1325,9 +1325,9 @@
   {
    "name": "HristoNL",
    "proPos": "14",
-   "gamesPlayed": "416",
+   "gamesPlayed": "417",
    "goals": "217",
-   "assists": "331",
+   "assists": "333",
    "manOfTheMatch": "14",
    "ratingAve": "7.2",
    "prevGoals": "0",
@@ -1336,7 +1336,7 @@
   {
    "name": "schivera",
    "proPos": "5",
-   "gamesPlayed": "352",
+   "gamesPlayed": "353",
    "goals": "86",
    "assists": "67",
    "manOfTheMatch": "31",
@@ -1380,7 +1380,7 @@
   {
    "name": "ManiManolo88",
    "proPos": "14",
-   "gamesPlayed": "106",
+   "gamesPlayed": "107",
    "goals": "8",
    "assists": "9",
    "manOfTheMatch": "7",
@@ -1423,14 +1423,14 @@
   },
   {
    "name": "-PHX-Tesoro-",
-   "proPos": "25",
-   "gamesPlayed": "184",
+   "proPos": "0",
+   "gamesPlayed": "185",
    "goals": "82",
    "assists": "96",
    "manOfTheMatch": "2",
    "ratingAve": "6.6",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "goalkeeper"
   },
   {
    "name": "Superdaddysi",
@@ -1517,6 +1517,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-29T20:30:56.046Z"
+  "fetchedAt": "2026-12-29T20:40:45.859Z"
  }
 }

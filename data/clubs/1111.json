@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-29T20:30:56.046Z",
+ "fetchedAt": "2026-12-29T20:40:45.859Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1921,7 +1921,7 @@
   {
    "name": "Bantu Vikng",
    "proPos": "5",
-   "gamesPlayed": "81",
+   "gamesPlayed": "82",
    "goals": "3",
    "assists": "3",
    "manOfTheMatch": "1",
@@ -1943,8 +1943,8 @@
   {
    "name": "MV33xChris",
    "proPos": "25",
-   "gamesPlayed": "400",
-   "goals": "322",
+   "gamesPlayed": "401",
+   "goals": "323",
    "assists": "211",
    "manOfTheMatch": "70",
    "ratingAve": "7.7",
@@ -2009,7 +2009,7 @@
   {
    "name": "O Jokerz Ace O",
    "proPos": "5",
-   "gamesPlayed": "445",
+   "gamesPlayed": "446",
    "goals": "133",
    "assists": "194",
    "manOfTheMatch": "54",
@@ -2031,8 +2031,8 @@
   {
    "name": "Dimantu_",
    "proPos": "25",
-   "gamesPlayed": "312",
-   "goals": "179",
+   "gamesPlayed": "313",
+   "goals": "180",
    "assists": "144",
    "manOfTheMatch": "52",
    "ratingAve": "7.6",
@@ -2042,11 +2042,11 @@
   {
    "name": "Cash711Money",
    "proPos": "5",
-   "gamesPlayed": "49",
-   "goals": "33",
-   "assists": "23",
-   "manOfTheMatch": "1",
-   "ratingAve": "6.5",
+   "gamesPlayed": "51",
+   "goals": "35",
+   "assists": "24",
+   "manOfTheMatch": "2",
+   "ratingAve": "6.6",
    "prevGoals": "0",
    "favoritePosition": "defender"
   },
@@ -2063,14 +2063,14 @@
   },
   {
    "name": "KOEN WIE",
-   "proPos": "14",
-   "gamesPlayed": "213",
+   "proPos": "5",
+   "gamesPlayed": "214",
    "goals": "16",
    "assists": "14",
    "manOfTheMatch": "5",
    "ratingAve": "7.1",
    "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "defender"
   },
   {
    "name": "zZ_zid",
@@ -2196,12 +2196,12 @@
   {
    "name": "LaPassionnn",
    "proPos": "5",
-   "gamesPlayed": "64",
-   "goals": "49",
-   "assists": "49",
-   "manOfTheMatch": "25",
+   "gamesPlayed": "66",
+   "goals": "51",
+   "assists": "50",
+   "manOfTheMatch": "26",
    "ratingAve": "7.9",
-   "prevGoals": "0",
+   "prevGoals": "2",
    "favoritePosition": "defender"
   },
   {
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-29T20:30:56.046Z"
+  "fetchedAt": "2026-12-29T20:40:45.859Z"
  }
 }
