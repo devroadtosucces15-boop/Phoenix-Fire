@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-29T23:10:46.201Z",
+ "fetchedAt": "2026-12-29T23:20:46.121Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1830,9 +1830,9 @@
   {
    "name": "rza-94",
    "proPos": "14",
-   "gamesPlayed": "1186",
+   "gamesPlayed": "1187",
    "goals": "536",
-   "assists": "651",
+   "assists": "653",
    "manOfTheMatch": "188",
    "ratingAve": "7.9",
    "prevGoals": "0",
@@ -2363,6 +2363,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-29T23:10:46.201Z"
+  "fetchedAt": "2026-12-29T23:20:46.121Z"
  }
 }
