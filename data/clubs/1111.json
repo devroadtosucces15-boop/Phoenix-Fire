@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-29T22:20:45.274Z",
+ "fetchedAt": "2026-12-29T22:30:49.057Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1921,7 +1921,7 @@
   {
    "name": "Bantu Vikng",
    "proPos": "5",
-   "gamesPlayed": "86",
+   "gamesPlayed": "87",
    "goals": "3",
    "assists": "3",
    "manOfTheMatch": "1",
@@ -1943,12 +1943,12 @@
   {
    "name": "MV33xChris",
    "proPos": "25",
-   "gamesPlayed": "405",
-   "goals": "325",
-   "assists": "212",
+   "gamesPlayed": "406",
+   "goals": "327",
+   "assists": "213",
    "manOfTheMatch": "70",
    "ratingAve": "7.7",
-   "prevGoals": "1",
+   "prevGoals": "2",
    "favoritePosition": "forward"
   },
   {
@@ -2009,7 +2009,7 @@
   {
    "name": "O Jokerz Ace O",
    "proPos": "5",
-   "gamesPlayed": "450",
+   "gamesPlayed": "451",
    "goals": "133",
    "assists": "194",
    "manOfTheMatch": "55",
@@ -2031,9 +2031,9 @@
   {
    "name": "Dimantu_",
    "proPos": "25",
-   "gamesPlayed": "317",
+   "gamesPlayed": "318",
    "goals": "181",
-   "assists": "146",
+   "assists": "147",
    "manOfTheMatch": "52",
    "ratingAve": "7.6",
    "prevGoals": "0",
@@ -2063,14 +2063,14 @@
   },
   {
    "name": "KOEN WIE",
-   "proPos": "5",
-   "gamesPlayed": "216",
+   "proPos": "25",
+   "gamesPlayed": "217",
    "goals": "16",
    "assists": "14",
    "manOfTheMatch": "5",
    "ratingAve": "7.1",
    "prevGoals": "0",
-   "favoritePosition": "defender"
+   "favoritePosition": "forward"
   },
   {
    "name": "zZ_zid",
@@ -2174,7 +2174,7 @@
   {
    "name": "Peru-Chocolate",
    "proPos": "5",
-   "gamesPlayed": "308",
+   "gamesPlayed": "309",
    "goals": "39",
    "assists": "32",
    "manOfTheMatch": "54",
@@ -2185,8 +2185,8 @@
   {
    "name": "leo77romano",
    "proPos": "25",
-   "gamesPlayed": "250",
-   "goals": "50",
+   "gamesPlayed": "251",
+   "goals": "51",
    "assists": "30",
    "manOfTheMatch": "10",
    "ratingAve": "7.1",
@@ -2371,14 +2371,14 @@
   },
   {
    "name": "Morpho Vs All",
-   "proPos": "25",
-   "gamesPlayed": "530",
-   "goals": "271",
-   "assists": "243",
+   "proPos": "14",
+   "gamesPlayed": "531",
+   "goals": "272",
+   "assists": "244",
    "manOfTheMatch": "65",
    "ratingAve": "7.5",
-   "prevGoals": "0",
-   "favoritePosition": "forward"
+   "prevGoals": "1",
+   "favoritePosition": "midfielder"
   },
   {
    "name": "Iniestaoufik",
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-29T22:20:45.274Z"
+  "fetchedAt": "2026-12-29T22:30:49.057Z"
  }
 }
