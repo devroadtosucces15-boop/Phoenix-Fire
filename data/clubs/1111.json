@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-29T23:20:46.121Z",
+ "fetchedAt": "2026-12-29T23:30:45.877Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1884,14 +1884,14 @@
   },
   {
    "name": "Bantu Vikng",
-   "proPos": "5",
-   "gamesPlayed": "88",
+   "proPos": "25",
+   "gamesPlayed": "89",
    "goals": "3",
    "assists": "3",
    "manOfTheMatch": "1",
    "ratingAve": "6.9",
    "prevGoals": "0",
-   "favoritePosition": "defender"
+   "favoritePosition": "forward"
   },
   {
    "name": "zouz94230",
@@ -1906,14 +1906,14 @@
   },
   {
    "name": "MV33xChris",
-   "proPos": "25",
-   "gamesPlayed": "407",
+   "proPos": "14",
+   "gamesPlayed": "408",
    "goals": "327",
-   "assists": "214",
+   "assists": "215",
    "manOfTheMatch": "70",
    "ratingAve": "7.7",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "Ibekayne",
@@ -1973,7 +1973,7 @@
   {
    "name": "O Jokerz Ace O",
    "proPos": "5",
-   "gamesPlayed": "452",
+   "gamesPlayed": "453",
    "goals": "133",
    "assists": "194",
    "manOfTheMatch": "55",
@@ -1995,12 +1995,12 @@
   {
    "name": "Dimantu_",
    "proPos": "25",
-   "gamesPlayed": "319",
+   "gamesPlayed": "320",
    "goals": "182",
    "assists": "147",
    "manOfTheMatch": "52",
    "ratingAve": "7.6",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -2028,7 +2028,7 @@
   {
    "name": "KOEN WIE",
    "proPos": "25",
-   "gamesPlayed": "217",
+   "gamesPlayed": "218",
    "goals": "16",
    "assists": "14",
    "manOfTheMatch": "5",
@@ -2138,7 +2138,7 @@
   {
    "name": "Peru-Chocolate",
    "proPos": "5",
-   "gamesPlayed": "310",
+   "gamesPlayed": "311",
    "goals": "39",
    "assists": "32",
    "manOfTheMatch": "54",
@@ -2259,7 +2259,7 @@
   {
    "name": "YUN-_-817",
    "proPos": "25",
-   "gamesPlayed": "382",
+   "gamesPlayed": "383",
    "goals": "108",
    "assists": "127",
    "manOfTheMatch": "57",
@@ -2363,6 +2363,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-29T23:20:46.121Z"
+  "fetchedAt": "2026-12-29T23:30:45.877Z"
  }
 }

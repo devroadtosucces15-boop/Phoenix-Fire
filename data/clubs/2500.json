@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-29T23:20:46.121Z",
+ "fetchedAt": "2026-12-29T23:30:45.877Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1812,19 +1812,19 @@
   },
   {
    "name": "Bantu Vikng",
-   "proPos": "5",
-   "gamesPlayed": "88",
+   "proPos": "25",
+   "gamesPlayed": "89",
    "goals": "3",
    "assists": "3",
    "manOfTheMatch": "1",
    "ratingAve": "6.9",
    "prevGoals": "0",
-   "favoritePosition": "defender"
+   "favoritePosition": "forward"
   },
   {
    "name": "Pgaazus",
    "proPos": "14",
-   "gamesPlayed": "981",
+   "gamesPlayed": "982",
    "goals": "447",
    "assists": "384",
    "manOfTheMatch": "206",
@@ -1835,7 +1835,7 @@
   {
    "name": "O Jokerz Ace O",
    "proPos": "5",
-   "gamesPlayed": "452",
+   "gamesPlayed": "453",
    "goals": "133",
    "assists": "194",
    "manOfTheMatch": "55",
@@ -1879,7 +1879,7 @@
   {
    "name": "KOEN WIE",
    "proPos": "25",
-   "gamesPlayed": "217",
+   "gamesPlayed": "218",
    "goals": "16",
    "assists": "14",
    "manOfTheMatch": "5",
@@ -2044,12 +2044,12 @@
   {
    "name": "schivera",
    "proPos": "5",
-   "gamesPlayed": "359",
-   "goals": "86",
+   "gamesPlayed": "360",
+   "goals": "87",
    "assists": "67",
    "manOfTheMatch": "31",
    "ratingAve": "7.4",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "defender"
   },
   {
@@ -2110,11 +2110,11 @@
   {
    "name": "ManiManolo88",
    "proPos": "14",
-   "gamesPlayed": "113",
+   "gamesPlayed": "114",
    "goals": "8",
    "assists": "9",
-   "manOfTheMatch": "10",
-   "ratingAve": "7.4",
+   "manOfTheMatch": "11",
+   "ratingAve": "7.5",
    "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
@@ -2143,7 +2143,7 @@
   {
    "name": "YUN-_-817",
    "proPos": "25",
-   "gamesPlayed": "382",
+   "gamesPlayed": "383",
    "goals": "108",
    "assists": "127",
    "manOfTheMatch": "57",
@@ -2269,6 +2269,6 @@
   "promotions": 5,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-29T23:20:46.121Z"
+  "fetchedAt": "2026-12-29T23:30:45.877Z"
  }
 }
