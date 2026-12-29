@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-29T20:20:46.475Z",
+ "fetchedAt": "2026-12-29T20:30:56.046Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1965,7 +1965,7 @@
   {
    "name": "Th3BadGones_USC_",
    "proPos": "14",
-   "gamesPlayed": "303",
+   "gamesPlayed": "304",
    "goals": "86",
    "assists": "65",
    "manOfTheMatch": "32",
@@ -2042,12 +2042,12 @@
   {
    "name": "Cash711Money",
    "proPos": "5",
-   "gamesPlayed": "48",
+   "gamesPlayed": "49",
    "goals": "33",
    "assists": "23",
    "manOfTheMatch": "1",
    "ratingAve": "6.5",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "defender"
   },
   {
@@ -2196,12 +2196,12 @@
   {
    "name": "LaPassionnn",
    "proPos": "5",
-   "gamesPlayed": "63",
+   "gamesPlayed": "64",
    "goals": "49",
    "assists": "49",
    "manOfTheMatch": "25",
-   "ratingAve": "8.0",
-   "prevGoals": "3",
+   "ratingAve": "7.9",
+   "prevGoals": "0",
    "favoritePosition": "defender"
   },
   {
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-29T20:20:46.475Z"
+  "fetchedAt": "2026-12-29T20:30:56.046Z"
  }
 }

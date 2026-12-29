@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-29T20:20:46.475Z",
+ "fetchedAt": "2026-12-29T20:30:56.046Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -547,6 +547,42 @@
    "prevGoals9": "0",
    "prevGoals10": "0",
    "favoritePosition": "forward"
+  },
+  {
+   "name": "Peru-Chocolate",
+   "gamesPlayed": "8",
+   "winRate": "62",
+   "goals": "0",
+   "assists": "0",
+   "cleanSheetsDef": "3",
+   "cleanSheetsGK": "0",
+   "shotSuccessRate": "0",
+   "passesMade": "98",
+   "passSuccessRate": "87",
+   "ratingAve": "7.5",
+   "tacklesMade": "12",
+   "tackleSuccessRate": "35",
+   "proName": "sad rodeo",
+   "proPos": "5",
+   "proStyle": "0",
+   "proHeight": "196",
+   "proNationality": "59",
+   "proOverall": "85",
+   "proOverallStr": "85",
+   "manOfTheMatch": "2",
+   "redCards": "0",
+   "prevGoals": "0",
+   "prevGoals1": "0",
+   "prevGoals2": "0",
+   "prevGoals3": "0",
+   "prevGoals4": "0",
+   "prevGoals5": "0",
+   "prevGoals6": "0",
+   "prevGoals7": "0",
+   "prevGoals8": "0",
+   "prevGoals9": "0",
+   "prevGoals10": "0",
+   "favoritePosition": "defender"
   },
   {
    "name": "Voro2rt",
@@ -1813,7 +1849,7 @@
   "midfielder": 6,
   "goalkeeper": 5,
   "forward": 11,
-  "defender": 7
+  "defender": 8
  },
  "career": [
   {
@@ -1951,12 +1987,12 @@
   {
    "name": "Cash711Money",
    "proPos": "5",
-   "gamesPlayed": "48",
+   "gamesPlayed": "49",
    "goals": "33",
    "assists": "23",
    "manOfTheMatch": "1",
    "ratingAve": "6.5",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "defender"
   },
   {
@@ -2088,6 +2124,17 @@
    "assists": "75",
    "manOfTheMatch": "28",
    "ratingAve": "7.6",
+   "prevGoals": "0",
+   "favoritePosition": "defender"
+  },
+  {
+   "name": "Peru-Chocolate",
+   "proPos": "5",
+   "gamesPlayed": "305",
+   "goals": "39",
+   "assists": "32",
+   "manOfTheMatch": "54",
+   "ratingAve": "7.8",
    "prevGoals": "0",
    "favoritePosition": "defender"
   },
@@ -2363,6 +2410,6 @@
   "promotions": 4,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-29T20:20:46.475Z"
+  "fetchedAt": "2026-12-29T20:30:56.046Z"
  }
 }
