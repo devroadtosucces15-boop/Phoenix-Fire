@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-29T19:20:44.573Z",
+ "fetchedAt": "2026-12-29T19:30:48.233Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1951,9 +1951,9 @@
   {
    "name": "Cash711Money",
    "proPos": "5",
-   "gamesPlayed": "32",
-   "goals": "17",
-   "assists": "12",
+   "gamesPlayed": "34",
+   "goals": "19",
+   "assists": "13",
    "manOfTheMatch": "1",
    "ratingAve": "6.7",
    "prevGoals": "2",
@@ -2363,6 +2363,6 @@
   "promotions": 4,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-29T19:20:44.573Z"
+  "fetchedAt": "2026-12-29T19:30:48.233Z"
  }
 }
