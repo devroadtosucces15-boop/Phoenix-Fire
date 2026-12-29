@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-29T21:10:46.140Z",
+ "fetchedAt": "2026-12-29T21:20:44.727Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -2052,14 +2052,14 @@
   },
   {
    "name": "Eliana_Linda",
-   "proPos": "14",
-   "gamesPlayed": "56",
+   "proPos": "5",
+   "gamesPlayed": "57",
    "goals": "24",
    "assists": "29",
-   "manOfTheMatch": "1",
+   "manOfTheMatch": "2",
    "ratingAve": "7.3",
    "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "defender"
   },
   {
    "name": "Beggsy1967",
@@ -2410,6 +2410,6 @@
   "promotions": 4,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-29T21:10:46.140Z"
+  "fetchedAt": "2026-12-29T21:20:44.727Z"
  }
 }
