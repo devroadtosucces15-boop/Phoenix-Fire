@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-29T23:45:44.921Z",
+ "fetchedAt": "2026-12-29T23:50:44.183Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1830,9 +1830,9 @@
   {
    "name": "rza-94",
    "proPos": "14",
-   "gamesPlayed": "1187",
+   "gamesPlayed": "1188",
    "goals": "536",
-   "assists": "653",
+   "assists": "654",
    "manOfTheMatch": "188",
    "ratingAve": "7.9",
    "prevGoals": "0",
@@ -1885,7 +1885,7 @@
   {
    "name": "Bantu Vikng",
    "proPos": "25",
-   "gamesPlayed": "89",
+   "gamesPlayed": "90",
    "goals": "3",
    "assists": "3",
    "manOfTheMatch": "1",
@@ -1906,14 +1906,14 @@
   },
   {
    "name": "MV33xChris",
-   "proPos": "14",
-   "gamesPlayed": "408",
-   "goals": "327",
+   "proPos": "25",
+   "gamesPlayed": "409",
+   "goals": "328",
    "assists": "215",
    "manOfTheMatch": "70",
    "ratingAve": "7.7",
-   "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "prevGoals": "1",
+   "favoritePosition": "forward"
   },
   {
    "name": "Ibekayne",
@@ -1973,7 +1973,7 @@
   {
    "name": "O Jokerz Ace O",
    "proPos": "5",
-   "gamesPlayed": "453",
+   "gamesPlayed": "454",
    "goals": "133",
    "assists": "194",
    "manOfTheMatch": "55",
@@ -2028,9 +2028,9 @@
   {
    "name": "KOEN WIE",
    "proPos": "25",
-   "gamesPlayed": "218",
+   "gamesPlayed": "219",
    "goals": "16",
-   "assists": "14",
+   "assists": "15",
    "manOfTheMatch": "5",
    "ratingAve": "7.1",
    "prevGoals": "0",
@@ -2138,7 +2138,7 @@
   {
    "name": "Peru-Chocolate",
    "proPos": "5",
-   "gamesPlayed": "311",
+   "gamesPlayed": "312",
    "goals": "39",
    "assists": "32",
    "manOfTheMatch": "54",
@@ -2258,14 +2258,14 @@
   },
   {
    "name": "YUN-_-817",
-   "proPos": "25",
-   "gamesPlayed": "383",
-   "goals": "108",
+   "proPos": "14",
+   "gamesPlayed": "384",
+   "goals": "110",
    "assists": "127",
-   "manOfTheMatch": "57",
+   "manOfTheMatch": "58",
    "ratingAve": "7.9",
-   "prevGoals": "0",
-   "favoritePosition": "forward"
+   "prevGoals": "2",
+   "favoritePosition": "midfielder"
   },
   {
    "name": "EL-FEN0MENO1",
@@ -2363,6 +2363,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-29T23:45:44.921Z"
+  "fetchedAt": "2026-12-29T23:50:44.183Z"
  }
 }
