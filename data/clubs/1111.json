@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-29T21:51:03.345Z",
+ "fetchedAt": "2026-12-29T22:00:48.480Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2064,7 +2064,7 @@
   {
    "name": "KOEN WIE",
    "proPos": "5",
-   "gamesPlayed": "215",
+   "gamesPlayed": "216",
    "goals": "16",
    "assists": "14",
    "manOfTheMatch": "5",
@@ -2108,12 +2108,12 @@
   {
    "name": "KolletRivera",
    "proPos": "0",
-   "gamesPlayed": "235",
+   "gamesPlayed": "236",
    "goals": "9",
    "assists": "3",
    "manOfTheMatch": "19",
    "ratingAve": "6.1",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "goalkeeper"
   },
   {
@@ -2185,12 +2185,12 @@
   {
    "name": "leo77romano",
    "proPos": "25",
-   "gamesPlayed": "249",
-   "goals": "49",
+   "gamesPlayed": "250",
+   "goals": "50",
    "assists": "30",
    "manOfTheMatch": "10",
-   "ratingAve": "7.2",
-   "prevGoals": "0",
+   "ratingAve": "7.1",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-29T21:51:03.345Z"
+  "fetchedAt": "2026-12-29T22:00:48.480Z"
  }
 }
