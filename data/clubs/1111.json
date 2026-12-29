@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-29T21:00:49.447Z",
+ "fetchedAt": "2026-12-29T21:10:46.140Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1921,7 +1921,7 @@
   {
    "name": "Bantu Vikng",
    "proPos": "5",
-   "gamesPlayed": "83",
+   "gamesPlayed": "84",
    "goals": "3",
    "assists": "3",
    "manOfTheMatch": "1",
@@ -1943,7 +1943,7 @@
   {
    "name": "MV33xChris",
    "proPos": "25",
-   "gamesPlayed": "402",
+   "gamesPlayed": "403",
    "goals": "323",
    "assists": "211",
    "manOfTheMatch": "70",
@@ -2009,10 +2009,10 @@
   {
    "name": "O Jokerz Ace O",
    "proPos": "5",
-   "gamesPlayed": "447",
+   "gamesPlayed": "448",
    "goals": "133",
    "assists": "194",
-   "manOfTheMatch": "54",
+   "manOfTheMatch": "55",
    "ratingAve": "7.5",
    "prevGoals": "0",
    "favoritePosition": "defender"
@@ -2031,7 +2031,7 @@
   {
    "name": "Dimantu_",
    "proPos": "25",
-   "gamesPlayed": "314",
+   "gamesPlayed": "315",
    "goals": "180",
    "assists": "145",
    "manOfTheMatch": "52",
@@ -2174,7 +2174,7 @@
   {
    "name": "Peru-Chocolate",
    "proPos": "5",
-   "gamesPlayed": "305",
+   "gamesPlayed": "306",
    "goals": "39",
    "assists": "32",
    "manOfTheMatch": "54",
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-29T21:00:49.447Z"
+  "fetchedAt": "2026-12-29T21:10:46.140Z"
  }
 }
