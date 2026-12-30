@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-12-30T22:10:43.216Z",
+ "fetchedAt": "2026-12-30T22:20:44.534Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -1049,12 +1049,12 @@
   {
    "name": "Bicoloco_77",
    "proPos": "14",
-   "gamesPlayed": "264",
+   "gamesPlayed": "265",
    "goals": "64",
    "assists": "119",
    "manOfTheMatch": "21",
    "ratingAve": "7.6",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
@@ -1329,6 +1329,6 @@
   "promotions": 3,
   "relegations": 1,
   "rep": 1,
-  "fetchedAt": "2026-12-30T22:10:43.216Z"
+  "fetchedAt": "2026-12-30T22:20:44.534Z"
  }
 }
