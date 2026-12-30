@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-12-30T23:20:43.666Z",
+ "fetchedAt": "2026-12-30T23:30:47.681Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -439,6 +439,42 @@
    "prevGoals9": "0",
    "prevGoals10": "0",
    "favoritePosition": "forward"
+  },
+  {
+   "name": "Peru-Chocolate",
+   "gamesPlayed": "3",
+   "winRate": "33",
+   "goals": "0",
+   "assists": "0",
+   "cleanSheetsDef": "0",
+   "cleanSheetsGK": "0",
+   "shotSuccessRate": "0",
+   "passesMade": "31",
+   "passSuccessRate": "83",
+   "ratingAve": "6.9",
+   "tacklesMade": "0",
+   "tackleSuccessRate": "0",
+   "proName": "sad rodeo",
+   "proPos": "5",
+   "proStyle": "0",
+   "proHeight": "196",
+   "proNationality": "59",
+   "proOverall": "89",
+   "proOverallStr": "89",
+   "manOfTheMatch": "0",
+   "redCards": "0",
+   "prevGoals": "0",
+   "prevGoals1": "0",
+   "prevGoals2": "0",
+   "prevGoals3": "0",
+   "prevGoals4": "0",
+   "prevGoals5": "0",
+   "prevGoals6": "0",
+   "prevGoals7": "0",
+   "prevGoals8": "0",
+   "prevGoals9": "0",
+   "prevGoals10": "0",
+   "favoritePosition": "defender"
   },
   {
    "name": "leo77romano",
@@ -1021,7 +1057,7 @@
   "midfielder": 10,
   "goalkeeper": 0,
   "forward": 8,
-  "defender": 6
+  "defender": 7
  },
  "career": [
   {
@@ -1049,7 +1085,7 @@
   {
    "name": "Bicoloco_77",
    "proPos": "14",
-   "gamesPlayed": "266",
+   "gamesPlayed": "267",
    "goals": "64",
    "assists": "119",
    "manOfTheMatch": "21",
@@ -1144,6 +1180,17 @@
    "ratingAve": "7.4",
    "prevGoals": "2",
    "favoritePosition": "forward"
+  },
+  {
+   "name": "Peru-Chocolate",
+   "proPos": "5",
+   "gamesPlayed": "313",
+   "goals": "39",
+   "assists": "32",
+   "manOfTheMatch": "54",
+   "ratingAve": "7.8",
+   "prevGoals": "0",
+   "favoritePosition": "defender"
   },
   {
    "name": "leo77romano",
@@ -1329,6 +1376,6 @@
   "promotions": 4,
   "relegations": 1,
   "rep": 1,
-  "fetchedAt": "2026-12-30T23:20:43.666Z"
+  "fetchedAt": "2026-12-30T23:30:47.681Z"
  }
 }
