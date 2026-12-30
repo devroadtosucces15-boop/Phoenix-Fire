@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-30T17:00:48.459Z",
+ "fetchedAt": "2026-12-30T17:10:46.434Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1468,11 +1468,11 @@
   {
    "name": "Kittie1486",
    "proPos": "5",
-   "gamesPlayed": "29",
+   "gamesPlayed": "30",
    "goals": "0",
    "assists": "1",
    "manOfTheMatch": "1",
-   "ratingAve": "6.5",
+   "ratingAve": "6.6",
    "prevGoals": "0",
    "favoritePosition": "defender"
   },
@@ -1517,6 +1517,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-30T17:00:48.459Z"
+  "fetchedAt": "2026-12-30T17:10:46.434Z"
  }
 }
