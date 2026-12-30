@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-30T00:10:45.865Z",
+ "fetchedAt": "2026-12-30T00:20:47.493Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1885,12 +1885,12 @@
   {
    "name": "Bantu Vikng",
    "proPos": "25",
-   "gamesPlayed": "90",
-   "goals": "3",
-   "assists": "3",
+   "gamesPlayed": "91",
+   "goals": "4",
+   "assists": "4",
    "manOfTheMatch": "1",
-   "ratingAve": "6.9",
-   "prevGoals": "0",
+   "ratingAve": "7.0",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2027,14 +2027,14 @@
   },
   {
    "name": "KOEN WIE",
-   "proPos": "25",
-   "gamesPlayed": "219",
+   "proPos": "5",
+   "gamesPlayed": "220",
    "goals": "16",
    "assists": "15",
    "manOfTheMatch": "5",
    "ratingAve": "7.1",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "defender"
   },
   {
    "name": "zZ_zid",
@@ -2138,7 +2138,7 @@
   {
    "name": "Peru-Chocolate",
    "proPos": "5",
-   "gamesPlayed": "312",
+   "gamesPlayed": "313",
    "goals": "39",
    "assists": "32",
    "manOfTheMatch": "54",
@@ -2149,12 +2149,12 @@
   {
    "name": "leo77romano",
    "proPos": "25",
-   "gamesPlayed": "251",
+   "gamesPlayed": "252",
    "goals": "51",
    "assists": "30",
    "manOfTheMatch": "10",
    "ratingAve": "7.1",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -2259,12 +2259,12 @@
   {
    "name": "YUN-_-817",
    "proPos": "14",
-   "gamesPlayed": "384",
-   "goals": "110",
+   "gamesPlayed": "385",
+   "goals": "111",
    "assists": "127",
    "manOfTheMatch": "58",
    "ratingAve": "7.9",
-   "prevGoals": "2",
+   "prevGoals": "1",
    "favoritePosition": "midfielder"
   },
   {
@@ -2363,6 +2363,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-30T00:10:45.865Z"
+  "fetchedAt": "2026-12-30T00:20:47.493Z"
  }
 }

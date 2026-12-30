@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-30T00:10:45.865Z",
+ "fetchedAt": "2026-12-30T00:20:47.493Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1813,12 +1813,12 @@
   {
    "name": "Bantu Vikng",
    "proPos": "25",
-   "gamesPlayed": "90",
-   "goals": "3",
-   "assists": "3",
+   "gamesPlayed": "91",
+   "goals": "4",
+   "assists": "4",
    "manOfTheMatch": "1",
-   "ratingAve": "6.9",
-   "prevGoals": "0",
+   "ratingAve": "7.0",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -1878,14 +1878,14 @@
   },
   {
    "name": "KOEN WIE",
-   "proPos": "25",
-   "gamesPlayed": "219",
+   "proPos": "5",
+   "gamesPlayed": "220",
    "goals": "16",
    "assists": "15",
    "manOfTheMatch": "5",
    "ratingAve": "7.1",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "defender"
   },
   {
    "name": "MattEchecs",
@@ -2043,14 +2043,14 @@
   },
   {
    "name": "schivera",
-   "proPos": "5",
-   "gamesPlayed": "361",
+   "proPos": "14",
+   "gamesPlayed": "362",
    "goals": "87",
    "assists": "67",
-   "manOfTheMatch": "31",
+   "manOfTheMatch": "32",
    "ratingAve": "7.4",
    "prevGoals": "0",
-   "favoritePosition": "defender"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "GUYR-1999",
@@ -2088,12 +2088,12 @@
   {
    "name": "Ghostz_x12",
    "proPos": "25",
-   "gamesPlayed": "65",
-   "goals": "80",
-   "assists": "37",
+   "gamesPlayed": "66",
+   "goals": "81",
+   "assists": "38",
    "manOfTheMatch": "14",
    "ratingAve": "8.0",
-   "prevGoals": "3",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2110,7 +2110,7 @@
   {
    "name": "ManiManolo88",
    "proPos": "14",
-   "gamesPlayed": "115",
+   "gamesPlayed": "116",
    "goals": "8",
    "assists": "9",
    "manOfTheMatch": "11",
@@ -2143,12 +2143,12 @@
   {
    "name": "YUN-_-817",
    "proPos": "14",
-   "gamesPlayed": "384",
-   "goals": "110",
+   "gamesPlayed": "385",
+   "goals": "111",
    "assists": "127",
    "manOfTheMatch": "58",
    "ratingAve": "7.9",
-   "prevGoals": "2",
+   "prevGoals": "1",
    "favoritePosition": "midfielder"
   },
   {
@@ -2269,6 +2269,6 @@
   "promotions": 5,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-30T00:10:45.865Z"
+  "fetchedAt": "2026-12-30T00:20:47.493Z"
  }
 }

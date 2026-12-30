@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-30T00:10:45.865Z",
+ "fetchedAt": "2026-12-30T00:20:47.493Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1335,25 +1335,25 @@
   },
   {
    "name": "schivera",
-   "proPos": "5",
-   "gamesPlayed": "361",
+   "proPos": "14",
+   "gamesPlayed": "362",
    "goals": "87",
    "assists": "67",
-   "manOfTheMatch": "31",
+   "manOfTheMatch": "32",
    "ratingAve": "7.4",
    "prevGoals": "0",
-   "favoritePosition": "defender"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "Traperosky",
-   "proPos": "25",
-   "gamesPlayed": "199",
+   "proPos": "14",
+   "gamesPlayed": "200",
    "goals": "14",
    "assists": "17",
    "manOfTheMatch": "9",
    "ratingAve": "7.3",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "MS-05-05",
@@ -1380,7 +1380,7 @@
   {
    "name": "ManiManolo88",
    "proPos": "14",
-   "gamesPlayed": "115",
+   "gamesPlayed": "116",
    "goals": "8",
    "assists": "9",
    "manOfTheMatch": "11",
@@ -1517,6 +1517,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-30T00:10:45.865Z"
+  "fetchedAt": "2026-12-30T00:20:47.493Z"
  }
 }
