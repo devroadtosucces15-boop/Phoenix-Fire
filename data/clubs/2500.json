@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-30T23:10:46.938Z",
+ "fetchedAt": "2026-12-30T23:20:43.666Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1813,12 +1813,12 @@
   {
    "name": "Bantu Vikng",
    "proPos": "5",
-   "gamesPlayed": "98",
-   "goals": "4",
+   "gamesPlayed": "99",
+   "goals": "5",
    "assists": "5",
    "manOfTheMatch": "2",
    "ratingAve": "7.0",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "defender"
   },
   {
@@ -1835,9 +1835,9 @@
   {
    "name": "Pgaazus",
    "proPos": "14",
-   "gamesPlayed": "998",
+   "gamesPlayed": "999",
    "goals": "451",
-   "assists": "393",
+   "assists": "395",
    "manOfTheMatch": "209",
    "ratingAve": "8.0",
    "prevGoals": "0",
@@ -1846,7 +1846,7 @@
   {
    "name": "O Jokerz Ace O",
    "proPos": "5",
-   "gamesPlayed": "472",
+   "gamesPlayed": "473",
    "goals": "139",
    "assists": "202",
    "manOfTheMatch": "56",
@@ -1901,7 +1901,7 @@
   {
    "name": "MattEchecs",
    "proPos": "25",
-   "gamesPlayed": "477",
+   "gamesPlayed": "478",
    "goals": "161",
    "assists": "245",
    "manOfTheMatch": "64",
@@ -2121,10 +2121,10 @@
   {
    "name": "ManiManolo88",
    "proPos": "14",
-   "gamesPlayed": "124",
+   "gamesPlayed": "125",
    "goals": "8",
    "assists": "9",
-   "manOfTheMatch": "11",
+   "manOfTheMatch": "12",
    "ratingAve": "7.5",
    "prevGoals": "0",
    "favoritePosition": "midfielder"
@@ -2269,6 +2269,6 @@
   "promotions": 5,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-30T23:10:46.938Z"
+  "fetchedAt": "2026-12-30T23:20:43.666Z"
  }
 }
