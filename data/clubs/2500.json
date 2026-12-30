@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-30T19:40:41.982Z",
+ "fetchedAt": "2026-12-30T19:50:45.651Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -467,42 +467,6 @@
    "prevGoals1": "0",
    "prevGoals2": "0",
    "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "forward"
-  },
-  {
-   "name": "Voro2rt",
-   "gamesPlayed": "6",
-   "winRate": "33",
-   "goals": "2",
-   "assists": "2",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "28",
-   "passesMade": "103",
-   "passSuccessRate": "83",
-   "ratingAve": "7.1",
-   "tacklesMade": "6",
-   "tackleSuccessRate": "27",
-   "proName": "Voro",
-   "proPos": "25",
-   "proStyle": "0",
-   "proHeight": "179",
-   "proNationality": "21",
-   "proOverall": "85",
-   "proOverallStr": "85",
-   "manOfTheMatch": "0",
-   "redCards": "0",
-   "prevGoals": "1",
-   "prevGoals1": "1",
-   "prevGoals2": "0",
-   "prevGoals3": "1",
    "prevGoals4": "0",
    "prevGoals5": "0",
    "prevGoals6": "0",
@@ -1776,7 +1740,7 @@
  "positionCount": {
   "midfielder": 4,
   "goalkeeper": 5,
-  "forward": 10,
+  "forward": 9,
   "defender": 8
  },
  "career": [
@@ -2003,9 +1967,9 @@
   {
    "name": "YAMI-_-77",
    "proPos": "14",
-   "gamesPlayed": "440",
+   "gamesPlayed": "441",
    "goals": "184",
-   "assists": "116",
+   "assists": "117",
    "manOfTheMatch": "54",
    "ratingAve": "7.7",
    "prevGoals": "0",
@@ -2043,17 +2007,6 @@
    "ratingAve": "7.6",
    "prevGoals": "0",
    "favoritePosition": "defender"
-  },
-  {
-   "name": "Voro2rt",
-   "proPos": "25",
-   "gamesPlayed": "460",
-   "goals": "634",
-   "assists": "239",
-   "manOfTheMatch": "127",
-   "ratingAve": "8.0",
-   "prevGoals": "0",
-   "favoritePosition": "forward"
   },
   {
    "name": "khytEN_Prodige",
@@ -2316,6 +2269,6 @@
   "promotions": 5,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-30T19:40:41.982Z"
+  "fetchedAt": "2026-12-30T19:50:45.651Z"
  }
 }
