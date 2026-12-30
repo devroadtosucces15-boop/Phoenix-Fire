@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-30T21:10:44.173Z",
+ "fetchedAt": "2026-12-30T21:20:43.867Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1921,7 +1921,7 @@
   {
    "name": "Bantu Vikng",
    "proPos": "5",
-   "gamesPlayed": "93",
+   "gamesPlayed": "94",
    "goals": "4",
    "assists": "4",
    "manOfTheMatch": "1",
@@ -2009,7 +2009,7 @@
   {
    "name": "O Jokerz Ace O",
    "proPos": "5",
-   "gamesPlayed": "467",
+   "gamesPlayed": "468",
    "goals": "137",
    "assists": "202",
    "manOfTheMatch": "56",
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-30T21:10:44.173Z"
+  "fetchedAt": "2026-12-30T21:20:43.867Z"
  }
 }
