@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-30T20:00:44.790Z",
+ "fetchedAt": "2026-12-30T20:10:47.135Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1834,25 +1834,25 @@
   },
   {
    "name": "Pgaazus",
-   "proPos": "5",
-   "gamesPlayed": "990",
+   "proPos": "25",
+   "gamesPlayed": "991",
    "goals": "447",
    "assists": "388",
    "manOfTheMatch": "207",
    "ratingAve": "8.0",
    "prevGoals": "0",
-   "favoritePosition": "defender"
+   "favoritePosition": "forward"
   },
   {
    "name": "O Jokerz Ace O",
-   "proPos": "25",
-   "gamesPlayed": "464",
+   "proPos": "5",
+   "gamesPlayed": "465",
    "goals": "137",
    "assists": "202",
    "manOfTheMatch": "56",
    "ratingAve": "7.5",
-   "prevGoals": "1",
-   "favoritePosition": "forward"
+   "prevGoals": "0",
+   "favoritePosition": "defender"
   },
   {
    "name": "ed44ed",
@@ -1900,14 +1900,14 @@
   },
   {
    "name": "MattEchecs",
-   "proPos": "25",
-   "gamesPlayed": "469",
+   "proPos": "5",
+   "gamesPlayed": "470",
    "goals": "161",
    "assists": "245",
    "manOfTheMatch": "63",
    "ratingAve": "7.8",
-   "prevGoals": "3",
-   "favoritePosition": "forward"
+   "prevGoals": "0",
+   "favoritePosition": "defender"
   },
   {
    "name": "TackyMaple33433",
@@ -2269,6 +2269,6 @@
   "promotions": 5,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-30T20:00:44.790Z"
+  "fetchedAt": "2026-12-30T20:10:47.135Z"
  }
 }
