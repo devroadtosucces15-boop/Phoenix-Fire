@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-30T12:20:45.459Z",
+ "fetchedAt": "2026-12-30T12:30:44.735Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1089,7 +1089,7 @@
    "prevGoals10": "0"
   },
   {
-   "name": "Phoen1X-31",
+   "name": "Claraaa_31",
    "gamesPlayed": "0",
    "favoritePosition": "",
    "winRate": "0",
@@ -1455,7 +1455,7 @@
    "favoritePosition": "forward"
   },
   {
-   "name": "Phoen1X-31",
+   "name": "Claraaa_31",
    "proPos": "14",
    "gamesPlayed": "39",
    "goals": "8",
@@ -1517,6 +1517,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-30T12:20:45.459Z"
+  "fetchedAt": "2026-12-30T12:30:44.735Z"
  }
 }
