@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-30T00:30:46.018Z",
+ "fetchedAt": "2026-12-30T00:40:46.727Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1813,12 +1813,12 @@
   {
    "name": "Bantu Vikng",
    "proPos": "25",
-   "gamesPlayed": "91",
+   "gamesPlayed": "92",
    "goals": "4",
    "assists": "4",
    "manOfTheMatch": "1",
    "ratingAve": "7.0",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -1879,7 +1879,7 @@
   {
    "name": "KOEN WIE",
    "proPos": "5",
-   "gamesPlayed": "220",
+   "gamesPlayed": "221",
    "goals": "16",
    "assists": "15",
    "manOfTheMatch": "5",
@@ -2044,7 +2044,7 @@
   {
    "name": "schivera",
    "proPos": "14",
-   "gamesPlayed": "362",
+   "gamesPlayed": "363",
    "goals": "87",
    "assists": "67",
    "manOfTheMatch": "32",
@@ -2088,12 +2088,12 @@
   {
    "name": "Ghostz_x12",
    "proPos": "25",
-   "gamesPlayed": "66",
-   "goals": "81",
+   "gamesPlayed": "67",
+   "goals": "84",
    "assists": "38",
-   "manOfTheMatch": "14",
+   "manOfTheMatch": "15",
    "ratingAve": "8.0",
-   "prevGoals": "1",
+   "prevGoals": "3",
    "favoritePosition": "forward"
   },
   {
@@ -2110,7 +2110,7 @@
   {
    "name": "ManiManolo88",
    "proPos": "14",
-   "gamesPlayed": "116",
+   "gamesPlayed": "117",
    "goals": "8",
    "assists": "9",
    "manOfTheMatch": "11",
@@ -2143,12 +2143,12 @@
   {
    "name": "YUN-_-817",
    "proPos": "14",
-   "gamesPlayed": "385",
+   "gamesPlayed": "386",
    "goals": "111",
-   "assists": "127",
+   "assists": "129",
    "manOfTheMatch": "58",
    "ratingAve": "7.9",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
@@ -2269,6 +2269,6 @@
   "promotions": 5,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-30T00:30:46.018Z"
+  "fetchedAt": "2026-12-30T00:40:46.727Z"
  }
 }
