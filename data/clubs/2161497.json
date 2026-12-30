@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-12-30T14:00:48.550Z",
+ "fetchedAt": "2026-12-30T14:10:49.159Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -259,42 +259,6 @@
    "prevGoals9": "0",
    "prevGoals10": "0",
    "favoritePosition": "defender"
-  },
-  {
-   "name": "Pgaazus",
-   "gamesPlayed": "2",
-   "winRate": "0",
-   "goals": "0",
-   "assists": "1",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "0",
-   "passesMade": "60",
-   "passSuccessRate": "88",
-   "ratingAve": "8.6",
-   "tacklesMade": "1",
-   "tackleSuccessRate": "20",
-   "proName": "Pgaaz",
-   "proPos": "14",
-   "proStyle": "0",
-   "proHeight": "174",
-   "proNationality": "18",
-   "proOverall": "82",
-   "proOverallStr": "82",
-   "manOfTheMatch": "0",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "midfielder"
   },
   {
    "name": "O Jokerz Ace O",
@@ -838,7 +802,7 @@
   }
  ],
  "positionCount": {
-  "midfielder": 9,
+  "midfielder": 8,
   "goalkeeper": 1,
   "forward": 6,
   "defender": 4
@@ -898,17 +862,6 @@
    "ratingAve": "7.3",
    "prevGoals": "0",
    "favoritePosition": "defender"
-  },
-  {
-   "name": "Pgaazus",
-   "proPos": "14",
-   "gamesPlayed": "983",
-   "goals": "447",
-   "assists": "385",
-   "manOfTheMatch": "206",
-   "ratingAve": "8.0",
-   "prevGoals": "0",
-   "favoritePosition": "midfielder"
   },
   {
    "name": "O Jokerz Ace O",
@@ -1094,6 +1047,6 @@
   "promotions": 3,
   "relegations": 1,
   "rep": 1,
-  "fetchedAt": "2026-12-30T14:00:48.550Z"
+  "fetchedAt": "2026-12-30T14:10:49.159Z"
  }
 }
