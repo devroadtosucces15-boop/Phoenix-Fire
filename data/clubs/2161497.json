@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-12-30T21:01:10.913Z",
+ "fetchedAt": "2026-12-30T21:10:44.173Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -943,6 +943,42 @@
    "prevGoals8": "0",
    "prevGoals9": "0",
    "prevGoals10": "0"
+  },
+  {
+   "name": "Damlaaa61",
+   "gamesPlayed": "0",
+   "favoritePosition": "",
+   "winRate": "0",
+   "goals": "0",
+   "assists": "0",
+   "cleanSheetsDef": "0",
+   "cleanSheetsGK": "0",
+   "shotSuccessRate": "0",
+   "passesMade": "0",
+   "passSuccessRate": "0",
+   "ratingAve": "0.0",
+   "tacklesMade": "0",
+   "tackleSuccessRate": "0",
+   "proName": "",
+   "proPos": "",
+   "proStyle": "",
+   "proHeight": "",
+   "proNationality": "",
+   "proOverall": "0",
+   "proOverallStr": "",
+   "manOfTheMatch": "0",
+   "redCards": "0",
+   "prevGoals": "0",
+   "prevGoals1": "0",
+   "prevGoals2": "0",
+   "prevGoals3": "0",
+   "prevGoals4": "0",
+   "prevGoals5": "0",
+   "prevGoals6": "0",
+   "prevGoals7": "0",
+   "prevGoals8": "0",
+   "prevGoals9": "0",
+   "prevGoals10": "0"
   }
  ],
  "positionCount": {
@@ -1151,6 +1187,17 @@
    "favoritePosition": "forward"
   },
   {
+   "name": "Damlaaa61",
+   "proPos": "25",
+   "gamesPlayed": "328",
+   "goals": "50",
+   "assists": "50",
+   "manOfTheMatch": "45",
+   "ratingAve": "7.4",
+   "prevGoals": "1",
+   "favoritePosition": "forward"
+  },
+  {
    "name": "Bergkamp6317",
    "proPos": "5",
    "gamesPlayed": "145",
@@ -1235,6 +1282,6 @@
   "promotions": 3,
   "relegations": 1,
   "rep": 1,
-  "fetchedAt": "2026-12-30T21:01:10.913Z"
+  "fetchedAt": "2026-12-30T21:10:44.173Z"
  }
 }
