@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-30T19:50:45.651Z",
+ "fetchedAt": "2026-12-30T20:00:44.790Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1965,12 +1965,12 @@
   {
    "name": "Th3BadGones_USC_",
    "proPos": "25",
-   "gamesPlayed": "316",
-   "goals": "90",
-   "assists": "65",
+   "gamesPlayed": "317",
+   "goals": "92",
+   "assists": "66",
    "manOfTheMatch": "33",
    "ratingAve": "7.5",
-   "prevGoals": "1",
+   "prevGoals": "2",
    "favoritePosition": "forward"
   },
   {
@@ -2009,12 +2009,12 @@
   {
    "name": "O Jokerz Ace O",
    "proPos": "25",
-   "gamesPlayed": "463",
-   "goals": "136",
-   "assists": "201",
+   "gamesPlayed": "464",
+   "goals": "137",
+   "assists": "202",
    "manOfTheMatch": "56",
    "ratingAve": "7.5",
-   "prevGoals": "2",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-30T19:50:45.651Z"
+  "fetchedAt": "2026-12-30T20:00:44.790Z"
  }
 }
