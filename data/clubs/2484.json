@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-31T05:30:46.239Z",
+ "fetchedAt": "2026-12-31T05:40:41.243Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1266,14 +1266,14 @@
   },
   {
    "name": "Andywcx",
-   "proPos": "25",
-   "gamesPlayed": "125",
-   "goals": "94",
-   "assists": "97",
+   "proPos": "14",
+   "gamesPlayed": "126",
+   "goals": "97",
+   "assists": "101",
    "manOfTheMatch": "27",
    "ratingAve": "8.1",
-   "prevGoals": "0",
-   "favoritePosition": "forward"
+   "prevGoals": "3",
+   "favoritePosition": "midfielder"
   },
   {
    "name": "HristoNL",
@@ -1470,6 +1470,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-31T05:30:46.239Z"
+  "fetchedAt": "2026-12-31T05:40:41.243Z"
  }
 }
