@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2026-12-31T00:40:42.029Z",
+ "fetchedAt": "2026-12-31T00:50:45.789Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1812,14 +1812,14 @@
   },
   {
    "name": "Bantu Vikng",
-   "proPos": "5",
-   "gamesPlayed": "102",
+   "proPos": "14",
+   "gamesPlayed": "103",
    "goals": "5",
    "assists": "5",
    "manOfTheMatch": "3",
    "ratingAve": "7.1",
    "prevGoals": "0",
-   "favoritePosition": "defender"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "ZKRob",
@@ -1846,12 +1846,12 @@
   {
    "name": "O Jokerz Ace O",
    "proPos": "25",
-   "gamesPlayed": "476",
-   "goals": "142",
+   "gamesPlayed": "477",
+   "goals": "145",
    "assists": "203",
    "manOfTheMatch": "56",
    "ratingAve": "7.5",
-   "prevGoals": "0",
+   "prevGoals": "3",
    "favoritePosition": "forward"
   },
   {
@@ -1890,9 +1890,9 @@
   {
    "name": "KOEN WIE",
    "proPos": "25",
-   "gamesPlayed": "223",
+   "gamesPlayed": "224",
    "goals": "16",
-   "assists": "15",
+   "assists": "16",
    "manOfTheMatch": "5",
    "ratingAve": "7.1",
    "prevGoals": "0",
@@ -1900,14 +1900,14 @@
   },
   {
    "name": "MattEchecs",
-   "proPos": "25",
-   "gamesPlayed": "481",
+   "proPos": "14",
+   "gamesPlayed": "482",
    "goals": "161",
-   "assists": "245",
+   "assists": "246",
    "manOfTheMatch": "64",
    "ratingAve": "7.8",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "midfielder"
   },
   {
    "name": "TackyMaple33433",
@@ -2099,12 +2099,12 @@
   {
    "name": "Ghostz_x12",
    "proPos": "25",
-   "gamesPlayed": "67",
-   "goals": "84",
-   "assists": "38",
-   "manOfTheMatch": "15",
+   "gamesPlayed": "68",
+   "goals": "85",
+   "assists": "41",
+   "manOfTheMatch": "16",
    "ratingAve": "8.0",
-   "prevGoals": "3",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2269,6 +2269,6 @@
   "promotions": 5,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2026-12-31T00:40:42.029Z"
+  "fetchedAt": "2026-12-31T00:50:45.789Z"
  }
 }
