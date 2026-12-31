@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-31T20:30:41.017Z",
+ "fetchedAt": "2026-12-31T20:40:43.584Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -763,6 +763,42 @@
    "prevGoals9": "0",
    "prevGoals10": "0",
    "favoritePosition": "midfielder"
+  },
+  {
+   "name": "HristoNL",
+   "gamesPlayed": "51",
+   "winRate": "88",
+   "goals": "24",
+   "assists": "17",
+   "cleanSheetsDef": "1",
+   "cleanSheetsGK": "3",
+   "shotSuccessRate": "45",
+   "passesMade": "620",
+   "passSuccessRate": "77",
+   "ratingAve": "7.6",
+   "tacklesMade": "50",
+   "tackleSuccessRate": "36",
+   "proName": "M. Chromosomes",
+   "proPos": "0",
+   "proStyle": "0",
+   "proHeight": "200",
+   "proNationality": "34",
+   "proOverall": "93",
+   "proOverallStr": "93",
+   "manOfTheMatch": "4",
+   "redCards": "0",
+   "prevGoals": "4",
+   "prevGoals1": "4",
+   "prevGoals2": "0",
+   "prevGoals3": "0",
+   "prevGoals4": "1",
+   "prevGoals5": "2",
+   "prevGoals6": "0",
+   "prevGoals7": "1",
+   "prevGoals8": "0",
+   "prevGoals9": "0",
+   "prevGoals10": "0",
+   "favoritePosition": "goalkeeper"
   },
   {
    "name": "GUYR-1999",
@@ -1847,7 +1883,7 @@
  ],
  "positionCount": {
   "midfielder": 5,
-  "goalkeeper": 2,
+  "goalkeeper": 3,
   "forward": 12,
   "defender": 7
  },
@@ -2227,6 +2263,17 @@
    "favoritePosition": "defender"
   },
   {
+   "name": "HristoNL",
+   "proPos": "14",
+   "gamesPlayed": "421",
+   "goals": "219",
+   "assists": "334",
+   "manOfTheMatch": "14",
+   "ratingAve": "7.2",
+   "prevGoals": "0",
+   "favoritePosition": "midfielder"
+  },
+  {
    "name": "GUYR-1999",
    "proPos": "25",
    "gamesPlayed": "85",
@@ -2410,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-31T20:30:41.017Z"
+  "fetchedAt": "2026-12-31T20:40:43.584Z"
  }
 }

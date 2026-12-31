@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-12-31T20:30:41.017Z",
+ "fetchedAt": "2026-12-31T20:40:43.584Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -549,42 +549,6 @@
    "favoritePosition": "midfielder"
   },
   {
-   "name": "HristoNL",
-   "gamesPlayed": "24",
-   "winRate": "58",
-   "goals": "9",
-   "assists": "41",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "21",
-   "passesMade": "1160",
-   "passSuccessRate": "78",
-   "ratingAve": "6.9",
-   "tacklesMade": "97",
-   "tackleSuccessRate": "39",
-   "proName": "L. Natnek",
-   "proPos": "14",
-   "proStyle": "0",
-   "proHeight": "178",
-   "proNationality": "34",
-   "proOverall": "85",
-   "proOverallStr": "85",
-   "manOfTheMatch": "0",
-   "redCards": "3",
-   "prevGoals": "2",
-   "prevGoals1": "2",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "2",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "1",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "midfielder"
-  },
-  {
    "name": "schivera",
    "gamesPlayed": "23",
    "winRate": "56",
@@ -1126,7 +1090,7 @@
   }
  ],
  "positionCount": {
-  "midfielder": 9,
+  "midfielder": 8,
   "goalkeeper": 1,
   "forward": 10,
   "defender": 6
@@ -1283,17 +1247,6 @@
    "assists": "0",
    "manOfTheMatch": "1",
    "ratingAve": "7.0",
-   "prevGoals": "0",
-   "favoritePosition": "midfielder"
-  },
-  {
-   "name": "HristoNL",
-   "proPos": "14",
-   "gamesPlayed": "421",
-   "goals": "219",
-   "assists": "334",
-   "manOfTheMatch": "14",
-   "ratingAve": "7.2",
    "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
@@ -1470,6 +1423,6 @@
   "promotions": 5,
   "relegations": 1,
   "rep": 1,
-  "fetchedAt": "2026-12-31T20:30:41.017Z"
+  "fetchedAt": "2026-12-31T20:40:43.584Z"
  }
 }
