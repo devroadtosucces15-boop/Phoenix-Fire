@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2026-12-31T02:10:43.507Z",
+ "fetchedAt": "2026-12-31T02:20:44.752Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1877,7 +1877,7 @@
   {
    "name": "OH-912",
    "proPos": "25",
-   "gamesPlayed": "65",
+   "gamesPlayed": "66",
    "goals": "25",
    "assists": "23",
    "manOfTheMatch": "1",
@@ -1921,9 +1921,9 @@
   {
    "name": "Bantu Vikng",
    "proPos": "14",
-   "gamesPlayed": "105",
+   "gamesPlayed": "106",
    "goals": "5",
-   "assists": "5",
+   "assists": "6",
    "manOfTheMatch": "3",
    "ratingAve": "7.1",
    "prevGoals": "0",
@@ -2009,8 +2009,8 @@
   {
    "name": "O Jokerz Ace O",
    "proPos": "25",
-   "gamesPlayed": "479",
-   "goals": "148",
+   "gamesPlayed": "480",
+   "goals": "149",
    "assists": "204",
    "manOfTheMatch": "56",
    "ratingAve": "7.5",
@@ -2064,7 +2064,7 @@
   {
    "name": "KOEN WIE",
    "proPos": "14",
-   "gamesPlayed": "226",
+   "gamesPlayed": "227",
    "goals": "17",
    "assists": "16",
    "manOfTheMatch": "5",
@@ -2174,7 +2174,7 @@
   {
    "name": "Peru-Chocolate",
    "proPos": "5",
-   "gamesPlayed": "319",
+   "gamesPlayed": "320",
    "goals": "39",
    "assists": "32",
    "manOfTheMatch": "54",
@@ -2185,7 +2185,7 @@
   {
    "name": "leo77romano",
    "proPos": "14",
-   "gamesPlayed": "263",
+   "gamesPlayed": "264",
    "goals": "52",
    "assists": "32",
    "manOfTheMatch": "10",
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-31T02:10:43.507Z"
+  "fetchedAt": "2026-12-31T02:20:44.752Z"
  }
 }

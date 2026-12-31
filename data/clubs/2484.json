@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-31T02:10:43.507Z",
+ "fetchedAt": "2026-12-31T02:20:44.752Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -437,42 +437,6 @@
    "prevGoals7": "2",
    "prevGoals8": "4",
    "prevGoals9": "1",
-   "prevGoals10": "0",
-   "favoritePosition": "forward"
-  },
-  {
-   "name": "khytEN_Prodige",
-   "gamesPlayed": "19",
-   "winRate": "84",
-   "goals": "1",
-   "assists": "4",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "16",
-   "passesMade": "372",
-   "passSuccessRate": "84",
-   "ratingAve": "7.7",
-   "tacklesMade": "17",
-   "tackleSuccessRate": "34",
-   "proName": "khy",
-   "proPos": "25",
-   "proStyle": "0",
-   "proHeight": "162",
-   "proNationality": "38",
-   "proOverall": "82",
-   "proOverallStr": "82",
-   "manOfTheMatch": "1",
-   "redCards": "0",
-   "prevGoals": "1",
-   "prevGoals1": "1",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
    "prevGoals10": "0",
    "favoritePosition": "forward"
   },
@@ -1164,7 +1128,7 @@
  "positionCount": {
   "midfielder": 5,
   "goalkeeper": 5,
-  "forward": 10,
+  "forward": 9,
   "defender": 6
  },
  "career": [
@@ -1298,17 +1262,6 @@
    "manOfTheMatch": "135",
    "ratingAve": "8.0",
    "prevGoals": "1",
-   "favoritePosition": "forward"
-  },
-  {
-   "name": "khytEN_Prodige",
-   "proPos": "25",
-   "gamesPlayed": "138",
-   "goals": "50",
-   "assists": "60",
-   "manOfTheMatch": "9",
-   "ratingAve": "7.6",
-   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -1517,6 +1470,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-31T02:10:43.507Z"
+  "fetchedAt": "2026-12-31T02:20:44.752Z"
  }
 }
