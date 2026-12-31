@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2026-12-31T02:40:44.405Z",
+ "fetchedAt": "2026-12-31T02:50:55.149Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1399,7 +1399,7 @@
   {
    "name": "iAnton18",
    "proPos": "25",
-   "gamesPlayed": "34",
+   "gamesPlayed": "35",
    "goals": "21",
    "assists": "20",
    "manOfTheMatch": "8",
@@ -1470,6 +1470,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2026-12-31T02:40:44.405Z"
+  "fetchedAt": "2026-12-31T02:50:55.149Z"
  }
 }
