@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2026-12-31T21:40:44.282Z",
+ "fetchedAt": "2026-12-31T21:50:45.864Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -259,42 +259,6 @@
    "prevGoals9": "0",
    "prevGoals10": "0",
    "favoritePosition": "defender"
-  },
-  {
-   "name": "O Jokerz Ace O",
-   "gamesPlayed": "18",
-   "winRate": "88",
-   "goals": "14",
-   "assists": "4",
-   "cleanSheetsDef": "2",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "63",
-   "passesMade": "300",
-   "passSuccessRate": "84",
-   "ratingAve": "7.9",
-   "tacklesMade": "15",
-   "tackleSuccessRate": "45",
-   "proName": "Maestro",
-   "proPos": "25",
-   "proStyle": "0",
-   "proHeight": "176",
-   "proNationality": "129",
-   "proOverall": "86",
-   "proOverallStr": "86",
-   "manOfTheMatch": "1",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "2",
-   "prevGoals3": "0",
-   "prevGoals4": "1",
-   "prevGoals5": "1",
-   "prevGoals6": "2",
-   "prevGoals7": "3",
-   "prevGoals8": "0",
-   "prevGoals9": "2",
-   "prevGoals10": "1",
-   "favoritePosition": "forward"
   },
   {
    "name": "Doonan_94",
@@ -1092,7 +1056,7 @@
  "positionCount": {
   "midfielder": 8,
   "goalkeeper": 1,
-  "forward": 10,
+  "forward": 9,
   "defender": 6
  },
  "career": [
@@ -1161,17 +1125,6 @@
    "ratingAve": "7.3",
    "prevGoals": "0",
    "favoritePosition": "defender"
-  },
-  {
-   "name": "O Jokerz Ace O",
-   "proPos": "25",
-   "gamesPlayed": "483",
-   "goals": "151",
-   "assists": "206",
-   "manOfTheMatch": "57",
-   "ratingAve": "7.5",
-   "prevGoals": "0",
-   "favoritePosition": "forward"
   },
   {
    "name": "Doonan_94",
@@ -1423,6 +1376,6 @@
   "promotions": 5,
   "relegations": 1,
   "rep": 1,
-  "fetchedAt": "2026-12-31T21:40:44.282Z"
+  "fetchedAt": "2026-12-31T21:50:45.864Z"
  }
 }
