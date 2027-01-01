@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2027-01-01T23:20:40.024Z",
+ "fetchedAt": "2027-01-01T23:29:09.969Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1131,14 +1131,14 @@
   },
   {
    "name": "MV33xChris",
-   "proPos": "14",
-   "gamesPlayed": "410",
-   "goals": "328",
+   "proPos": "25",
+   "gamesPlayed": "411",
+   "goals": "329",
    "assists": "216",
    "manOfTheMatch": "70",
    "ratingAve": "7.7",
-   "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "prevGoals": "1",
+   "favoritePosition": "forward"
   },
   {
    "name": "ed44ed",
@@ -1220,9 +1220,9 @@
   {
    "name": "Voro2rt",
    "proPos": "14",
-   "gamesPlayed": "485",
-   "goals": "662",
-   "assists": "251",
+   "gamesPlayed": "486",
+   "goals": "663",
+   "assists": "252",
    "manOfTheMatch": "137",
    "ratingAve": "8.0",
    "prevGoals": "1",
@@ -1423,6 +1423,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2027-01-01T23:20:40.024Z"
+  "fetchedAt": "2027-01-01T23:29:09.969Z"
  }
 }

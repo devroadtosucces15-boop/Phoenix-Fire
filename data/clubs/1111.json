@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2027-01-01T23:20:40.024Z",
+ "fetchedAt": "2027-01-01T23:29:09.969Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1901,14 +1901,14 @@
   },
   {
    "name": "rza-94",
-   "proPos": "5",
-   "gamesPlayed": "1205",
-   "goals": "536",
-   "assists": "660",
+   "proPos": "14",
+   "gamesPlayed": "1206",
+   "goals": "537",
+   "assists": "661",
    "manOfTheMatch": "189",
    "ratingAve": "7.9",
-   "prevGoals": "0",
-   "favoritePosition": "defender"
+   "prevGoals": "1",
+   "favoritePosition": "midfielder"
   },
   {
    "name": "OH-912",
@@ -1978,14 +1978,14 @@
   },
   {
    "name": "MV33xChris",
-   "proPos": "14",
-   "gamesPlayed": "410",
-   "goals": "328",
+   "proPos": "25",
+   "gamesPlayed": "411",
+   "goals": "329",
    "assists": "216",
    "manOfTheMatch": "70",
    "ratingAve": "7.7",
-   "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "prevGoals": "1",
+   "favoritePosition": "forward"
   },
   {
    "name": "Ibekayne",
@@ -2045,12 +2045,12 @@
   {
    "name": "O Jokerz Ace O",
    "proPos": "14",
-   "gamesPlayed": "500",
+   "gamesPlayed": "501",
    "goals": "152",
-   "assists": "209",
+   "assists": "210",
    "manOfTheMatch": "58",
    "ratingAve": "7.5",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
@@ -2099,14 +2099,14 @@
   },
   {
    "name": "KOEN WIE",
-   "proPos": "25",
-   "gamesPlayed": "231",
+   "proPos": "5",
+   "gamesPlayed": "232",
    "goals": "17",
    "assists": "16",
    "manOfTheMatch": "5",
    "ratingAve": "7.1",
    "prevGoals": "0",
-   "favoritePosition": "forward"
+   "favoritePosition": "defender"
   },
   {
    "name": "zZ_zid",
@@ -2232,9 +2232,9 @@
   {
    "name": "leo77romano",
    "proPos": "25",
-   "gamesPlayed": "265",
-   "goals": "53",
-   "assists": "32",
+   "gamesPlayed": "266",
+   "goals": "54",
+   "assists": "33",
    "manOfTheMatch": "10",
    "ratingAve": "7.2",
    "prevGoals": "1",
@@ -2353,10 +2353,10 @@
   {
    "name": "YUN-_-817",
    "proPos": "14",
-   "gamesPlayed": "386",
+   "gamesPlayed": "387",
    "goals": "111",
-   "assists": "129",
-   "manOfTheMatch": "58",
+   "assists": "130",
+   "manOfTheMatch": "59",
    "ratingAve": "7.9",
    "prevGoals": "0",
    "favoritePosition": "midfielder"
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2027-01-01T23:20:40.024Z"
+  "fetchedAt": "2027-01-01T23:29:09.969Z"
  }
 }
