@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2027-01-01T14:00:53.554Z",
+ "fetchedAt": "2027-01-01T14:10:41.988Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1866,7 +1866,7 @@
   {
    "name": "rza-94",
    "proPos": "14",
-   "gamesPlayed": "1200",
+   "gamesPlayed": "1201",
    "goals": "536",
    "assists": "660",
    "manOfTheMatch": "189",
@@ -1965,7 +1965,7 @@
   {
    "name": "Th3BadGones_USC_",
    "proPos": "5",
-   "gamesPlayed": "336",
+   "gamesPlayed": "337",
    "goals": "96",
    "assists": "73",
    "manOfTheMatch": "36",
@@ -2075,12 +2075,12 @@
   {
    "name": "zZ_zid",
    "proPos": "5",
-   "gamesPlayed": "489",
+   "gamesPlayed": "490",
    "goals": "458",
    "assists": "481",
    "manOfTheMatch": "77",
    "ratingAve": "7.4",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "defender"
   },
   {
@@ -2118,14 +2118,14 @@
   },
   {
    "name": "MejMech",
-   "proPos": "25",
-   "gamesPlayed": "1189",
-   "goals": "974",
-   "assists": "1028",
+   "proPos": "14",
+   "gamesPlayed": "1190",
+   "goals": "977",
+   "assists": "1030",
    "manOfTheMatch": "196",
    "ratingAve": "7.3",
-   "prevGoals": "0",
-   "favoritePosition": "forward"
+   "prevGoals": "3",
+   "favoritePosition": "midfielder"
   },
   {
    "name": "L o l i yey",
@@ -2162,14 +2162,14 @@
   },
   {
    "name": "AliasX74",
-   "proPos": "14",
-   "gamesPlayed": "1308",
-   "goals": "929",
-   "assists": "889",
-   "manOfTheMatch": "205",
+   "proPos": "25",
+   "gamesPlayed": "1309",
+   "goals": "932",
+   "assists": "891",
+   "manOfTheMatch": "206",
    "ratingAve": "7.3",
-   "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "prevGoals": "3",
+   "favoritePosition": "forward"
   },
   {
    "name": "AliasX47",
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2027-01-01T14:00:53.554Z"
+  "fetchedAt": "2027-01-01T14:10:41.988Z"
  }
 }
