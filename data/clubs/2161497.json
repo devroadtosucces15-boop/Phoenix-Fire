@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2027-01-01T22:10:43.611Z",
+ "fetchedAt": "2027-01-01T22:20:47.239Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -1134,12 +1134,12 @@
   {
    "name": "yeraycp_10",
    "proPos": "25",
-   "gamesPlayed": "10",
+   "gamesPlayed": "11",
    "goals": "6",
    "assists": "7",
    "manOfTheMatch": "1",
-   "ratingAve": "7.2",
-   "prevGoals": "1",
+   "ratingAve": "7.1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -1282,6 +1282,6 @@
   "promotions": 5,
   "relegations": 1,
   "rep": 1,
-  "fetchedAt": "2027-01-01T22:10:43.611Z"
+  "fetchedAt": "2027-01-01T22:20:47.239Z"
  }
 }
