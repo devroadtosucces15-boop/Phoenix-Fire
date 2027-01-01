@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2027-01-01T23:40:40.464Z",
+ "fetchedAt": "2027-01-01T23:51:02.310Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1902,12 +1902,12 @@
   {
    "name": "rza-94",
    "proPos": "14",
-   "gamesPlayed": "1206",
+   "gamesPlayed": "1207",
    "goals": "537",
    "assists": "661",
    "manOfTheMatch": "189",
    "ratingAve": "7.9",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "midfielder"
   },
   {
@@ -1978,14 +1978,14 @@
   },
   {
    "name": "MV33xChris",
-   "proPos": "25",
-   "gamesPlayed": "411",
+   "proPos": "0",
+   "gamesPlayed": "412",
    "goals": "329",
    "assists": "216",
    "manOfTheMatch": "70",
    "ratingAve": "7.7",
-   "prevGoals": "1",
-   "favoritePosition": "forward"
+   "prevGoals": "0",
+   "favoritePosition": "goalkeeper"
   },
   {
    "name": "Ibekayne",
@@ -2044,14 +2044,14 @@
   },
   {
    "name": "O Jokerz Ace O",
-   "proPos": "14",
-   "gamesPlayed": "501",
+   "proPos": "25",
+   "gamesPlayed": "502",
    "goals": "152",
-   "assists": "210",
+   "assists": "211",
    "manOfTheMatch": "58",
    "ratingAve": "7.5",
    "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "forward"
   },
   {
    "name": "xEthxnH-_-",
@@ -2100,7 +2100,7 @@
   {
    "name": "KOEN WIE",
    "proPos": "5",
-   "gamesPlayed": "232",
+   "gamesPlayed": "233",
    "goals": "17",
    "assists": "16",
    "manOfTheMatch": "5",
@@ -2232,8 +2232,8 @@
   {
    "name": "leo77romano",
    "proPos": "25",
-   "gamesPlayed": "266",
-   "goals": "54",
+   "gamesPlayed": "267",
+   "goals": "55",
    "assists": "33",
    "manOfTheMatch": "10",
    "ratingAve": "7.2",
@@ -2352,14 +2352,14 @@
   },
   {
    "name": "YUN-_-817",
-   "proPos": "14",
-   "gamesPlayed": "387",
+   "proPos": "25",
+   "gamesPlayed": "388",
    "goals": "111",
-   "assists": "130",
+   "assists": "131",
    "manOfTheMatch": "59",
    "ratingAve": "7.9",
    "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "forward"
   },
   {
    "name": "EL-FEN0MENO1",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2027-01-01T23:40:40.464Z"
+  "fetchedAt": "2027-01-01T23:51:02.310Z"
  }
 }
