@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2027-01-01T23:00:42.040Z",
+ "fetchedAt": "2027-01-01T23:10:38.740Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1918,12 +1918,12 @@
   {
    "name": "O Jokerz Ace O",
    "proPos": "14",
-   "gamesPlayed": "499",
-   "goals": "151",
+   "gamesPlayed": "500",
+   "goals": "152",
    "assists": "209",
    "manOfTheMatch": "58",
    "ratingAve": "7.5",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "midfielder"
   },
   {
@@ -1972,14 +1972,14 @@
   },
   {
    "name": "KOEN WIE",
-   "proPos": "5",
-   "gamesPlayed": "230",
+   "proPos": "25",
+   "gamesPlayed": "231",
    "goals": "17",
    "assists": "16",
    "manOfTheMatch": "5",
    "ratingAve": "7.1",
    "prevGoals": "0",
-   "favoritePosition": "defender"
+   "favoritePosition": "forward"
   },
   {
    "name": "MattEchecs",
@@ -2215,7 +2215,7 @@
   {
    "name": "ManiManolo88",
    "proPos": "14",
-   "gamesPlayed": "128",
+   "gamesPlayed": "129",
    "goals": "8",
    "assists": "9",
    "manOfTheMatch": "13",
@@ -2363,6 +2363,6 @@
   "promotions": 5,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2027-01-01T23:00:42.040Z"
+  "fetchedAt": "2027-01-01T23:10:38.740Z"
  }
 }

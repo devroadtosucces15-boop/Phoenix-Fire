@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2027-01-01T23:00:42.040Z",
+ "fetchedAt": "2027-01-01T23:10:38.740Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1901,14 +1901,14 @@
   },
   {
    "name": "rza-94",
-   "proPos": "14",
-   "gamesPlayed": "1204",
+   "proPos": "5",
+   "gamesPlayed": "1205",
    "goals": "536",
    "assists": "660",
    "manOfTheMatch": "189",
    "ratingAve": "7.9",
    "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "favoritePosition": "defender"
   },
   {
    "name": "OH-912",
@@ -1978,14 +1978,14 @@
   },
   {
    "name": "MV33xChris",
-   "proPos": "25",
-   "gamesPlayed": "409",
+   "proPos": "14",
+   "gamesPlayed": "410",
    "goals": "328",
-   "assists": "215",
+   "assists": "216",
    "manOfTheMatch": "70",
    "ratingAve": "7.7",
-   "prevGoals": "1",
-   "favoritePosition": "forward"
+   "prevGoals": "0",
+   "favoritePosition": "midfielder"
   },
   {
    "name": "Ibekayne",
@@ -2045,12 +2045,12 @@
   {
    "name": "O Jokerz Ace O",
    "proPos": "14",
-   "gamesPlayed": "499",
-   "goals": "151",
+   "gamesPlayed": "500",
+   "goals": "152",
    "assists": "209",
    "manOfTheMatch": "58",
    "ratingAve": "7.5",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "midfielder"
   },
   {
@@ -2099,14 +2099,14 @@
   },
   {
    "name": "KOEN WIE",
-   "proPos": "5",
-   "gamesPlayed": "230",
+   "proPos": "25",
+   "gamesPlayed": "231",
    "goals": "17",
    "assists": "16",
    "manOfTheMatch": "5",
    "ratingAve": "7.1",
    "prevGoals": "0",
-   "favoritePosition": "defender"
+   "favoritePosition": "forward"
   },
   {
    "name": "zZ_zid",
@@ -2231,14 +2231,14 @@
   },
   {
    "name": "leo77romano",
-   "proPos": "14",
-   "gamesPlayed": "264",
-   "goals": "52",
+   "proPos": "25",
+   "gamesPlayed": "265",
+   "goals": "53",
    "assists": "32",
    "manOfTheMatch": "10",
    "ratingAve": "7.2",
-   "prevGoals": "0",
-   "favoritePosition": "midfielder"
+   "prevGoals": "1",
+   "favoritePosition": "forward"
   },
   {
    "name": "LaPassionnn",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2027-01-01T23:00:42.040Z"
+  "fetchedAt": "2027-01-01T23:10:38.740Z"
  }
 }
