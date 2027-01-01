@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2027-01-01T21:00:57.284Z",
+ "fetchedAt": "2027-01-01T21:10:44.014Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -657,42 +657,6 @@
    "favoritePosition": "defender"
   },
   {
-   "name": "ManiManolo88",
-   "gamesPlayed": "34",
-   "winRate": "85",
-   "goals": "0",
-   "assists": "2",
-   "cleanSheetsDef": "0",
-   "cleanSheetsGK": "0",
-   "shotSuccessRate": "0",
-   "passesMade": "453",
-   "passSuccessRate": "84",
-   "ratingAve": "7.3",
-   "tacklesMade": "41",
-   "tackleSuccessRate": "77",
-   "proName": "M. Manolo",
-   "proPos": "14",
-   "proStyle": "0",
-   "proHeight": "187",
-   "proNationality": "52",
-   "proOverall": "84",
-   "proOverallStr": "84",
-   "manOfTheMatch": "1",
-   "redCards": "0",
-   "prevGoals": "0",
-   "prevGoals1": "0",
-   "prevGoals2": "0",
-   "prevGoals3": "0",
-   "prevGoals4": "0",
-   "prevGoals5": "0",
-   "prevGoals6": "0",
-   "prevGoals7": "0",
-   "prevGoals8": "0",
-   "prevGoals9": "0",
-   "prevGoals10": "0",
-   "favoritePosition": "midfielder"
-  },
-  {
    "name": "Marlo7bk",
    "gamesPlayed": "42",
    "winRate": "83",
@@ -1126,7 +1090,7 @@
   }
  ],
  "positionCount": {
-  "midfielder": 5,
+  "midfielder": 4,
   "goalkeeper": 5,
   "forward": 9,
   "defender": 6
@@ -1179,9 +1143,9 @@
   {
    "name": "ed44ed",
    "proPos": "25",
-   "gamesPlayed": "276",
+   "gamesPlayed": "277",
    "goals": "331",
-   "assists": "193",
+   "assists": "195",
    "manOfTheMatch": "55",
    "ratingAve": "7.7",
    "prevGoals": "0",
@@ -1256,12 +1220,12 @@
   {
    "name": "Voro2rt",
    "proPos": "14",
-   "gamesPlayed": "480",
-   "goals": "657",
+   "gamesPlayed": "481",
+   "goals": "658",
    "assists": "248",
-   "manOfTheMatch": "135",
+   "manOfTheMatch": "136",
    "ratingAve": "8.0",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "midfielder"
   },
   {
@@ -1329,17 +1293,6 @@
    "ratingAve": "7.5",
    "prevGoals": "0",
    "favoritePosition": "defender"
-  },
-  {
-   "name": "ManiManolo88",
-   "proPos": "14",
-   "gamesPlayed": "128",
-   "goals": "8",
-   "assists": "9",
-   "manOfTheMatch": "13",
-   "ratingAve": "7.5",
-   "prevGoals": "0",
-   "favoritePosition": "midfielder"
   },
   {
    "name": "Marlo7bk",
@@ -1470,6 +1423,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2027-01-01T21:00:57.284Z"
+  "fetchedAt": "2027-01-01T21:10:44.014Z"
  }
 }
