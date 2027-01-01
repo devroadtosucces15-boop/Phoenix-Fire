@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2027-01-01T01:30:39.093Z",
+ "fetchedAt": "2027-01-01T01:40:41.786Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2001,10 +2001,10 @@
   {
    "name": "Th3BadGones_USC_",
    "proPos": "5",
-   "gamesPlayed": "322",
+   "gamesPlayed": "323",
    "goals": "92",
    "assists": "66",
-   "manOfTheMatch": "33",
+   "manOfTheMatch": "34",
    "ratingAve": "7.5",
    "prevGoals": "0",
    "favoritePosition": "defender"
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2027-01-01T01:30:39.093Z"
+  "fetchedAt": "2027-01-01T01:40:41.786Z"
  }
 }
