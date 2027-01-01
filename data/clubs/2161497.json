@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2027-01-01T14:30:40.944Z",
+ "fetchedAt": "2027-01-01T14:40:41.666Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -1104,12 +1104,12 @@
   {
    "name": "G4B_IBRA69",
    "proPos": "14",
-   "gamesPlayed": "269",
-   "goals": "159",
-   "assists": "138",
-   "manOfTheMatch": "24",
-   "ratingAve": "7.4",
-   "prevGoals": "2",
+   "gamesPlayed": "270",
+   "goals": "160",
+   "assists": "140",
+   "manOfTheMatch": "25",
+   "ratingAve": "7.5",
+   "prevGoals": "1",
    "favoritePosition": "midfielder"
   },
   {
@@ -1329,6 +1329,6 @@
   "promotions": 5,
   "relegations": 1,
   "rep": 1,
-  "fetchedAt": "2027-01-01T14:30:40.944Z"
+  "fetchedAt": "2027-01-01T14:40:41.666Z"
  }
 }
