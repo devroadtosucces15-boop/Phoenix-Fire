@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2027-01-01T18:10:39.998Z",
+ "fetchedAt": "2027-01-01T18:20:45.330Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -2009,7 +2009,7 @@
   {
    "name": "O Jokerz Ace O",
    "proPos": "25",
-   "gamesPlayed": "493",
+   "gamesPlayed": "494",
    "goals": "151",
    "assists": "209",
    "manOfTheMatch": "58",
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2027-01-01T18:10:39.998Z"
+  "fetchedAt": "2027-01-01T18:20:45.330Z"
  }
 }
