@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2027-01-01T18:20:45.330Z",
+ "fetchedAt": "2027-01-01T18:30:41.293Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1976,12 +1976,12 @@
   {
    "name": "ImWizardJr",
    "proPos": "25",
-   "gamesPlayed": "13",
-   "goals": "5",
+   "gamesPlayed": "14",
+   "goals": "6",
    "assists": "8",
-   "manOfTheMatch": "2",
-   "ratingAve": "7.8",
-   "prevGoals": "0",
+   "manOfTheMatch": "3",
+   "ratingAve": "8.0",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2027-01-01T18:20:45.330Z"
+  "fetchedAt": "2027-01-01T18:30:41.293Z"
  }
 }
