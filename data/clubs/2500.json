@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2027-01-01T15:30:39.377Z",
+ "fetchedAt": "2027-01-01T15:40:39.901Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1907,12 +1907,12 @@
   {
    "name": "Pgaazus",
    "proPos": "25",
-   "gamesPlayed": "1007",
+   "gamesPlayed": "1008",
    "goals": "453",
-   "assists": "396",
+   "assists": "397",
    "manOfTheMatch": "209",
    "ratingAve": "8.0",
-   "prevGoals": "2",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -1984,7 +1984,7 @@
   {
    "name": "MattEchecs",
    "proPos": "5",
-   "gamesPlayed": "495",
+   "gamesPlayed": "496",
    "goals": "161",
    "assists": "247",
    "manOfTheMatch": "64",
@@ -2363,6 +2363,6 @@
   "promotions": 5,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2027-01-01T15:30:39.377Z"
+  "fetchedAt": "2027-01-01T15:40:39.901Z"
  }
 }
