@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2027-01-01T19:30:42.681Z",
+ "fetchedAt": "2027-01-01T19:40:41.750Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1929,12 +1929,12 @@
   {
    "name": "ed44ed",
    "proPos": "25",
-   "gamesPlayed": "273",
+   "gamesPlayed": "274",
    "goals": "330",
    "assists": "187",
    "manOfTheMatch": "55",
-   "ratingAve": "7.8",
-   "prevGoals": "2",
+   "ratingAve": "7.7",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -2363,6 +2363,6 @@
   "promotions": 5,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2027-01-01T19:30:42.681Z"
+  "fetchedAt": "2027-01-01T19:40:41.750Z"
  }
 }
