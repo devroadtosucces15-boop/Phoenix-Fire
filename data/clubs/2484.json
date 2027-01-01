@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2027-01-01T06:00:40.452Z",
+ "fetchedAt": "2027-01-01T06:10:58.860Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1470,6 +1470,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2027-01-01T06:00:40.452Z"
+  "fetchedAt": "2027-01-01T06:10:58.860Z"
  }
 }
