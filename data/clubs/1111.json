@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2027-01-01T15:10:40.358Z",
+ "fetchedAt": "2027-01-01T15:20:38.409Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1866,7 +1866,7 @@
   {
    "name": "rza-94",
    "proPos": "14",
-   "gamesPlayed": "1203",
+   "gamesPlayed": "1204",
    "goals": "536",
    "assists": "660",
    "manOfTheMatch": "189",
@@ -2075,9 +2075,9 @@
   {
    "name": "zZ_zid",
    "proPos": "25",
-   "gamesPlayed": "492",
-   "goals": "459",
-   "assists": "485",
+   "gamesPlayed": "493",
+   "goals": "460",
+   "assists": "486",
    "manOfTheMatch": "77",
    "ratingAve": "7.4",
    "prevGoals": "1",
@@ -2163,12 +2163,12 @@
   {
    "name": "AliasX74",
    "proPos": "5",
-   "gamesPlayed": "1311",
+   "gamesPlayed": "1312",
    "goals": "935",
-   "assists": "894",
-   "manOfTheMatch": "206",
+   "assists": "896",
+   "manOfTheMatch": "207",
    "ratingAve": "7.3",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "defender"
   },
   {
@@ -2410,6 +2410,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2027-01-01T15:10:40.358Z"
+  "fetchedAt": "2027-01-01T15:20:38.409Z"
  }
 }
