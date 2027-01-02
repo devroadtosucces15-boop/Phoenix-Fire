@@ -1,7 +1,7 @@
 {
  "id": "2484",
  "tier": "home",
- "fetchedAt": "2027-01-02T00:00:41.041Z",
+ "fetchedAt": "2027-01-02T00:10:41.172Z",
  "info": {
   "name": "Phoenix Fire XI",
   "clubId": 2484,
@@ -1220,8 +1220,8 @@
   {
    "name": "Voro2rt",
    "proPos": "14",
-   "gamesPlayed": "487",
-   "goals": "664",
+   "gamesPlayed": "488",
+   "goals": "665",
    "assists": "253",
    "manOfTheMatch": "137",
    "ratingAve": "8.0",
@@ -1423,6 +1423,6 @@
   "promotions": 3,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2027-01-02T00:00:41.041Z"
+  "fetchedAt": "2027-01-02T00:10:41.172Z"
  }
 }
