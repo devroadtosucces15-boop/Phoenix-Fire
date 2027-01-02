@@ -1,7 +1,7 @@
 {
  "id": "2161497",
  "tier": "home",
- "fetchedAt": "2027-01-02T07:30:43.128Z",
+ "fetchedAt": "2027-01-02T07:40:43.460Z",
  "info": {
   "name": "Phoenix FIIIre",
   "clubId": 2161497,
@@ -1470,6 +1470,6 @@
   "promotions": 5,
   "relegations": 2,
   "rep": 1,
-  "fetchedAt": "2027-01-02T07:30:43.128Z"
+  "fetchedAt": "2027-01-02T07:40:43.460Z"
  }
 }
