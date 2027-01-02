@@ -1,7 +1,7 @@
 {
  "id": "2500",
  "tier": "home",
- "fetchedAt": "2027-01-02T08:01:04.013Z",
+ "fetchedAt": "2027-01-02T08:10:40.336Z",
  "info": {
   "name": "Phoenix FIIre",
   "clubId": 2500,
@@ -1986,14 +1986,14 @@
   },
   {
    "name": "OutcastNick",
-   "proPos": "5",
-   "gamesPlayed": "205",
-   "goals": "142",
+   "proPos": "25",
+   "gamesPlayed": "206",
+   "goals": "143",
    "assists": "153",
    "manOfTheMatch": "27",
    "ratingAve": "7.9",
-   "prevGoals": "0",
-   "favoritePosition": "defender"
+   "prevGoals": "1",
+   "favoritePosition": "forward"
   },
   {
    "name": "claudio__1996",
@@ -2410,6 +2410,6 @@
   "promotions": 5,
   "relegations": 0,
   "rep": 1,
-  "fetchedAt": "2027-01-02T08:01:04.013Z"
+  "fetchedAt": "2027-01-02T08:10:40.336Z"
  }
 }
