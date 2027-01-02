@@ -1,7 +1,7 @@
 {
  "id": "1111",
  "tier": "home",
- "fetchedAt": "2027-01-02T01:30:39.804Z",
+ "fetchedAt": "2027-01-02T01:40:40.166Z",
  "info": {
   "name": "Phoenix Fire",
   "clubId": 1111,
@@ -1913,12 +1913,12 @@
   {
    "name": "OH-912",
    "proPos": "25",
-   "gamesPlayed": "70",
-   "goals": "26",
-   "assists": "23",
+   "gamesPlayed": "71",
+   "goals": "27",
+   "assists": "24",
    "manOfTheMatch": "1",
    "ratingAve": "7.3",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "forward"
   },
   {
@@ -2045,12 +2045,12 @@
   {
    "name": "O Jokerz Ace O",
    "proPos": "14",
-   "gamesPlayed": "505",
-   "goals": "152",
-   "assists": "212",
+   "gamesPlayed": "506",
+   "goals": "153",
+   "assists": "214",
    "manOfTheMatch": "59",
    "ratingAve": "7.5",
-   "prevGoals": "0",
+   "prevGoals": "1",
    "favoritePosition": "midfielder"
   },
   {
@@ -2100,12 +2100,12 @@
   {
    "name": "KOEN WIE",
    "proPos": "25",
-   "gamesPlayed": "236",
+   "gamesPlayed": "237",
    "goals": "18",
    "assists": "16",
    "manOfTheMatch": "5",
    "ratingAve": "7.1",
-   "prevGoals": "1",
+   "prevGoals": "0",
    "favoritePosition": "forward"
   },
   {
@@ -2232,7 +2232,7 @@
   {
    "name": "leo77romano",
    "proPos": "14",
-   "gamesPlayed": "270",
+   "gamesPlayed": "271",
    "goals": "55",
    "assists": "33",
    "manOfTheMatch": "10",
@@ -2353,7 +2353,7 @@
   {
    "name": "YUN-_-817",
    "proPos": "14",
-   "gamesPlayed": "391",
+   "gamesPlayed": "392",
    "goals": "111",
    "assists": "131",
    "manOfTheMatch": "60",
@@ -2457,6 +2457,6 @@
   "promotions": 0,
   "relegations": 0,
   "rep": 2,
-  "fetchedAt": "2027-01-02T01:30:39.804Z"
+  "fetchedAt": "2027-01-02T01:40:40.166Z"
  }
 }
